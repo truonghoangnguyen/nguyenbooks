@@ -1,0 +1,1698 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://www.feynmanlectures.caltech.edu/I_91.html
+Subject: =?utf-8?Q?The=20Feynman=20Lectures=20on=20Physics:=20Feynman=E2=80=99s=20?=
+ =?utf-8?Q?Preface?=
+Date: Wed, 5 Aug 2026 15:21:32 +0700
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--PE2mtugaaF0Z7SbYMvvTkwGbKwWufyEzWtsSJSRe0k----"
+
+
+------MultipartBoundary--PE2mtugaaF0Z7SbYMvvTkwGbKwWufyEzWtsSJSRe0k----
+Content-Type: text/html
+Content-ID: <frame-27A364EDE23EAA8919D06CDA3C4B2F33@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://www.feynmanlectures.caltech.edu/I_91.html
+
+<!DOCTYPE html><html><head><meta http-equiv=3D"Content-Type" content=3D"tex=
+t/html; charset=3DUTF-8">
+<meta name=3D"robots" content=3D"noarchive">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+
+
+<title>The Feynman Lectures on Physics: Feynman=E2=80=99s Preface</title>
+<link href=3D"https://www.feynmanlectures.caltech.edu/css/flp59.css" media=
+=3D"screen" rel=3D"stylesheet" type=3D"text/css">
+<link href=3D"https://www.feynmanlectures.caltech.edu/css/floating_menu59.c=
+ss" media=3D"screen" rel=3D"stylesheet" type=3D"text/css">
+
+
+
+
+
+
+
+
+</head>
+<body class=3D"floating">
+  <div class=3D"floating-menu nomathjax" style=3D"">
+<table align=3D"right">
+    <tbody><tr id=3D"metadata">
+        <td>
+            <a title=3D"Find vendors of our publications." target=3D"_blank=
+" href=3D"https://www.basicbooks.com/contributor/richard-p-feynman/">
+            <img id=3D"BuyLink" src=3D"https://www.feynmanlectures.caltech.=
+edu/img/buy16.png"></a></td>
+        <td>
+            <a title=3D"Find out more about The Feynman Lectures." target=
+=3D"_blank" href=3D"https://www.feynmanlectures.caltech.edu/info/">
+            <img id=3D"InfoLink" src=3D"https://www.feynmanlectures.caltech=
+.edu/img/info16.png"></a></td>
+        <td>
+            <a title=3D"Like this? See a problem? Let us know!" target=3D"_=
+blank" href=3D"mailto:feynmanlectures@caltech.edu?subject=3DFLP-NM%20HTML%2=
+0Edition%20Comment">
+            <img id=3D"ContactLink" src=3D"https://www.feynmanlectures.calt=
+ech.edu/img/contact16.png"></a></td></tr>
+    <tr id=3D"social">
+        <td>
+            <a title=3D"Tweet this!" target=3D"_blank" href=3D"https://twit=
+ter.com/home?status=3DCheck%20out%20the%20HTML%20edition%20of%20The%20Feynm=
+an%20Lectures%20on%20Physics,%20free%20for%20all%20to%20view%20at%20https:/=
+/www.feynmanlectures.caltech.edu.">
+            <img id=3D"TwitLink" src=3D"https://www.feynmanlectures.caltech=
+.edu/img/twit16.png"></a></td>
+        <td>
+            <a title=3D"Share on Facebook." target=3D"_blank" href=3D"https=
+://www.facebook.com/share.php?u=3Dhttps://www.feynmanlectures.caltech.edu">
+            <img id=3D"FBLink" src=3D"https://www.feynmanlectures.caltech.e=
+du/img/fb16.png"></a></td>
+        <td>
+            <a title=3D"Email this page.">
+            <img id=3D"MailLink" src=3D"https://www.feynmanlectures.caltech=
+.edu/img/email16.png"></a></td></tr>
+    <tr id=3D"navlinks">
+        <td><a title=3D"Last">=E2=97=84</a></td>
+        <td><a title=3D"Up">=E2=96=B2</a></td>
+        <td><a title=3D"Next">=E2=96=BA</a></td></tr>
+    <tr class=3D"">
+        <td><a title=3D"Small fonts" id=3D"smallA" class=3D"activefont">A</=
+a></td>
+        <td><a title=3D"Medium fonts" id=3D"mediumA" class=3D"inactivefont"=
+>A</a></td>
+        <td><a title=3D"Big fonts" id=3D"bigA" class=3D"inactivefont">A</a>=
+</td></tr>
+    <tr id=3D"styles">
+        <td><a class=3D""><img id=3D"MobileLink" src=3D"https://www.feynman=
+lectures.caltech.edu/img/slide36.png" title=3D"use sliding nav panel"></a><=
+/td>
+        <td><a id=3D"DarkModeControl" class=3D""><img id=3D"DarkModeLink" s=
+rc=3D"https://www.feynmanlectures.caltech.edu/img/darkmode36.png" title=3D"=
+dark mode"></a></td>
+        <td><a id=3D"TextWidthControl" class=3D""><img id=3D"DesktopLink" s=
+rc=3D"https://www.feynmanlectures.caltech.edu/img/stretch36.png" title=3D"m=
+aximize text width"></a></td></tr>
+    <tr id=3D"content">
+        <td><a id=3D"AudioControl" title=3D"Original lecture recording" cla=
+ss=3D""></a></td>
+        <td><a id=3D"TocControl" title=3D"Table of Contents for this lectur=
+e" class=3D""></a></td>
+        <td><a id=3D"HelpControl" title=3D"Nav panel help" href=3D"https://=
+www.feynmanlectures.caltech.edu/NavPanel-help" class=3D""><img id=3D"HelpLi=
+nk" src=3D"https://www.feynmanlectures.caltech.edu/img/help36.png"></a></td=
+></tr>
+    <tr>
+        <td colspan=3D"3">
+        <a id=3D"SummaryControl" title=3D"Feynman's Summary of the most imp=
+ortant points in this lecture." class=3D""></a></td></tr>
+</tbody></table>
+    <span id=3D"MathJaxMessage">MATHJAX</span>
+</div>
+
+<div id=3D"jsloadingdiv" class=3D"jswarning" style=3D"display: none;">
+<p>LOADING PAGE...</p>
+</div>
+<div id=3D"jswarningdiv" class=3D"jswarning" style=3D"display: none;">
+<p>Dear Reader,</p>
+<p>There are several reasons you might be seeing this page. In order to rea=
+d the online edition of <i>The Feynman Lectures on Physics</i>, javascript =
+must be supported by your browser and enabled. If you have visited this web=
+site previously it's possible you may have a mixture of incompatible files =
+(.js, .css, and .html) in your browser cache. If you use an ad blocker it m=
+ay be preventing our pages from downloading necessary resources. So, <b>ple=
+ase try the following: make sure javascript is enabled, clear your browser =
+cache (at least of files from feynmanlectures.caltech.edu), turn off your b=
+rowser extensions, and open this page:</b></p>
+
+<a class=3D"testpage" href=3D"https://www.feynmanlectures.caltech.edu/I_01.=
+html">https://www.feynmanlectures.caltech.edu/I_01.html</a>
+
+<p>If it does not open, or only shows you this message again, then please l=
+et us know:</p>
+<ul>
+<li>which browser you are using (including version #)</li>
+<li>which operating system you are using (including version #)</li>
+</ul>
+
+<p>This type of problem is rare, and there's a good chance it can be fixed =
+<i>if we have some clues about the cause.</i> So, if you can, after enablin=
+g javascript,  clearing the cache and disabling extensions, please open you=
+r browser's javascript console, load the page above, and if this generates =
+any messages (particularly errors or warnings) on the console, then please =
+make a copy (text or screenshot) of those messages and send them with the a=
+bove-listed information to the email address given below.</p>
+
+<p>By sending us information you will be helping not only yourself, but oth=
+ers who may be having similar problems accessing the online edition of <i>T=
+he Feynman Lectures on Physics</i>. Your time and consideration are greatly=
+ appreciated.</p>
+
+<p class=3D"signature">
+Best regards,<br>
+Mike Gottlieb<br>
+<a target=3D"_blank" href=3D"mailto:feynmanlectures@caltech.edu?subject=3DF=
+LP-NM%20HTML%20Edition%20Problem">feynmanlectures@caltech.edu</a><br>
+Editor, <i>The Feynman Lectures on Physics New Millennium Edition</i></p>
+</div>
+
+
+=20
+  <div class=3D"main" style=3D"visibility: visible;">
+    <div class=3D"content">
+      <div class=3D"document" style=3D"font-size: 16px; width: 36em; max-wi=
+dth: 36em; padding-left: 532.5px;">
+        <div id=3D"Ch91" class=3D"chapter">
+        <h2 class=3D"chapter-title">Feynman=E2=80=99s Preface</h2>
+        <div style=3D"float: right; margin: 0 0 0.5em 1em; width: 33%; min-=
+width: 200px"><a target=3D"_blank" href=3D"https://www.wikipedia.org/wiki/F=
+eynman"><span><img src=3D"https://www.feynmanlectures.caltech.edu/img/Feynm=
+an.jpg"><center>Richard Feynman</center></span></a></div>
+       =20
+        <div id=3D"Ch91-S1" class=3D"section">
+		<div id=3D"Ch91-S1-p1" class=3D"para">
+		<p class=3D"p">
+		These are the lectures in physics that I gave last year and the year befo=
+re to
+        the freshman and sophomore classes at Caltech. The lectures are, of=
+ course, not
+        verbatim=E2=80=94they have been edited, sometimes extensively and s=
+ometimes less so.
+        The lectures form only part of the complete course. The whole group=
+ of 180
+        students gathered in a big lecture room twice a week to hear these =
+lectures and
+        then they broke up into small groups of 15 to 20 students in recita=
+tion sections
+        under the guidance of a teaching assistant. In addition, there was =
+a laboratory
+        session once a week.
+		</p>
+		</div>
+		<div id=3D"Ch91-S1-p2" class=3D"para">
+		<p class=3D"p">
+		The special problem we tried to get at with these lectures was to maintai=
+n the
+        interest of the very enthusiastic and rather smart students coming =
+out of the
+        high schools and into Caltech. They have heard a lot about how inte=
+resting and
+        exciting physics is=E2=80=94the theory of relativity, quantum mecha=
+nics, and other
+        modern ideas. By the end of two years of our previous course, many =
+would be very
+        discouraged because there were really very few grand, new, modern i=
+deas presented
+        to them. They were made to study inclined planes, electrostatics, a=
+nd so forth,
+        and after two years it was quite stultifying. The problem was wheth=
+er or not we
+        could make a course which would save the more advanced and excited =
+student by
+        maintaining his enthusiasm.
+		</p>
+		</div>
+		<div id=3D"Ch91-S1-p3" class=3D"para">
+		<p class=3D"p">
+		The lectures here are not in any way meant to be a survey course, but are=
+ very
+        serious. I thought to address them to the most intelligent in the c=
+lass and to
+        make sure, if possible, that even the most intelligent student was =
+unable to
+        completely encompass everything that was in the lectures=E2=80=94by=
+ putting in
+        suggestions of applications of the ideas and concepts in various di=
+rections
+        outside the main line of attack. For this reason, though, I tried v=
+ery hard to
+        make all the statements as accurate as possible, to point out in ev=
+ery case where
+        the equations and ideas fitted into the body of physics, and how=E2=
+=80=94when they
+        learned more=E2=80=94things would be modified. I also felt that for=
+ such students it is
+        important to indicate what it is that they should=E2=80=94if they a=
+re sufficiently
+        clever=E2=80=94be able to understand by deduction from what has bee=
+n said before, and
+        what is being put in as something new. When new ideas came in, I wo=
+uld try either
+        to deduce them if they were deducible, or to explain that it&nbsp;<=
+i>was</i> a
+        new idea which hadn=E2=80=99t any basis in terms of things they had=
+ already learned and
+        which was not supposed to be provable=E2=80=94but was just added in=
+.
+		</p>
+		</div>
+		<div id=3D"Ch91-S1-p4" class=3D"para">
+		<p class=3D"p">
+		At the start of these lectures, I assumed that the students knew somethin=
+g
+        when they came out of high school=E2=80=94such things as geometrica=
+l optics, simple
+        chemistry ideas, and so on. I also didn=E2=80=99t see that there wa=
+s any reason to make
+        the lectures in a definite order, in the sense that I would not be =
+allowed to
+        mention something until I was ready to discuss it in detail. There =
+was a great
+        deal of mention of things to come, without complete discussions. Th=
+ese more
+        complete discussions would come later when the preparation became m=
+ore advanced.
+        Examples are the discussions of inductance, and of energy levels, w=
+hich are at
+        first brought in in a very qualitative way and are later developed =
+more
+        completely.
+		</p>
+		</div>
+		<div id=3D"Ch91-S1-p5" class=3D"para">
+		<p class=3D"p">
+		At the same time that I was aiming at the more active student, I also wan=
+ted
+        to take care of the fellow for whom the extra fireworks and side ap=
+plications are
+        merely disquieting and who cannot be expected to learn most of the =
+material in
+        the lecture at all. For such students I wanted there to be at least=
+ a central
+        core or backbone of material which he <i>could</i> get. Even if he =
+didn=E2=80=99t
+        understand everything in a lecture, I hoped he wouldn=E2=80=99t get=
+ nervous. I didn=E2=80=99t
+        expect him to understand everything, but only the central and most =
+direct
+        features. It takes, of course, a certain intelligence on his part t=
+o see which
+        are the central theorems and central ideas, and which are the more =
+advanced side
+        issues and applications which he may understand only in later years=
+.
+		</p>
+		</div>
+		<div id=3D"Ch91-S1-p6" class=3D"para">
+		<p class=3D"p">
+		In giving these lectures there was one serious difficulty: in the way the
+        course was given, there wasn=E2=80=99t any feedback from the studen=
+ts to the lecturer to
+        indicate how well the lectures were going over. This is indeed a ve=
+ry serious
+        difficulty, and I don=E2=80=99t know how good the lectures really a=
+re. The whole thing
+        was essentially an experiment. And if I did it again I wouldn=E2=80=
+=99t do it the same
+        way=E2=80=94I hope I <i>don=E2=80=99t</i> have to do it again! I th=
+ink, though, that things
+        worked out=E2=80=94so far as the physics is concerned=E2=80=94quite=
+ satisfactorily in the
+        first year.
+		</p>
+		</div>
+		<div id=3D"Ch91-S1-p7" class=3D"para">
+		<p class=3D"p">
+		In the second year I was not so satisfied. In the first part of the cours=
+e,
+        dealing with electricity and magnetism, I couldn=E2=80=99t think of=
+ any really unique or
+        different way of doing it=E2=80=94of any way that would be particul=
+arly more exciting
+        than the usual way of presenting it. So I don=E2=80=99t think I did=
+ very much in the
+        lectures on electricity and magnetism. At the end of the second yea=
+r I had
+        originally intended to go on, after the electricity and magnetism, =
+by giving some
+        more lectures on the properties of materials, but mainly to take up=
+ things like
+        fundamental modes, solutions of the diffusion equation, vibrating s=
+ystems,
+        orthogonal functions,&nbsp;=E2=80=A6 developing the first
+        stages of what are usually called =E2=80=9Cthe mathematical methods=
+ of physics.=E2=80=9D
+        In retrospect, I think that if I were doing it again I would go bac=
+k to that
+        original idea. But since it was not planned that I would be giving =
+these lectures
+        again, it was suggested that it might be a good idea to try to give=
+ an
+        introduction to the quantum mechanics=E2=80=94what you will find in=
+ Volume III.
+		</p>
+		</div>
+		<div id=3D"Ch91-S1-p8" class=3D"para">
+		<p class=3D"p">
+		It is perfectly clear that students who will major in physics can wait un=
+til
+        their third year for quantum mechanics. On the other hand, the argu=
+ment was made
+        that many of the students in our course study physics as a backgrou=
+nd for their
+        primary interest in other fields. And the usual way of dealing with=
+ quantum
+        mechanics makes that subject almost unavailable for the great major=
+ity of
+        students because they have to take so long to learn it. Yet, in its=
+ real
+        applications=E2=80=94especially in its more complex applications, s=
+uch as in electrical
+        engineering and chemistry=E2=80=94the full machinery of the differe=
+ntial equation
+        approach is not actually used. So I tried to describe the principle=
+s of quantum
+        mechanics in a way which wouldn=E2=80=99t require that one first kn=
+ow the mathematics of
+        partial differential equations. Even for a physicist I think that i=
+s an
+        interesting thing to try to do=E2=80=94to present quantum mechanics=
+ in this reverse
+        fashion=E2=80=94for several reasons which may be apparent in the le=
+ctures themselves.
+        However, I think that the experiment in the quantum mechanics part =
+was not
+        completely successful=E2=80=94in large part because I really did no=
+t have enough time
+        at the end (I should, for instance, have had three or four more lec=
+tures in order
+        to deal more completely with such matters as energy bands and the s=
+patial
+        dependence of amplitudes). Also, I had never presented the subject =
+this way
+        before, so the lack of feedback was particularly serious. I now bel=
+ieve the
+        quantum mechanics should be given at a later time. Maybe I=E2=80=99=
+ll have a chance to do
+        it again someday. Then I=E2=80=99ll do it right.
+		</p>
+		</div>
+		<div id=3D"Ch91-S1-p9" class=3D"para">
+		<p class=3D"p">
+		The reason there are no lectures on how to solve problems is because ther=
+e
+        were recitation sections. Although I did put in three lectures in t=
+he first year
+        on how to solve problems, they are not included here. Also there wa=
+s a lecture on
+        inertial guidance which certainly belongs after the lecture on rota=
+ting systems,
+        but which was, unfortunately, omitted. The fifth and sixth lectures=
+ are actually
+        due to Matthew Sands, as I was out of town.
+        </p>
+        </div>
+        <div id=3D"Ch91-S1-p10" class=3D"para">
+        <p class=3D"p">
+        The question, of course, is how well
+        this experiment has succeeded. My own point of view=E2=80=94which, =
+however, does not
+        seem to be shared by most of the people who worked with the student=
+s=E2=80=94is
+        pessimistic. I don=E2=80=99t think I did very well by the students.=
+ When I look at the
+        way the majority of the students handled the problems on the examin=
+ations, I
+        think that the system is a failure. Of course, my friends point out=
+ to me that
+        there were one or two dozen students who=E2=80=94very surprisingly=
+=E2=80=94understood almost
+        everything in all of the lectures, and who were quite active in wor=
+king with the
+        material and worrying about the many points in an excited and inter=
+ested way.
+        These people have now, I believe, a first-rate background in physic=
+s=E2=80=94and they
+        are, after all, the ones I was trying to get at. But then,&nbsp;"Th=
+e power of
+        instruction is seldom of much efficacy except in those happy dispos=
+itions where
+        it is almost superfluous.=E2=80=9D&nbsp;(Gibbon)
+		</p>
+		</div>
+		<div id=3D"Ch91-S1-p11" class=3D"para">
+		<p class=3D"p">
+		Still, I didn=E2=80=99t want to leave any student completely behind, as p=
+erhaps I did.
+        I think one way we could help the students more would be by putting=
+ more hard
+        work into developing a set of problems which would elucidate some o=
+f the ideas in
+        the lectures. Problems give a good opportunity to fill out the mate=
+rial of the
+        lectures and make more realistic, more complete, and more settled i=
+n the mind the
+        ideas that have been exposed.
+		</p>
+		</div>
+		<div id=3D"Ch91-S1-p12" class=3D"para">
+		<p class=3D"p">
+		I think, however, that there isn=E2=80=99t any solution to this problem o=
+f education
+        other than to realize that the best teaching can be done only when =
+there is a
+        direct individual relationship between a student and a good teacher=
+=E2=80=94a situation
+        in which the student discusses the ideas, thinks about the things, =
+and talks
+        about the things. It=E2=80=99s impossible to learn very much by sim=
+ply sitting in a
+        lecture, or even by simply doing problems that are assigned. But in=
+ our modern
+        times we have so many students to teach that we have to try to find=
+ some
+        substitute for the ideal. Perhaps my lectures can make some contrib=
+ution. Perhaps
+        in some small place where there are individual teachers and student=
+s, they may
+        get some inspiration or some ideas from the lectures. Perhaps they =
+will have fun
+        thinking them through=E2=80=94or going on to develop some of the id=
+eas further.
+		</p>
+        <br>
+        <p align=3D"right" style=3D"line-height: 100%; margin-bottom: 0">Ri=
+chard P.
+        Feynman<br>
+        June, 1963</p>
+        </div>
+        </div>
+  		</div>
+       =20
+        <footer>
+        <a href=3D"https://www.feynmanlectures.caltech.edu/I_copyright.html=
+">
+        <span>Copyright =C2=A9 1963, 2006, 2013</span>
+        <span>by the California Institute of Technology,</span>
+        <span>Michael A. Gottlieb and Rudolf Pfeiffer</span></a>
+        </footer>
+      </div>
+      </div>
+    </div>
+  =20
+
+
+<div id=3D"helppopdiv" class=3D"popup concealed menupop"></div><div id=3D"g=
+tx-anchor" style=3D"position: absolute; visibility: hidden; left: 560.5px; =
+top: 18.2734px; width: 286.414px; height: 33px;"></div><div class=3D"jfk-bu=
+bble gtx-bubble" role=3D"alertdialog" aria-describedby=3D"bubble-3" style=
+=3D"visibility: visible; left: 587px; top: 61px; opacity: 1;"><div class=3D=
+"jfk-bubble-content-id" id=3D"bubble-3"><div id=3D"gtx-host" style=3D"min-w=
+idth: 200px; max-width: 400px;"><template shadowmode=3D"closed"><div id=3D"=
+bubble-content" style=3D"min-width: 200px; max-width: 400px;" class=3D"gtx-=
+content"><div class=3D"content" style=3D"margin: 0px;"><div id=3D"translati=
+on" style=3D"min-width: 200px; max-width: 400px; display: inline;"><div cla=
+ss=3D"gtx-language"><select class=3D"gtx-lang-selector"><option value=3D"ab=
+">Abkhaz</option><option value=3D"ace">Acehnese</option><option value=3D"ac=
+h">Acholi</option><option value=3D"aa">Afar</option><option value=3D"af">Af=
+rikaans</option><option value=3D"sq">Albanian</option><option value=3D"alz"=
+>Alur</option><option value=3D"am">Amharic</option><option value=3D"ar">Ara=
+bic</option><option value=3D"hy">Armenian</option><option value=3D"as">Assa=
+mese</option><option value=3D"av">Avar</option><option value=3D"awa">Awadhi=
+</option><option value=3D"ay">Aymara</option><option value=3D"az">Azerbaija=
+ni</option><option value=3D"ban">Balinese</option><option value=3D"bal">Bal=
+uchi</option><option value=3D"bm">Bambara</option><option value=3D"bci">Bao=
+ul=C3=A9</option><option value=3D"ba">Bashkir</option><option value=3D"eu">=
+Basque</option><option value=3D"btx">Batak Karo</option><option value=3D"bt=
+s">Batak Simalungun</option><option value=3D"bbc">Batak Toba</option><optio=
+n value=3D"be">Belarusian</option><option value=3D"bem">Bemba</option><opti=
+on value=3D"bn">Bengali</option><option value=3D"bew">Betawi</option><optio=
+n value=3D"bho">Bhojpuri</option><option value=3D"bik">Bikol</option><optio=
+n value=3D"bs">Bosnian</option><option value=3D"br">Breton</option><option =
+value=3D"bg">Bulgarian</option><option value=3D"bua">Buryat</option><option=
+ value=3D"yue">Cantonese</option><option value=3D"ca">Catalan</option><opti=
+on value=3D"ceb">Cebuano</option><option value=3D"ch">Chamorro</option><opt=
+ion value=3D"ce">Chechen</option><option value=3D"ny">Chichewa</option><opt=
+ion value=3D"zh-CN">Chinese</option><option value=3D"chk">Chuukese</option>=
+<option value=3D"cv">Chuvash</option><option value=3D"co">Corsican</option>=
+<option value=3D"crh">Crimean Tatar (Cyrillic)</option><option value=3D"crh=
+-Latn">Crimean Tatar (Latin)</option><option value=3D"hr">Croatian</option>=
+<option value=3D"cs">Czech</option><option value=3D"da">Danish</option><opt=
+ion value=3D"fa-AF">Dari</option><option value=3D"auto">Detect language</op=
+tion><option value=3D"dv">Dhivehi</option><option value=3D"din">Dinka</opti=
+on><option value=3D"doi">Dogri</option><option value=3D"dov">Dombe</option>=
+<option value=3D"nl">Dutch</option><option value=3D"dyu">Dyula</option><opt=
+ion value=3D"dz">Dzongkha</option><option value=3D"en" selected=3D"">Englis=
+h</option><option value=3D"eo">Esperanto</option><option value=3D"et">Eston=
+ian</option><option value=3D"ee">Ewe</option><option value=3D"fo">Faroese</=
+option><option value=3D"fj">Fijian</option><option value=3D"tl">Filipino</o=
+ption><option value=3D"fi">Finnish</option><option value=3D"fon">Fon</optio=
+n><option value=3D"fr">French</option><option value=3D"fr-CA">French (Canad=
+a)</option><option value=3D"fy">Frisian</option><option value=3D"fur">Friul=
+ian</option><option value=3D"ff">Fulani</option><option value=3D"gaa">Ga</o=
+ption><option value=3D"gl">Galician</option><option value=3D"ka">Georgian</=
+option><option value=3D"de">German</option><option value=3D"el">Greek</opti=
+on><option value=3D"gn">Guarani</option><option value=3D"gu">Gujarati</opti=
+on><option value=3D"ht">Haitian Creole</option><option value=3D"cnh">Hakha =
+Chin</option><option value=3D"ha">Hausa</option><option value=3D"haw">Hawai=
+ian</option><option value=3D"iw">Hebrew</option><option value=3D"hil">Hilig=
+aynon</option><option value=3D"hi">Hindi</option><option value=3D"hmn">Hmon=
+g</option><option value=3D"hu">Hungarian</option><option value=3D"hrx">Huns=
+rik</option><option value=3D"iba">Iban</option><option value=3D"is">Iceland=
+ic</option><option value=3D"ig">Igbo</option><option value=3D"ilo">Ilocano<=
+/option><option value=3D"id">Indonesian</option><option value=3D"iu-Latn">I=
+nuktut (Latin)</option><option value=3D"iu">Inuktut (Syllabics)</option><op=
+tion value=3D"ga">Irish</option><option value=3D"it">Italian</option><optio=
+n value=3D"jam">Jamaican Patois</option><option value=3D"ja">Japanese</opti=
+on><option value=3D"jw">Javanese</option><option value=3D"kac">Jingpo</opti=
+on><option value=3D"kl">Kalaallisut</option><option value=3D"kn">Kannada</o=
+ption><option value=3D"kr">Kanuri</option><option value=3D"pam">Kapampangan=
+</option><option value=3D"kk">Kazakh</option><option value=3D"kha">Khasi</o=
+ption><option value=3D"km">Khmer</option><option value=3D"cgg">Kiga</option=
+><option value=3D"kg">Kikongo</option><option value=3D"rw">Kinyarwanda</opt=
+ion><option value=3D"ktu">Kituba</option><option value=3D"trp">Kokborok</op=
+tion><option value=3D"kv">Komi</option><option value=3D"gom">Konkani</optio=
+n><option value=3D"ko">Korean</option><option value=3D"kri">Krio</option><o=
+ption value=3D"ku">Kurdish (Kurmanji)</option><option value=3D"ckb">Kurdish=
+ (Sorani)</option><option value=3D"ky">Kyrgyz</option><option value=3D"lo">=
+Lao</option><option value=3D"ltg">Latgalian</option><option value=3D"la">La=
+tin</option><option value=3D"lv">Latvian</option><option value=3D"lij">Ligu=
+rian</option><option value=3D"li">Limburgish</option><option value=3D"ln">L=
+ingala</option><option value=3D"lt">Lithuanian</option><option value=3D"lmo=
+">Lombard</option><option value=3D"lg">Luganda</option><option value=3D"luo=
+">Luo</option><option value=3D"lb">Luxembourgish</option><option value=3D"m=
+k">Macedonian</option><option value=3D"mad">Madurese</option><option value=
+=3D"mai">Maithili</option><option value=3D"mak">Makassar</option><option va=
+lue=3D"mg">Malagasy</option><option value=3D"ms">Malay</option><option valu=
+e=3D"ms-Arab">Malay (Jawi)</option><option value=3D"ml">Malayalam</option><=
+option value=3D"mt">Maltese</option><option value=3D"mam">Mam</option><opti=
+on value=3D"gv">Manx</option><option value=3D"mi">Maori</option><option val=
+ue=3D"mr">Marathi</option><option value=3D"mh">Marshallese</option><option =
+value=3D"mwr">Marwadi</option><option value=3D"mfe">Mauritian Creole</optio=
+n><option value=3D"chm">Meadow Mari</option><option value=3D"mni-Mtei">Meit=
+eilon (Manipuri)</option><option value=3D"min">Minang</option><option value=
+=3D"lus">Mizo</option><option value=3D"mn">Mongolian</option><option value=
+=3D"my">Myanmar (Burmese)</option><option value=3D"nhe">Nahuatl (Eastern Hu=
+asteca)</option><option value=3D"ndc-ZW">Ndau</option><option value=3D"nr">=
+Ndebele (South)</option><option value=3D"new">Nepalbhasa (Newari)</option><=
+option value=3D"ne">Nepali</option><option value=3D"bm-Nkoo">NKo</option><o=
+ption value=3D"no">Norwegian</option><option value=3D"nus">Nuer</option><op=
+tion value=3D"oc">Occitan</option><option value=3D"or">Odia (Oriya)</option=
+><option value=3D"om">Oromo</option><option value=3D"os">Ossetian</option><=
+option value=3D"pag">Pangasinan</option><option value=3D"pap">Papiamento</o=
+ption><option value=3D"ps">Pashto</option><option value=3D"fa">Persian</opt=
+ion><option value=3D"pl">Polish</option><option value=3D"pt">Portuguese (Br=
+azil)</option><option value=3D"pt-PT">Portuguese (Portugal)</option><option=
+ value=3D"pa">Punjabi (Gurmukhi)</option><option value=3D"pa-Arab">Punjabi =
+(Shahmukhi)</option><option value=3D"qu">Quechua</option><option value=3D"k=
+ek">Q=CA=BCeqchi=CA=BC</option><option value=3D"rom">Romani</option><option=
+ value=3D"ro">Romanian</option><option value=3D"rn">Rundi</option><option v=
+alue=3D"ru">Russian</option><option value=3D"se">Sami (North)</option><opti=
+on value=3D"sm">Samoan</option><option value=3D"sg">Sango</option><option v=
+alue=3D"sa">Sanskrit</option><option value=3D"sat-Latn">Santali (Latin)</op=
+tion><option value=3D"sat">Santali (Ol Chiki)</option><option value=3D"gd">=
+Scots Gaelic</option><option value=3D"nso">Sepedi</option><option value=3D"=
+sr">Serbian</option><option value=3D"st">Sesotho</option><option value=3D"c=
+rs">Seychellois Creole</option><option value=3D"shn">Shan</option><option v=
+alue=3D"sn">Shona</option><option value=3D"scn">Sicilian</option><option va=
+lue=3D"szl">Silesian</option><option value=3D"sd">Sindhi</option><option va=
+lue=3D"si">Sinhala</option><option value=3D"sk">Slovak</option><option valu=
+e=3D"sl">Slovenian</option><option value=3D"so">Somali</option><option valu=
+e=3D"es">Spanish</option><option value=3D"su">Sundanese</option><option val=
+ue=3D"sus">Susu</option><option value=3D"sw">Swahili</option><option value=
+=3D"ss">Swati</option><option value=3D"sv">Swedish</option><option value=3D=
+"ty">Tahitian</option><option value=3D"tg">Tajik</option><option value=3D"b=
+er-Latn">Tamazight</option><option value=3D"ber">Tamazight (Tifinagh)</opti=
+on><option value=3D"ta">Tamil</option><option value=3D"tt">Tatar</option><o=
+ption value=3D"te">Telugu</option><option value=3D"tet">Tetum</option><opti=
+on value=3D"th">Thai</option><option value=3D"bo">Tibetan</option><option v=
+alue=3D"ti">Tigrinya</option><option value=3D"tiv">Tiv</option><option valu=
+e=3D"tpi">Tok Pisin</option><option value=3D"to">Tongan</option><option val=
+ue=3D"lua">Tshiluba</option><option value=3D"ts">Tsonga</option><option val=
+ue=3D"tn">Tswana</option><option value=3D"tcy">Tulu</option><option value=
+=3D"tum">Tumbuka</option><option value=3D"tr">Turkish</option><option value=
+=3D"tk">Turkmen</option><option value=3D"tyv">Tuvan</option><option value=
+=3D"ak">Twi</option><option value=3D"udm">Udmurt</option><option value=3D"u=
+k">Ukrainian</option><option value=3D"ur">Urdu</option><option value=3D"ug"=
+>Uyghur</option><option value=3D"uz">Uzbek</option><option value=3D"ve">Ven=
+da</option><option value=3D"vec">Venetian</option><option value=3D"vi">Viet=
+namese</option><option value=3D"war">Waray</option><option value=3D"cy">Wel=
+sh</option><option value=3D"wo">Wolof</option><option value=3D"xh">Xhosa</o=
+ption><option value=3D"sah">Yakut</option><option value=3D"yi">Yiddish</opt=
+ion><option value=3D"yo">Yoruba</option><option value=3D"yua">Yucatec Maya<=
+/option><option value=3D"zap">Zapotec</option><option value=3D"zu">Zulu</op=
+tion></select></div><div class=3D"gtx-source-audio jfk-button jfk-button-fl=
+at gtx-audio-button" role=3D"button" style=3D"user-select: none;" tabindex=
+=3D"0"><div class=3D"jfk-button-img"></div></div><div class=3D"gtx-body">Fe=
+ynman=E2=80=99s Preface</div><br><div class=3D"gtx-language">VIETNAMESE</di=
+v><div class=3D"gtx-target-audio jfk-button jfk-button-flat gtx-audio-butto=
+n" role=3D"button" style=3D"user-select: none;" tabindex=3D"0"><div class=
+=3D"jfk-button-img"></div></div><div class=3D"gtx-body">L=E1=BB=9Di t=E1=BB=
+=B1a c=E1=BB=A7a Feynman</div><table style=3D"width: 95%"></table><br><a id=
+=3D"off" class=3D"gtx-a" target=3D"_blank">EXTENSION OPTIONS</a><a id=3D"mo=
+re" class=3D"gtx-a" target=3D"_blank" href=3D"https://translate.google.com/=
+?source=3Dgtx_m#en/vi/Feynman%E2%80%99s%20Preface" style=3D"color: rgb(162,=
+ 162, 162); float: right; padding-top: 16px;">MORE =C2=BB</a></div></div></=
+div></template></div></div><div class=3D"jfk-bubble-closebtn-id jfk-bubble-=
+closebtn" aria-label=3D"Close" role=3D"button" tabindex=3D"0"></div><div cl=
+ass=3D"jfk-bubble-arrow-id jfk-bubble-arrow jfk-bubble-arrowup" style=3D"le=
+ft: 116.5px;"><div class=3D"jfk-bubble-arrowimplbefore"></div><div class=3D=
+"jfk-bubble-arrowimplafter"></div></div></div></body></html>
+------MultipartBoundary--PE2mtugaaF0Z7SbYMvvTkwGbKwWufyEzWtsSJSRe0k----
+Content-Type: image/jpeg
+Content-Transfer-Encoding: base64
+Content-Location: https://www.feynmanlectures.caltech.edu/img/Feynman.jpg
+
+/9j/4AAQSkZJRgABAAEBLAEsAAD//gAfTEVBRCBUZWNobm9sb2dpZXMgSW5jLiBWMS4wMQD/2wCE
+AAgGBgcGBQgHBwcKCQgKDRYODQwMDRsTFBAWIBwiIR8cHx4jKDMrIyYwJh4fLD0tMDU2OTo5Iis/
+Qz44QzM4OTcBCQoKDQsNGg4OGjckHyQ3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3
+Nzc3Nzc3Nzc3Nzc3Nzc3N//+AB4CAAAAAgAAAAQAAABaAAAAAwAAAAQAAAAAAAAA/8QBogAAAQUB
+AQEBAQEAAAAAAAAAAAECAwQFBgcICQoLAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgsQAAIB
+AwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBka
+JSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SV
+lpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX2
+9/j5+hEAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLR
+ChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOE
+hYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn
+6Onq8vP09fb3+Pn6/8AAEQgBjgGJAwERAAIRAQMRAf/aAAwDAQACEQMRAD8A8ZkGMcjn3oAgNACU
+AMNACUAN6UAIaAHDnj0oASgAJ6cUAGaACgBc0AFADu1ACigBwoAcKAFFADhQA8UAKPSgB1ABigAH
+tQAoFADgKADFAC0AI2AKAGGgBcUAJQAUABoAWgBCaAGk0AMNADDQAGgBOtACNxQAlAB0oAWgBaAH
+CgCeHiQYoA6/7O3pQBxknWgCBjigBuaAEJoAGBQ4IwaAGUAJQAA0ALQAvQ4oATFAAKAFoABQAtAD
+ulACg0AOFAC0APWgBwoAdQA79KAFoAMcUAOxxQBYt7S5usrBE7gdcDgfX0oA2rfw2jWck8t/EjIO
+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
+ANKgD//Z
+
+------MultipartBoundary--PE2mtugaaF0Z7SbYMvvTkwGbKwWufyEzWtsSJSRe0k----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: https://www.feynmanlectures.caltech.edu/img/help36.png
+
+iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJ
+bWFnZVJlYWR5ccllPAAAA4RpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdp
+bj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6
+eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDcuMS1jMDAwIDc5LmVk
+YTJiM2ZhYywgMjAyMS8xMS8xNy0xNzoyMzoxOSAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRm
+PSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNj
+cmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFw
+LzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUv
+UmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHht
+cE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo2YmFhZDZhMS0yY2M0LTQwNDAtYmI4MS03
+ZmU5YzU0YmY3ZjAiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6MDVCNTlCRTgzRTg0MTFFREE2
+QURCQkZCQjg4MjFGNzAiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6MDVCNTlCRTczRTg0MTFF
+REE2QURCQkZCQjg4MjFGNzAiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIDIzLjEg
+KFdpbmRvd3MpIj4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6
+OTMxZjVlMGEtYTkxNi1hOTRkLWE1MjYtMzQ3NzJhZjE4ZjY3IiBzdFJlZjpkb2N1bWVudElEPSJh
+ZG9iZTpkb2NpZDpwaG90b3Nob3A6N2NjMTFjMzUtODE1Ni04MTQ4LTkwZTUtMmVlMTUxYzlkY2Vm
+Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQg
+ZW5kPSJyIj8+agIl6gAAAyZJREFUeNrsmEloFEEUhqdNXCKijkSMCIoi4hLNYdSIB0HNXCRG0BgP
+bogyg+KKWwQVRAVH8KIXk7gi7h5yEBVnkkNAo2jEg4iCiSG4omZwX2P7F/wDRdM1Vd0zSoQ8+Kjq
+nkrV31XvVb2KZdt2oDNZt0Ansy5B/52gXOeLo5b1z0UslwIr12cfOWAGKAFFYAjoDT6AVnAPXAFN
+Xju2nGGvmaFeYDVYTxE6ewD2gvPAzvYMTQGnwEg+PwK1oBE8BZ9BkL9PA+WgEJwFq8Ai0JatGVos
+fgLd+dVbwFVN3z3AErAbFIC3oBTcTjdDJlG2EJykmBoQMhAj7Ac4wlm6BvLBdTApk7AvoggxbTtB
+hAPJJt5dAM30k3Y+R/j7OzAbnAN9wUUwwM+S5XB6xYycpg/IJt5XsVRZNYhKS9gAirn8K7wu2QIO
+1iZ16hSUEiPCuxLEQItj9kLSEi4F38EyMNrrkq1juYsR5Pb1ggowkWIqWZetRKo/Bsc47hovgoaD
+yeA9OJNGdJQ+kc6SjucTLCvcxlcJms4yDr552KuC/JuAtJTVjjZ3wAtG3QRTQWNZ3vUgZj4jTfar
+sEs74cE3WS80FVTA8pmhmCqGepDPMYpJKtqn+s3XnvZSyAvrMBCzT9pzkvSNhMGmmdoKjAR9ZNnf
+QFBEqocNT/iBLNtNl+yJw5dMrcWw3ThVe9UMNbrsISqL0ZET9KGkpv0g7lUdbkGjEnQLvAFjOFiT
+RpAXm8eVqWNCZ7RkP3nCC9thMIiYya1SlKmsJ9jIeo3Xo+MA+ATmgLkaMXFGW1wjaDsYAR6CS14F
+vWIHAc7WeEW7kKLutDKwjb6zUrWl6PKhg0xT+/DrpyoO2QSdOarop5x5tdjf9jAN8ZWg2cwY6xgd
+9WAzyHMcnmEmXc5zS+zEh7mLiwvCIWYPGV0Uv4BZHEw45X4m+BvAMEWfxWzXzFn7BTaBteluH36u
+QaV09lHSu5fc4L6Cfrx1yNHWwNzq/t+4KF7mBbCMKe1MMJjI9pyJ/XFwI6OrtIH9pqPXcnmG8tKY
+x21C3NFeZ+1u70NcK8mKWV3/QdPYHwEGAO4jxZO258lUAAAAAElFTkSuQmCC
+
+------MultipartBoundary--PE2mtugaaF0Z7SbYMvvTkwGbKwWufyEzWtsSJSRe0k----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: https://www.feynmanlectures.caltech.edu/img/stretch36.png
+
+iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJ
+bWFnZVJlYWR5ccllPAAAAyZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdp
+bj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6
+eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNi1jMTQ1IDc5LjE2
+MzQ5OSwgMjAxOC8wOC8xMy0xNjo0MDoyMiAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJo
+dHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlw
+dGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAv
+IiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RS
+ZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpD
+cmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTkgKFdpbmRvd3MpIiB4bXBNTTpJbnN0
+YW5jZUlEPSJ4bXAuaWlkOkZCMjA0NDREMkFFQjExRTlCQjM0QzMyRDBBMzNEMjhDIiB4bXBNTTpE
+b2N1bWVudElEPSJ4bXAuZGlkOkZCMjA0NDRFMkFFQjExRTlCQjM0QzMyRDBBMzNEMjhDIj4gPHht
+cE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6RkIyMDQ0NEIyQUVCMTFF
+OUJCMzRDMzJEMEEzM0QyOEMiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6RkIyMDQ0NEMyQUVC
+MTFFOUJCMzRDMzJEMEEzM0QyOEMiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94
+OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz4R7WmtAAAC60lEQVR42uxXMWsVQRDeCzaChVeo
+8ETRK7Syin9AfIIggo3WFo9LpaQQ7qyiVu+BiIIW74xYCskfENRGsJHYKKR8jUXUwkMJioU8v/Vm
+dDLu7rszF4nwBr7s7e28uZlvZ2Y30Xg8NttJZsw2k6lD/51DOx5Ekc3qO8Aa0AdyIKPxFbBCzyWQ
+AqeAj8JGrmxaGyMgoflxYEnMRzQmysZOYMEsGjMGbvMKnmMLej6xWDln+J0U1zuXaD2PrWvWl8j+
+IYZeUCS5iNSIaHMxHwIDmpekGwsmmWn5vq9GQzsxoN90NjDEzFhGLDMykr9lh+ylIX3xjT8YWlPM
+lCI6a7QQ0aWkU5CeIV3On0I8G8UwMzhQ+u4c8jEj34WY0zri3axloQlD16l6eJ/nzG+jXYokFVXR
+V1XC7J0HlsU6MzoQ9jKRgyzBKrN5NBuIJm7aXzRrxFgWYmj1V6ZXUX0DvlBFGWJwQbFSqtyJRW7o
+Cu2rCubfD2Uf0p36q2iMZ4RyLtaM2L6YdHl77QcuCYdjWmMH95NO6W2sri1zJGOmt9GVuKHWwHZ8
+2+9rjEOViHxMzAl6ZfQsqWoBRqyXxGLiKAAjdDresvckYZCROusT5sGy9zWvrog08SQtMzkSzVO3
+gEKUP7/v+MreWfJNmXId0E2PjlW1/6mYF559l0fGBWJLN8yMGmVKrOWklwpmw0fHJGZC+eA6YiZc
+O5hR7/WjFJElKirjuUZwb1pSx4q+dvCFbUX1oC59vz5Dm5UaufmToZmAwh7gYFsO9aqKfQObxxpf
+8vGjAxieAUdbJmof8Aj2T9Z2CMpHMDwGLiOqJ216A3tvMZwGbuI755z/dShn9mJ4CbwG5jGf36KU
+egc8hP11OPnU6xAWP0DpFp1hV+mE3wq5Yqrqfh5kiJy6Aafe4/G+vYJg/qnFSosw3AV2AWdh+3ut
+pO5VZ9E96g9tymFgHbjocsaKbYyHMH7ubfxv9J8L/NhtKkxlKpuSHwIMABLNOjH7CgvzAAAAAElF
+TkSuQmCC
+
+------MultipartBoundary--PE2mtugaaF0Z7SbYMvvTkwGbKwWufyEzWtsSJSRe0k----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: https://www.feynmanlectures.caltech.edu/img/darkmode36.png
+
+iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJ
+bWFnZVJlYWR5ccllPAAAAyZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdp
+bj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6
+eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNi1jMTQ1IDc5LjE2
+MzQ5OSwgMjAxOC8wOC8xMy0xNjo0MDoyMiAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJo
+dHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlw
+dGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEu
+MC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVz
+b3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1N
+OkRvY3VtZW50SUQ9InhtcC5kaWQ6Njg4M0JGQjBEMTE2MTFFQUJBRTFFODExNTk0NEI2QkEiIHht
+cE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6Njg4M0JGQUZEMTE2MTFFQUJBRTFFODExNTk0NEI2QkEi
+IHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTkgKFdpbmRvd3MpIj4gPHht
+cE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6MzREOTI2NjdEMEU5MTFF
+QTlENkJEMUU3RURFMTIwQTciIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6MzREOTI2NjhEMEU5
+MTFFQTlENkJEMUU3RURFMTIwQTciLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94
+OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz42OnnMAAABwklEQVR42uzYzStEURgG8DkMdiiF
+lKaUCQmJYilJUVay8FWyoyywUDb+AnasZGNj53MhxUIJKbKRmJQ0ISRlwuB6Tr1Tt9s503S7zjs0
+p35NvedO83TPPR93hGVZvmRqab4ka6lAfy6QX9cxL4Q9dD6UQQEU0vce4QEuIQTReD80mODk8Sdw
+zTdE4AMCMEDhYn0yzB5swApd57oJ3bS33SFnk3dpBMYh01aXQbZgDM7d3iE3z9AdTEIn3NrqMlw7
+rNKn8Yd6DXrg3lEPwiI0c8yybZgA53jkwjTUcUz7BVhS1KtgimsdmoUnRb0F+jgC7cKxoi4f9A6u
+lXpdU6+GCo5A+/CpqJcS44Gu4EvTF+AI9KqY/rGWxREo3o9GOQIVQ7qm75kjUC1kaPpeOAK1aeqn
+cGQ6UDk0avpO4Np0oCEoUtTliXLO9Eot96t+Td8yLZjGAgXpmJGt2d+GTe72NXQQq1T0HUC3m/O1
+20C9dFStV/QdQhfcePoapLguj3buUWhVvJmEYYaG0Pv3Mtt2UAINtM40QQ680VknRHZo+MK/9qJI
+7R3OyCbt2jKQoOG+oKGJeLW6itTfMalA/y3QjwADAKqFW9rSJg8vAAAAAElFTkSuQmCC
+
+------MultipartBoundary--PE2mtugaaF0Z7SbYMvvTkwGbKwWufyEzWtsSJSRe0k----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: https://www.feynmanlectures.caltech.edu/img/slide36.png
+
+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
+
+------MultipartBoundary--PE2mtugaaF0Z7SbYMvvTkwGbKwWufyEzWtsSJSRe0k----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: https://www.feynmanlectures.caltech.edu/img/email16.png
+
+iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJ
+bWFnZVJlYWR5ccllPAAAAyZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdp
+bj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6
+eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNi1jMTQ1IDc5LjE2
+MzQ5OSwgMjAxOC8wOC8xMy0xNjo0MDoyMiAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJo
+dHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlw
+dGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAv
+IiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RS
+ZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpD
+cmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTkgKFdpbmRvd3MpIiB4bXBNTTpJbnN0
+YW5jZUlEPSJ4bXAuaWlkOkYyRTU5RkRGMkE0MjExRTlBNUVDRDZBRUVFNDZGMjRDIiB4bXBNTTpE
+b2N1bWVudElEPSJ4bXAuZGlkOkYyRTU5RkUwMkE0MjExRTlBNUVDRDZBRUVFNDZGMjRDIj4gPHht
+cE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6RjJFNTlGREQyQTQyMTFF
+OUE1RUNENkFFRUU0NkYyNEMiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6RjJFNTlGREUyQTQy
+MTFFOUE1RUNENkFFRUU0NkYyNEMiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94
+OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz47q2h8AAABx0lEQVR42qSTSyjnURTH78/rPxHl
+/SjZUGo2NqSx8shzJYbUyOa/EGWhrKwkZWOhbMjMRpSRkveKiGKUldjQlCQiZeQ9038+Z37ncpXd
+3Pr8vvd377nnd+455+eFQiHzPyNCHp7nvVkcNSYdaYVyyNXlMPgJizAUNObULroHw6FHDbOgC5Ix
+jkcToRM+wQF2Nf8+LleQCFgI8L4A+VDLoZX3QsZOwh2BL2Ib4ewNQSlU28MYxyDNUAFpcALL0CF2
+0B2mhgUI58x3Hku6JgaHUAdzUAj1kIPNPTotObI5aFUd1sNlyKzxI2g0mjAdO6rHkGAdlMBv2ORw
+FPoNwmGGr12hRY6DbdVo+GUdSMYvMX5EKyFT13fVYYu+nwX9PMj4KB+0SXS7Kc+Z30Cf4/CHXjEB
+qYImG8EFpOpGwHEwCBnwrO/X2KSgEzBONAvWwZbx6/vZvNb/Fvq1jEe6JvNdrUrbSyN99bwG5pNy
+R72CZP886DuRkD8g2XCnXRrJ3pPbylOwoc2yBrH2sPEb5AH2jF//MWi3e24rJ2sUxZrUVVjX/MRp
+i8vPNQC9OPzzxoH9mbTzpGzSnUnGL+0+zItJ0G+gl/FXgAEAlUN1WbQhGS0AAAAASUVORK5CYII=
+
+------MultipartBoundary--PE2mtugaaF0Z7SbYMvvTkwGbKwWufyEzWtsSJSRe0k----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: https://www.feynmanlectures.caltech.edu/img/fb16.png
+
+iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJ
+bWFnZVJlYWR5ccllPAAAAyZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdp
+bj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6
+eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNi1jMTQ1IDc5LjE2
+MzQ5OSwgMjAxOC8wOC8xMy0xNjo0MDoyMiAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJo
+dHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlw
+dGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAv
+IiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RS
+ZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpD
+cmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTkgKFdpbmRvd3MpIiB4bXBNTTpJbnN0
+YW5jZUlEPSJ4bXAuaWlkOkVGMUE0QzQxMkE0MjExRTlCNzU3QkY1RUFDOEZGNjU0IiB4bXBNTTpE
+b2N1bWVudElEPSJ4bXAuZGlkOkVGMUE0QzQyMkE0MjExRTlCNzU3QkY1RUFDOEZGNjU0Ij4gPHht
+cE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6RUYxQTRDM0YyQTQyMTFF
+OUI3NTdCRjVFQUM4RkY2NTQiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6RUYxQTRDNDAyQTQy
+MTFFOUI3NTdCRjVFQUM4RkY2NTQiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94
+OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz5/EHjqAAAAxElEQVR42mL8//8/AyWABUTMZWS8
+B6QUSdR7P/n/fyUmKEeRDMvBepiIVLwBiM2hmrwxvEAAXALikBQGhr8gzhwGBgFSDdgL0gzUqAdk
+bwdiPlIN+ASllYBYCmss4AA3gXgFEB+A8m8AcSMQqwFxJEwRIygdAKMRW2LYCHR6ALog0CtAYYbZ
+IDYwGhnxuUAZqLgASJ8A6jgBZCsD2b5A7IasCF806gBxPxB7QPm6UL4nsQYQBQaPAffJ0HsfHo2U
+AIAAAwDEjCsYoxAcAAAAAABJRU5ErkJggg==
+
+------MultipartBoundary--PE2mtugaaF0Z7SbYMvvTkwGbKwWufyEzWtsSJSRe0k----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: https://www.feynmanlectures.caltech.edu/img/twit16.png
+
+iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJ
+bWFnZVJlYWR5ccllPAAAAyZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdp
+bj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6
+eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNi1jMTQ1IDc5LjE2
+MzQ5OSwgMjAxOC8wOC8xMy0xNjo0MDoyMiAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJo
+dHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlw
+dGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAv
+IiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RS
+ZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpD
+cmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTkgKFdpbmRvd3MpIiB4bXBNTTpJbnN0
+YW5jZUlEPSJ4bXAuaWlkOkU5NzY0ODczMkE0MjExRTk5ODlCODA1RDU3NEQ0OTExIiB4bXBNTTpE
+b2N1bWVudElEPSJ4bXAuZGlkOkU5NzY0ODc0MkE0MjExRTk5ODlCODA1RDU3NEQ0OTExIj4gPHht
+cE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6RTk3NjQ4NzEyQTQyMTFF
+OTk4OUI4MDVENTc0RDQ5MTEiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6RTk3NjQ4NzIyQTQy
+MTFFOTk4OUI4MDVENTc0RDQ5MTEiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94
+OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz74fKUXAAABI0lEQVR42mL8//8/AyWAcQ4DgwCQ
+5klhYHiCTQFQPg5INQGxPBCfBeJaIOYG4u/J//9vZQIy/ID4AFChGhbNnkBqIVQzCBgD8TYgngzE
+4iABkAHsQKwMMh2ooQCIOZDMiMXlciC+APOCDJC+CcRcUMm3QLwJiE8DMdBnDEZYDGgCStSDwo8F
+yNEF4stAbA6VFAbiRCjGBd7CGCAvPEXSTCw4BTcA6JRLQLoEiP8QqfkJ1HtwF4DAdiC+QqQBvUBL
+/6IYABS4hmwqHgBSMxU9OpDj3QNILWeAJC50cBeI7VMgYQYG4FiYA0lIckBsAcSBSNGJDNYDcWoK
+UujDACga90HjG5QefkENAAXoLSA+AcRzgZLHcOYFSjMTEwOFgGIDAAIMAGhVQqndkKMCAAAAAElF
+TkSuQmCC
+
+------MultipartBoundary--PE2mtugaaF0Z7SbYMvvTkwGbKwWufyEzWtsSJSRe0k----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: https://www.feynmanlectures.caltech.edu/img/contact16.png
+
+iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJ
+bWFnZVJlYWR5ccllPAAAAyNpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdp
+bj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6
+eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDYuMC1jMDA1IDc5LjE2
+NDU5MCwgMjAyMC8xMi8wOS0xMTo1Nzo0NCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJo
+dHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlw
+dGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAv
+IiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RS
+ZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpD
+cmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIDIyLjEgKFdpbmRvd3MpIiB4bXBNTTpJbnN0YW5j
+ZUlEPSJ4bXAuaWlkOjdFMUM1QUQ5QTc2NjExRUJCMDAyRTI3MjI2N0VGMzJGIiB4bXBNTTpEb2N1
+bWVudElEPSJ4bXAuZGlkOjdFMUM1QURBQTc2NjExRUJCMDAyRTI3MjI2N0VGMzJGIj4gPHhtcE1N
+OkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6N0UxQzVBRDdBNzY2MTFFQkIw
+MDJFMjcyMjY3RUYzMkYiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6N0UxQzVBRDhBNzY2MTFF
+QkIwMDJFMjcyMjY3RUYzMkYiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94Onht
+cG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz5fxIgvAAABBUlEQVR42mL8//8/AyMjIwMymMPAIAuk
+eoDYB4g5gPgkEJenMDAcRlYH1otuAFCzGJA6wwAxBBn8AWI3oCH7kQ1gYsAExVg0gwALEPejC2Iz
+wJEBN9AHulCIkAH/GfCDf4QMOIBH8wVgGHwgZAAo9B9hEf8NxAXEhMEbILYE4mVA/AWq8RA0bA6h
+K4ZHIzBwQHFZCsSpQOwJdOodtLShAqS2A/FsIO5OAcciajROBOJOBojCA1ANyJoPQOU6oWoRLpjL
+yOgLZG9Cc909ILaHskFOV0ST90v+/38zzAVFWMJCCWrrASya4XpYoBxrHNGmjCdKrZFjgZWBdMCK
+KxpJAhQbABBgAO+QQ1P7JT+CAAAAAElFTkSuQmCC
+
+------MultipartBoundary--PE2mtugaaF0Z7SbYMvvTkwGbKwWufyEzWtsSJSRe0k----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: https://www.feynmanlectures.caltech.edu/img/info16.png
+
+iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJ
+bWFnZVJlYWR5ccllPAAAAyNpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdp
+bj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6
+eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDYuMC1jMDA1IDc5LjE2
+NDU5MCwgMjAyMC8xMi8wOS0xMTo1Nzo0NCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJo
+dHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlw
+dGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAv
+IiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RS
+ZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpD
+cmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIDIyLjEgKFdpbmRvd3MpIiB4bXBNTTpJbnN0YW5j
+ZUlEPSJ4bXAuaWlkOjgzNUE3MTY5QTc2NjExRUJCNkM1QkM2NkJGMDFBMTAyIiB4bXBNTTpEb2N1
+bWVudElEPSJ4bXAuZGlkOjgzNUE3MTZBQTc2NjExRUJCNkM1QkM2NkJGMDFBMTAyIj4gPHhtcE1N
+OkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6ODM1QTcxNjdBNzY2MTFFQkI2
+QzVCQzY2QkYwMUExMDIiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6ODM1QTcxNjhBNzY2MTFF
+QkI2QzVCQzY2QkYwMUExMDIiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94Onht
+cG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz6XklRwAAABRUlEQVR42pyTvUoDQRSFJ1ta+AIpLFQk
+WBgQDKTVWKuxSWFlEAQrH8TKIoQIAcFKjLXiC9hICgv/Cgm2KSwsXb+jR5ksCmsufDvL3nvO7Mzc
+KYRMdEJYYmhCDYr+/AKXSpO4jusLkXCSoQUN6EMP7pyeg3VYgBPYxej1x8DiK5iGHZKn4ZegbpOh
+DY+wIpPEuZbF1ViMYAgpLIavdSlXhRlrPosqLtoIOUO11lQSb1ifx1leA9dqn5qJd7v3x0wjS8iE
+NLXER3Uf/h/SFGWQhvEjlcEASmOIpRnI4ALqnaipcpyCauvSJm6MkjswbzSsaSccyQ0vXTUGzuUc
+s5fdRF1pv1t5wktRr+/BMcn3jFB/uwWH7oFVat7iyySTA90FeIJzeHB6Ftbc7lryvsQjtzEymmfY
+hmWY8udnX7YjhLdx/YcAAwC69FI00g/kGwAAAABJRU5ErkJggg==
+
+------MultipartBoundary--PE2mtugaaF0Z7SbYMvvTkwGbKwWufyEzWtsSJSRe0k----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: https://www.feynmanlectures.caltech.edu/img/buy16.png
+
+iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJ
+bWFnZVJlYWR5ccllPAAAAyNpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdp
+bj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6
+eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDYuMC1jMDA1IDc5LjE2
+NDU5MCwgMjAyMC8xMi8wOS0xMTo1Nzo0NCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJo
+dHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlw
+dGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAv
+IiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RS
+ZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpD
+cmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIDIyLjEgKFdpbmRvd3MpIiB4bXBNTTpJbnN0YW5j
+ZUlEPSJ4bXAuaWlkOjg3RDI3MUIwQTc2NjExRUI5MzFCRTk4QjlENEM5MEY5IiB4bXBNTTpEb2N1
+bWVudElEPSJ4bXAuZGlkOjg3RDI3MUIxQTc2NjExRUI5MzFCRTk4QjlENEM5MEY5Ij4gPHhtcE1N
+OkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6ODdEMjcxQUVBNzY2MTFFQjkz
+MUJFOThCOUQ0QzkwRjkiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6ODdEMjcxQUZBNzY2MTFF
+QjkzMUJFOThCOUQ0QzkwRjkiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94Onht
+cG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz7ydoEYAAABEklEQVR42mL8//8/A0VgDgPDOyBeAMQq
+5OhnAuJ6IPYB4htQgyRIMiCFgWEykJYD4kIgDgXiraQYwIjmnZlAKgGIOYAGExU4LGj820DMBsSS
+QMO8gHQNAf1P0A24C6UVgPgMEC/AozkdiFXRDbiHZMA+IN6AQzPIlZVAPAufAUuB2ImAF1ahGAAM
+uM9Av78GMpWAOAiIBXFo7AdiMyA+yoJFEhQObkA8EY/NjkA8F2jhP2wGbAPiYiAOwGPALyBeiC0a
+QaALiLmA+DcQNwJt+QtNI+JAqg6ILwDFZiMnZXTgB8QVQFwLxK5I4nlAnAUKeaBhYvgMOA3Ez4H4
+Icg2JPH9QPwVFHBA/A6elCnNzgABBgCgaTv0kJ0h9gAAAABJRU5ErkJggg==
+
+------MultipartBoundary--PE2mtugaaF0Z7SbYMvvTkwGbKwWufyEzWtsSJSRe0k----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://www.feynmanlectures.caltech.edu/css/floating_menu59.css
+
+@charset "utf-8";
+
+div.main { visibility: hidden; }
+
+div.jswarning { position: fixed; left: 20px; top: 10px; background: rgb(255=
+, 255, 255); animation: 7s ease 0s 1 normal none running fadein; }
+
+div.jswarning p { margin: 0.75em; }
+
+div.jswarning p.signature { padding-top: 1em; }
+
+div.jswarning a.testpage { margin: 1em 3em; font-family: Arial; }
+
+@keyframes fadein {=20
+  0% { opacity: 0; }
+  40% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@-webkit-keyframes fadein {=20
+  0% { opacity: 0; }
+  40% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+#jsloadingdiv { animation: 2s ease 0s 1 normal none running fadein; }
+
+div.floating-menu { position: fixed; text-align: center; visibility: hidden=
+; }
+
+div.floating-menu table { height: 100%; }
+
+div.floating-menu td { text-align: center; line-height: 1; }
+
+div.floating-menu #styles td { vertical-align: top; padding-left: 0px; }
+
+div.floating-menu #styles td:first-child { padding-right: 0px; }
+
+div.floating-menu #styles td:nth-child(2) { padding-right: 4px; }
+
+div.floating-menu #styles td:last-child { padding-right: 3px; }
+
+div.floating-menu img#HelpLink { margin-right: 8%; }
+
+div.floating-menu tr:last-child td { padding: 6px 0px 0px; }
+
+div.floating-menu #MathJaxMessage { visibility: hidden; }
+
+div.floating-menu:not(.helpmode) #TextWidthControl.narrow img { opacity: 0.=
+25; }
+
+div.floating-menu a { text-decoration: none; display: block; }
+
+div.floating-menu a.paused { pointer-events: none; }
+
+div.floating-menu.helpmode a { pointer-events: auto !important; }
+
+div.floating-menu:not(.helpmode) tr.paused { opacity: 0.25; }
+
+div.floating-menu:not(.helpmode) a.paused img { opacity: 0.25; }
+
+div.floating-menu td a.activefont { text-decoration: underline; color: blac=
+k; }
+
+div.floating-menu td a.inactivefont { text-decoration: none; }
+
+body:not(.mobile) div.floating-menu a:hover { color: black !important; }
+
+div.floating-menu a:active { color: black !important; }
+
+div.floating-menu img { border: 0px; vertical-align: middle; }
+
+body:not(.mobile) div.floating-menu a:not(.narrow) img:hover { filter: brig=
+htness(0); }
+
+body:not(.mobile) div.floating-menu.helpmode #TextWidthControl img:hover { =
+filter: brightness(0); }
+
+@-webkit-keyframes color_change {=20
+  0% { color: blue; }
+  100% { color: red; }
+}
+
+@keyframes color_change {=20
+  0% { color: blue; }
+  100% { color: red; }
+}
+
+body.floating div.main { margin-right: 7.25em; padding: 0px 0px 0px 1.75em;=
+ }
+
+body.floating div.floating-menu { right: 0px; top: 1em; width: 7.25em !impo=
+rtant; visibility: visible !important; }
+
+body.floating div.floating-menu table { margin-right: 0px; width: 7.25em; m=
+argin-bottom: 8px; }
+
+body.floating #MathJaxMessage { transform: none; }
+
+body.floating div.floating-menu td { padding: 2px 7px 12px; }
+
+body.floating div.floating-menu #styles td { padding-bottom: 4px; }
+
+body.floating div.floating-menu #content td { padding: 0px 0px 4px; }
+
+body.floating div.floating-menu #navlinks a { font-size: 140%; }
+
+body.floating div.floating-menu #mediumA { font-size: 140%; }
+
+body.floating div.floating-menu #bigA { font-size: 180%; }
+
+body.floating div.floating-menu tr#social td { padding-top: 6px; }
+
+body.floating div.floating-menu tr#navlinks td { padding-bottom: 6px; }
+
+body.floating div.floating-menu img#AudioLink { margin-left: 4%; }
+
+body.floating div.floating-menu tr:last-child td { padding-bottom: 0px; }
+
+body.floating div.floating-menu #SummaryLink { font-size: 110%; }
+
+body.sliding div.main { margin-right: 0px; padding: 0px 1em 0px 1.75em; }
+
+body.sliding div.floating-menu { width: 1.1em; height: 18.25em; top: 0px; c=
+ursor: pointer; background: rgb(238, 238, 204); border-style: solid; border=
+-color: rgb(160, 160, 144); border-radius: 0px 1em 1em 0px; border-width: 0=
+.2em 0.2em 0.2em 0px; transition-property: width; transition-timing-functio=
+n: linear, step-end; transition-duration: 0.3s; z-index: 300; opacity: 0.95=
+; overflow: visible; visibility: visible !important; }
+
+body.sliding div.floating-menu.nomathjax { height: 16.7em; }
+
+body.sliding div.floating-menu table { margin-right: 1.1em; width: 11em; cu=
+rsor: default; background: rgb(255, 255, 170); }
+
+body.sliding div.floating-menu table tr:last-child td { padding-bottom: 5px=
+; }
+
+body.sliding #MathJaxMessage { transform: rotate(90deg) translateY(2em) tra=
+nslateX(-11.2em); }
+
+body.sliding div.floating-menu td { padding: 7px; }
+
+body.sliding div.floating-menu #styles td { padding-top: 1px; padding-botto=
+m: 2px; }
+
+body.sliding div.floating-menu #content td { padding: 0px 0px 1px; }
+
+body.sliding div.floating-menu tr#navlinks td { padding-bottom: 1px; paddin=
+g-top: 10px; }
+
+body.sliding div.floating-menu tr#social td { padding-bottom: 4px; padding-=
+top: 10px; }
+
+body.sliding div.floating-menu img#MobileLink { margin-left: 8%; }
+
+body.sliding div.floating-menu img#DesktopLink { margin-right: 8%; }
+
+body.sliding div.floating-menu a { font-size: 125%; }
+
+body.sliding div.floating-menu.closed a { pointer-events: none; }
+
+body.sliding div.floating-menu #navlinks a { font-size: 175%; }
+
+body.sliding div.floating-menu #mediumA { font-size: 175%; }
+
+body.sliding div.floating-menu #bigA { font-size: 225%; }
+------MultipartBoundary--PE2mtugaaF0Z7SbYMvvTkwGbKwWufyEzWtsSJSRe0k----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://www.feynmanlectures.caltech.edu/css/flp59.css
+
+@charset "utf-8";
+
+html, body, div, span, p, a, em, img, ol, li, table, tr, th, td, footer, th=
+ead, tbody, tfoot { margin: 0px; padding: 0px; border: 0px; font-weight: in=
+herit; font-style: inherit; font-size: 100%; font-family: inherit; vertical=
+-align: baseline; }
+
+html { font-size: 100.01%; }
+
+body { font-family: Georgia, serif; line-height: 1.45; background-color: rg=
+b(255, 255, 255); text-size-adjust: none; }
+
+div.chapter { text-align: center; }
+
+h2.chapter-title { margin-bottom: 1em; margin-top: 1ex; padding-bottom: 0.7=
+5em; border-bottom: 1px solid black; font-size: 180%; font-style: italic; t=
+ext-align: left; }
+
+h2.chapter-title span.tag { display: block; margin-bottom: 1em; margin-righ=
+t: 0.5em; }
+
+h3.section-title { margin-top: 2em; font-size: 100%; line-height: 1.25; tex=
+t-align: left; }
+
+h3.section-title span.tag { margin-right: 0.75em; }
+
+h4.subsection-title { margin-top: 1.5em; margin-left: 2em; line-height: 1.2=
+5; text-align: left; font-style: italic; font-weight: normal; }
+
+h4.subsection-title span.tag { margin-right: 0.75em; font-style: normal; fo=
+nt-weight: bold; }
+
+p { margin: 0px 0px 0.3em; }
+
+p.p { text-indent: 2em; }
+
+sup, sub { line-height: 0; }
+
+a { color: rgb(156, 0, 0); text-decoration: underline; white-space: nowrap;=
+ pointer-events: auto; }
+
+a.disabled { color: rgb(0, 0, 0); text-decoration: none; pointer-events: no=
+ne; }
+
+a.otherchapter { color: rgb(0, 30, 192); }
+
+a.badlink { color: rgb(255, 0, 0); }
+
+a sup.mark { font-size: 100%; font-weight: bold; }
+
+a.photos img { width: 1.1em; padding-left: 0.25em; }
+
+body:not(.mobile) a.photos img:hover { filter: brightness(0); }
+
+em { font-style: italic; }
+
+span.italic { font-style: italic; }
+
+span.bold { font-weight: bold; }
+
+span.smallcaps { font-variant: small-caps; }
+
+span.small { font-size: 90%; }
+
+span.v_centered { display: table-cell; height: 100%; vertical-align: middle=
+; }
+
+span.tag { white-space: nowrap; }
+
+img { max-width: 100%; }
+
+div.caption { margin-bottom: 0.5em; margin-top: 0.5em; }
+
+div.figure { display: inline-block; margin: 1em auto; border-color: transpa=
+rent; border-style: solid; border-bottom-width: 1px; text-align: center; li=
+ne-height: 0; }
+
+div.figure.serial:not(.popup) { margin-right: 0.5em; margin-left: 0.5em; }
+
+div.figure div.caption { margin-left: auto; margin-right: auto; font-family=
+: Arial; font-size: 95%; line-height: 1.45; width: fit-content; max-width: =
+36em; padding-left: 0.25em; padding-right: 0.25em; }
+
+div.figure div.caption:not(.empty) { text-align: left; text-indent: 1em; }
+
+div.figure div.caption:not(.empty) span.tag { margin-right: 0.75em; }
+
+div.figure > img { margin-right: auto; margin-left: auto; margin-top: 0.5em=
+; text-align: center; }
+
+div.figure.multi > img { margin-right: 7.5px; margin-left: 7.5px; max-width=
+: 97%; }
+
+div.table { margin: 0.5em auto; border-color: transparent; border-style: so=
+lid; border-bottom-width: 1px; border-top-width: 1px; text-align: center; p=
+adding-left: 0.5em; padding-right: 0.5em; }
+
+div.table div.caption { font-size: 90%; font-weight: bold; }
+
+div.table div.caption span.tag { display: block; }
+
+table { border-spacing: 0px; width: 100%; }
+
+table.framed { border: 1px solid black; }
+
+table.tabular { margin-left: auto; margin-right: auto; margin-bottom: 1em; =
+border-collapse: collapse; font-size: 90%; line-height: normal; }
+
+table.ref { margin: 1em auto 0px; padding-left: 6%; max-width: 36em; }
+
+table.ref td { padding-bottom: 0.5em; padding-right: 0.5em; text-align: lef=
+t; line-height: 1.25; }
+
+table.ref td.ref { padding-right: 0.5em; font-style: italic; text-align: ri=
+ght; width: 1px; }
+
+ol { margin: 0px 1.5em 2em 0px; padding-left: 3.333em; list-style-type: dec=
+imal; }
+
+ol li { margin-bottom: 1em; }
+
+li.footnote { font-size: 80%; }
+
+ol#footnotes { margin-top: 1.5em; border-top: 1px solid rgb(51, 51, 51); pa=
+dding-top: 0.5em; padding-left: 0.75em; list-style-position: inside; text-a=
+lign: left; }
+
+footer { display: block; margin: 2em 0px 1em; font-size: 14.4px; text-align=
+: center; }
+
+body.mobile footer { font-size: 12.4px; }
+
+footer a { white-space: normal; }
+
+footer span { white-space: nowrap; }
+
+hr.sep { margin: 1.5em 0px 1.45em; border-width: medium; border-style: none=
+; border-color: currentcolor; border-image: none; width: 35%; height: 1px; =
+background-color: rgb(0, 0, 0); color: rgb(0, 0, 0); }
+
+div.hidden_equation_shim { display: none; }
+
+div.curly_brace { display: block; width: 10px; }
+
+div.curly_brace img { height: 100%; width: 10px; }
+
+div.curly_brace.right { margin-right: 0.5em; float: left; }
+
+div.curly_brace.left { margin-left: 0.5em; float: right; }
+
+div.nosummary { margin: 0px auto 1em; text-align: center; max-width: 24em; =
+color: darkgrey; }
+
+div.summary { margin: auto; border: 4px solid transparent; text-align: cent=
+er; line-height: 0; max-width: 1024px; position: relative; animation-durati=
+on: 1s; }
+
+div.popup { position: fixed; margin: 0px; background: rgb(255, 255, 170); b=
+order: 3px solid rgb(160, 160, 144); overflow: auto; }
+
+div.revealed { visibility: visible; pointer-events: auto; z-index: 200; opa=
+city: 1; }
+
+div.concealed { visibility: hidden; pointer-events: none; z-index: -99999; =
+opacity: 0; top: -99999px; left: -99999px; }
+
+div#popupsumdiv { color: rgb(255, 255, 255); z-index: 1; font-size: 20px; b=
+ackground: rgb(0, 0, 0) !important; }
+
+div#popupsumdiv > img { display: block; }
+
+div#popupsumdiv p { padding: 1em 0.6em 0.6em; }
+
+div#popupeqdiv { padding: 0.65em 3px; }
+
+div#footnotediv { padding: 2px 3px 2px 7px; }
+
+div#popupfigdiv { padding: 0px 3px; }
+
+div.menupop { z-index: 500; width: max-content; }
+
+div#norecording { padding: 0.5em; font-family: Georgia, serif; }
+
+div.nodisplay { display: none; }
+
+div#tocpopdiv { white-space: nowrap; }
+
+div#tocpopdiv a { margin: 2px 5px; display: block; white-space: inherit; wi=
+dth: fit-content; }
+
+div#tocpopdiv a:hover { color: black; }
+
+div#tocpopdiv span.tag { display: inline-block; margin-right: 7px; }
+
+div.floating-menu.helpmode, #helppopdiv { opacity: 1; }
+
+#helppopdiv { width: fit-content; }
+
+#helppopdiv p { margin: 0.25em 0.5em; }
+
+.helpicon { background-color: rgb(255, 255, 0); border: 1px solid black; }
+
+body.mobile div.document div.table, body.mobile div.document span.MJXp-disp=
+lay, body.mobile div.document div.MathJax_Display { overflow: auto hidden; =
+}
+
+body.mobile a.widelink { display: block; overflow: auto hidden; }
+
+body.mobile div.document div.chapter a, body.mobile div.popup a { font-size=
+: 120%; }
+
+div.content div.para { text-align: justify; }
+
+div.content.left div.para { text-align: left; }
+
+div.signature { text-align: left; }
+
+div.opener { margin: auto; max-width: 36em; }
+
+div.viewlinks { text-align: center; font-size: 115%; margin: 1em 0px 1.5em;=
+ }
+
+div.viewlinks a { white-space: normal; display: block; }
+
+div.viewlinks div { font-variant: small-caps; font-size: 90%; margin-bottom=
+: 0.5em; }
+
+table.summary { border-collapse: collapse; font-size: 90%; line-height: nor=
+mal; }
+
+div.table.T0 .caption { margin: 0px 0px 0.5em; }
+
+div.table.T0 .caption span { white-space: nowrap; }
+
+div.table.T0 td { text-align: left; vertical-align: middle; }
+------MultipartBoundary--PE2mtugaaF0Z7SbYMvvTkwGbKwWufyEzWtsSJSRe0k------
