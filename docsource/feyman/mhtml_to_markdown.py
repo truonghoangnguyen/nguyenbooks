@@ -1,16 +1,3 @@
-#!/usr/bin/env python3
-"""Convert a saved Chrome MHTML page to Markdown and extract its images.
-
-Usage:
-    python mhtml_to_markdown.py /path/to/page.mhtml
-
-By default this writes the converted Markdown in an ``out`` directory and
-puts image assets in an ``images`` directory next to the Markdown file.
-
-Dependencies:
-    pip install beautifulsoup4 markdownify
-"""
-
 from __future__ import annotations
 
 import argparse
@@ -25,7 +12,7 @@ from email.parser import BytesParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlparse
 
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, NavigableString, Tag
 from markdownify import markdownify
 
 
@@ -161,12 +148,401 @@ def extract_chapter_title(html: str) -> str:
     return title
 
 
+# ---------------------------------------------------------------------------
+# MathJax formula recovery
+#
+# Chrome saves MathJax's *rendered* output: a deeply nested pile of
+# absolutely-positioned <span> elements meant purely for on-screen display.
+# Feeding that straight through markdownify produces flattened, meaningless
+# text (numerators, denominators, and stacked labels all run together with
+# no structure). Instead we recover the real formula for each MathJax
+# element, in order of preference:
+#
+#   1. The original TeX source, which MathJax leaves behind in a sibling
+#      <script type="math/tex...​"> tag (present for MathJax v2's HTML-CSS
+#      output, which is what these classes indicate).
+#   2. A TeX <annotation> embedded in the formula's accessibility MathML,
+#      if the page happened to include one.
+#   3. Our own MathML -> LaTeX conversion of that accessibility MathML.
+#
+# The chosen LaTeX is stashed behind a plain alphanumeric placeholder token
+# (no Markdown-significant characters) that is swapped into the tree in
+# place of the whole rendered blob. markdownify then can't mangle it, and
+# once we have the final Markdown text we substitute the real LaTeX back
+# in, wrapped as "$$...$$" (display) or "$...$" (inline) for a standard
+# KaTeX/MathJax Markdown renderer.
+# ---------------------------------------------------------------------------
+
+_KNOWN_FUNCTIONS = {
+    "sin", "cos", "tan", "cot", "sec", "csc",
+    "sinh", "cosh", "tanh",
+    "log", "ln", "exp", "min", "max", "det", "dim",
+    "gcd", "lim", "sup", "inf", "mod", "arg",
+}
+
+_MATH_SYMBOL_MAP = {
+    "\u2212": "-",  # minus sign
+    "\u00d7": r"\times",
+    "\u22c5": r"\cdot",
+    "\u2264": r"\le",
+    "\u2265": r"\ge",
+    "\u2260": r"\neq",
+    "\u2248": r"\approx",
+    "\u221e": r"\infty",
+    "\u2192": r"\to",
+    "\u21d2": r"\Rightarrow",
+    "\u21d4": r"\Leftrightarrow",
+    "\u2208": r"\in",
+    "\u2209": r"\notin",
+    "\u2211": r"\sum",
+    "\u220f": r"\prod",
+    "\u222b": r"\int",
+    "\u2202": r"\partial",
+    "\u2207": r"\nabla",
+    "\u00b1": r"\pm",
+    "\u2113": r"\ell",
+    "\u2026": r"\ldots",
+    "\u22ef": r"\cdots",
+    "\u2032": "'",
+    "\u00b0": r"^\circ",
+    "\u2223": r"\mid",
+    "\u2225": r"\parallel",
+}
+
+_TEXT_ESCAPES = {
+    "\\": r"\textbackslash{}",
+    "{": r"\{",
+    "}": r"\}",
+    "$": r"\$",
+    "%": r"\%",
+    "#": r"\#",
+    "&": r"\&",
+    "_": r"\_",
+    "^": r"\textasciicircum{}",
+    "~": r"\textasciitilde{}",
+}
+
+
+def convert_math_symbols(text: str) -> str:
+    """Render raw MathML text (an <mo>/<mn>/short <mi>) as math-mode LaTeX."""
+
+    text = text.replace("\xa0", " ")
+    out = []
+    for ch in text:
+        if ch in _MATH_SYMBOL_MAP:
+            out.append(_MATH_SYMBOL_MAP[ch])
+        elif ch in "%#&":
+            out.append("\\" + ch)
+        else:
+            out.append(ch)
+    return "".join(out)
+
+
+def escape_latex_text(text: str) -> str:
+    """Escape prose text so it is safe inside a LaTeX \\text{...} block."""
+
+    text = text.replace("\xa0", " ")
+    return "".join(_TEXT_ESCAPES.get(ch, ch) for ch in text)
+
+
+def _children(node: Tag) -> list[Tag]:
+    return [c for c in node.find_all(True, recursive=False)]
+
+
+def convert_mtable(table: Tag) -> tuple[str, str | None]:
+    """Turn an <mtable> into an "aligned" block, preserving row labels."""
+
+    rows_tags = table.find_all(["mtr", "mlabeledtr"], recursive=False)
+    label: str | None = None
+    anchor_id: str | None = None
+
+    def make_anchor(label: str) -> str:
+        return (
+            "eq-"
+            + label.lower()
+                   .replace(" ", "-")
+                   .replace(".", "-")
+                   .replace(":", "-")
+        )
+
+    if len(rows_tags) == 1:
+        row = rows_tags[0]
+        cells = row.find_all("mtd", recursive=False)
+
+        if row.name == "mlabeledtr" and cells:
+            label_cell, *cells = cells
+            text = label_cell.get_text(strip=True)
+
+            if text:
+                label = text.strip("() ")
+                anchor_id = make_anchor(label)
+
+        if len(cells) == 1:
+            inner = mathml_to_latex(cells[0]).strip()
+
+            if label:
+                inner += f" \\tag{{{label}}}"
+
+            return inner, anchor_id
+
+    rows: list[str] = []
+
+    for row in rows_tags:
+        cells = row.find_all("mtd", recursive=False)
+
+        if row.name == "mlabeledtr" and cells:
+            label_cell, *cells = cells
+            text = label_cell.get_text(strip=True)
+
+            if text:
+                label = text.strip("() ")
+                anchor_id = make_anchor(label)
+
+        rows.append(" & ".join(mathml_to_latex(cell) for cell in cells))
+
+    is_nested = any(
+        isinstance(p, Tag) and p.name.lower() == "mrow"
+        for p in table.parents
+    )
+
+    if is_nested:
+        latex = "\\begin{array}{c}\n" + " \\\\\n".join(rows) + "\n\\end{array}"
+    else:
+        latex = "\\begin{aligned}\n" + " \\\\\n".join(rows) + "\n\\end{aligned}"
+
+    if label:
+        latex += f" \\tag{{{label}}}"
+
+    return latex, anchor_id
+
+
+def mathml_to_latex(node: Tag | NavigableString) -> str:
+    """Recursively convert a parsed MathML tree into a LaTeX string."""
+
+    if isinstance(node, NavigableString):
+        return convert_math_symbols(str(node))
+    if not isinstance(node, Tag):
+        return ""
+
+    name = node.name.lower()
+
+    if name in ("math", "mstyle", "mpadded"):
+        return "".join(mathml_to_latex(c) for c in node.children)
+
+    if name == "mrow":
+        children = _children(node)
+
+        if len(children) >= 3:
+            first = children[0]
+            last = children[-1]
+
+            if first.name == "mo" and last.name == "mo":
+                left = first.get_text(strip=True)
+                right = last.get_text(strip=True)
+
+                pairs = {
+                    "(": ")",
+                    "[": "]",
+                    "{": "}",
+                    "|": "|",
+                    "‖": "‖",
+                }
+
+                if pairs.get(left) == right:
+                    body = "".join(
+                        mathml_to_latex(c)
+                        for c in children[1:-1]
+                    )
+
+                    stretchy = (
+                        first.get("stretchy", "true") != "false"
+                        and
+                        last.get("stretchy", "true") != "false"
+                    )
+
+                    if stretchy:
+                        return f"\\left{left}{body}\\right{right}"
+                    else:
+                        return f"{left}{body}{right}"
+
+        return "".join(mathml_to_latex(c) for c in node.children)
+
+###
+    if name == "semantics":
+        tex = node.find("annotation", attrs={"encoding": "application/x-tex"})
+        if tex and tex.get_text(strip=True):
+            return tex.get_text().strip()
+        first = node.find(True, recursive=False)
+        return mathml_to_latex(first) if first else ""
+
+    if name in ("annotation", "annotation-xml"):
+        return ""
+
+    if name == "mi":
+        text = node.get_text()
+        if len(text) > 1 and text.strip().lower() in _KNOWN_FUNCTIONS:
+            return "\\" + text.strip().lower()
+        if len(text) > 1:
+            return "\\mathrm{" + escape_latex_text(text) + "}"
+        return convert_math_symbols(text)
+
+    if name in ("mn", "mo"):
+        return convert_math_symbols(node.get_text())
+
+    if name == "mtext":
+        return "\\text{" + escape_latex_text(node.get_text()) + "}"
+
+    if name == "mspace":
+        return " "
+
+    if name == "mfrac":
+        cells = _children(node)
+        if len(cells) >= 2:
+            return f"\\frac{{{mathml_to_latex(cells[0])}}}{{{mathml_to_latex(cells[1])}}}"
+
+    if name == "msup":
+        cells = _children(node)
+        if len(cells) >= 2:
+            return f"{{{mathml_to_latex(cells[0])}}}^{{{mathml_to_latex(cells[1])}}}"
+
+    if name == "msub":
+        cells = _children(node)
+        if len(cells) >= 2:
+            return f"{{{mathml_to_latex(cells[0])}}}_{{{mathml_to_latex(cells[1])}}}"
+
+    if name == "msubsup":
+        cells = _children(node)
+        if len(cells) >= 3:
+            return (
+                f"{{{mathml_to_latex(cells[0])}}}_{{{mathml_to_latex(cells[1])}}}"
+                f"^{{{mathml_to_latex(cells[2])}}}"
+            )
+
+    if name == "munder":
+        cells = _children(node)
+        if len(cells) >= 2:
+            return f"\\underset{{{mathml_to_latex(cells[1])}}}{{{mathml_to_latex(cells[0])}}}"
+
+    if name == "mover":
+        cells = _children(node)
+        if len(cells) >= 2:
+            return f"\\overset{{{mathml_to_latex(cells[1])}}}{{{mathml_to_latex(cells[0])}}}"
+
+    if name == "munderover":
+        cells = _children(node)
+        if len(cells) >= 3:
+            base, under, over = cells
+            return (
+                f"\\overset{{{mathml_to_latex(over)}}}"
+                f"{{\\underset{{{mathml_to_latex(under)}}}{{{mathml_to_latex(base)}}}}}"
+            )
+
+    if name == "msqrt":
+        return "\\sqrt{" + "".join(mathml_to_latex(c) for c in node.children) + "}"
+
+    if name == "mroot":
+        cells = _children(node)
+        if len(cells) >= 2:
+            return f"\\sqrt[{mathml_to_latex(cells[1])}]{{{mathml_to_latex(cells[0])}}}"
+
+    if name == "mfenced":
+        open_ch = node.get("open", "(") or "."
+        close_ch = node.get("close", ")") or "."
+        seps = node.get("separators", ",")
+        sep_char = seps[0] if seps else ","
+        parts = [mathml_to_latex(c) for c in _children(node)]
+        return f"\\left{open_ch} " + f" {sep_char} ".join(parts) + f" \\right{close_ch}"
+
+    if name == "mtable":
+        latex, anchor = convert_mtable(node)
+
+        if anchor:
+            return (
+                f'<div id="{anchor}">\n\n'
+                + latex
+                + "\n\n</div>"
+            )
+
+        return latex
+
+    if name == "mphantom":
+        return "\\phantom{" + "".join(mathml_to_latex(c) for c in node.children) + "}"
+
+    if name == "menclose":
+        inner = "".join(mathml_to_latex(c) for c in node.children)
+        return "\\boxed{" + inner + "}" if "box" in node.get("notation", "") else inner
+
+    if name == "merror":
+        return ""
+
+    # Unknown/unsupported element: recurse into children rather than drop
+    # the content entirely, and as a safety net for the sup/sub/frac/etc.
+    # branches above when they didn't have the expected child count.
+    return "".join(mathml_to_latex(c) for c in node.children)
+
+
+def find_tex_script(frame: Tag) -> str | None:
+    """Recover the original TeX MathJax left in a sibling <script> tag."""
+
+    frame_id = frame.get("id", "")
+    if not frame_id.endswith("-Frame"):
+        return None
+
+    script = frame.find_previous("script", id=frame_id[: -len("-Frame")])
+    if script is None:
+        return None
+    if not (script.get("type") or "").startswith("math/tex"):
+        return None
+
+    text = script.get_text().strip()
+    return text or None
+
+
+def _has_class(node: object, class_name: str) -> bool:
+    return isinstance(node, Tag) and class_name in (node.get("class") or [])
+
+
+def extract_math(root: Tag) -> dict[str, str]:
+    """Replace every rendered MathJax formula with a Markdown-safe placeholder.
+
+    Returns a mapping of placeholder token -> the LaTeX text (already
+    wrapped in "$$...$$" or "$...$") that should be substituted back into
+    the Markdown output after conversion.
+    """
+
+    placeholders: dict[str, str] = {}
+
+    for index, frame in enumerate(root.select("span.MathJax")):
+        wrapper: Tag = frame.parent if _has_class(frame.parent, "MathJax_Display") else frame
+        math_tag = frame.select_one(".MJX_Assistive_MathML math") or frame.find("math")
+
+        latex = find_tex_script(frame)
+        if latex is None and math_tag is not None:
+            latex = mathml_to_latex(math_tag).strip()
+        if not latex:
+            # Nothing recoverable; leave the original (messy) markup alone
+            # rather than silently dropping the formula.
+            continue
+
+        is_display = wrapper is not frame or (
+            math_tag is not None and math_tag.get("display") == "block"
+        )
+
+        placeholder = f"MATHJAXPLACEHOLDER{index:04d}X"
+        placeholders[placeholder] = (
+            f"\n\n$$\n{latex}\n$$\n\n" if is_display else f"${latex}$"
+        )
+        wrapper.replace_with(placeholder)
+
+    return placeholders
+
+
 def prepare_document(
     html: str,
     base_url: str,
     references: dict[str, str],
     image_link_prefix: str,
-) -> BeautifulSoup:
+) -> tuple[Tag, dict[str, str]]:
     """Keep the article body, remove page chrome, and make images local."""
 
     soup = BeautifulSoup(html, "html.parser")
@@ -176,6 +552,11 @@ def prepare_document(
         or soup.body
         or soup
     )
+
+    # Recover real formulas before any of the markup below gets stripped or
+    # flattened into meaningless text (this must run first: it needs the
+    # math/tex <script> tags that the next block deletes).
+    math_placeholders = extract_math(root)
 
     # These are browser controls, hidden popups, scripts, or duplicate page
     # chrome—not part of the chapter text.
@@ -198,8 +579,9 @@ def prepare_document(
     for node in root.select("h3.section-title"):
         node.name = "h2"
 
-    # MathJax embeds a visible rendering and a second screen-reader rendering.
-    # Keeping both makes plain-text Markdown duplicate exponents and symbols.
+    # Any MathJax markup extract_math() couldn't resolve a placeholder for
+    # is left behind; its assistive/preview duplicates would otherwise make
+    # plain-text Markdown repeat exponents and symbols.
     for node in root.select(".MJX_Assistive_MathML, .MathJax_Preview"):
         node.decompose()
 
@@ -210,7 +592,7 @@ def prepare_document(
             image["src"] = f"{image_link_prefix}/{filename}"
         image.attrs.pop("srcset", None)
 
-    return root
+    return root, math_placeholders
 
 
 def clean_markdown(text: str) -> str:
@@ -244,11 +626,20 @@ def convert(
     image_link_prefix = Path(
         os.path.relpath(images_dir, output_path.parent)
     ).as_posix()
-    root = prepare_document(html, base_url, references, image_link_prefix)
+    root, math_placeholders = prepare_document(html, base_url, references, image_link_prefix)
 
     body = clean_markdown(
         markdownify(str(root), heading_style="ATX", bullets="-")
     )
+
+    # Swap the real LaTeX back in now that Markdown conversion (and its
+    # character-escaping) is done, so things like "_" and "\" in formulas
+    # survive untouched.
+    for placeholder, latex in math_placeholders.items():
+        body = body.replace(placeholder, latex)
+    if math_placeholders:
+        body = clean_markdown(body)
+
     output = f"# {title.strip()}\n\n{body}\n"
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(output, encoding="utf-8")
@@ -304,4 +695,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-# cd /Users/ng/projects/nguyenbooks; for file in docsource/feyman/src/*.mhtml; do python3 docsource/feyman/mhtml_to_markdown.py "$file" || exit 1; done
