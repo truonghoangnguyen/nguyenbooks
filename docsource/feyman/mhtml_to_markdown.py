@@ -60,6 +60,37 @@ def decode_html_part(part: Message) -> tuple[str, str]:
     except (LookupError, UnicodeDecodeError):
         return data.decode("utf-8", errors="replace"), part.get("Content-Location", "")
 
+def read_input(input_path: Path) -> tuple[str, str]:
+    """
+    Read either a Chrome .mhtml file or a plain .html file.
+    Returns (html, base_url).
+    """
+
+    suffix = input_path.suffix.lower()
+
+    # Plain HTML
+    if suffix in {".html", ".htm"}:
+        html = input_path.read_text(encoding="utf-8", errors="replace")
+        return html, ""
+
+    # MHTML
+    message = BytesParser(policy=policy.default).parsebytes(
+        input_path.read_bytes()
+    )
+
+    html_part = next(
+        (
+            part
+            for part in message.walk()
+            if part.get_content_type() == "text/html"
+        ),
+        None,
+    )
+
+    if html_part is None:
+        raise ValueError(f"No text/html part found in {input_path}")
+
+    return decode_html_part(html_part)
 
 def extract_images(
     message: Message,
@@ -453,16 +484,11 @@ def mathml_to_latex(node: Tag | NavigableString) -> str:
         parts = [mathml_to_latex(c) for c in _children(node)]
         return f"\\left{open_ch} " + f" {sep_char} ".join(parts) + f" \\right{close_ch}"
 
+    # if name == "mtable":
+    #     return convert_mtable(node)
+
     if name == "mtable":
-        latex, anchor = convert_mtable(node)
-
-        if anchor:
-            return (
-                f'<div id="{anchor}">\n\n'
-                + latex
-                + "\n\n</div>"
-            )
-
+        latex, _ = convert_mtable(node)
         return latex
 
     if name == "mphantom":
@@ -517,8 +543,18 @@ def extract_math(root: Tag) -> dict[str, str]:
         math_tag = frame.select_one(".MJX_Assistive_MathML math") or frame.find("math")
 
         latex = find_tex_script(frame)
+        anchor_id = None
+
         if latex is None and math_tag is not None:
             latex = mathml_to_latex(math_tag).strip()
+            anchor_id = None
+
+            if math_tag is not None:
+                mtable = math_tag.find("mtable")
+                if mtable is not None:
+                    _, anchor_id = convert_mtable(mtable)
+
+            latex = latex.strip()
         if not latex:
             # Nothing recoverable; leave the original (messy) markup alone
             # rather than silently dropping the formula.
@@ -529,9 +565,19 @@ def extract_math(root: Tag) -> dict[str, str]:
         )
 
         placeholder = f"MATHJAXPLACEHOLDER{index:04d}X"
-        placeholders[placeholder] = (
-            f"\n\n$$\n{latex}\n$$\n\n" if is_display else f"${latex}$"
-        )
+        if is_display:
+            if anchor_id:
+                placeholders[placeholder] = (
+                    f'\n\n<div id="{anchor_id}">\n\n'
+                    f'$$\n{latex}\n$$\n\n'
+                    f'</div>\n\n'
+                )
+            else:
+                placeholders[placeholder] = (
+                    f"\n\n$$\n{latex}\n$$\n\n"
+                )
+        else:
+            placeholders[placeholder] = f"${latex}$"
         wrapper.replace_with(placeholder)
 
     return placeholders
@@ -579,6 +625,29 @@ def prepare_document(
     for node in root.select("h3.section-title"):
         node.name = "h2"
 
+    # Rewrite equation links:
+    # https://...#mjx-eqn-EqI41  ->  #eq-4-1
+    for a in root.find_all("a", href=True):
+        href = a["href"]
+
+        m = re.search(r"#mjx-eqn-Eq([A-Za-z]?)(\d+)$", href)
+        if not m:
+            continue
+
+        label = a.get_text(strip=True).strip("()")
+        if not re.fullmatch(r"\d+(?:\.\d+)*", label):
+            continue
+
+        anchor = (
+            "eq-"
+            + label.lower()
+                .replace(".", "-")
+                .replace(":", "-")
+                .replace(" ", "-")
+        )
+
+        a["href"] = f"#{anchor}"
+
     # Any MathJax markup extract_math() couldn't resolve a placeholder for
     # is left behind; its assistive/preview duplicates would otherwise make
     # plain-text Markdown repeat exponents and symbols.
@@ -610,19 +679,31 @@ def convert(
     title: str | None,
 ) -> tuple[Path, Path, int]:
     """Convert one MHTML file and return output paths plus image count."""
+#######
+    # message = BytesParser(policy=policy.default).parsebytes(input_path.read_bytes())
+    # html_part = next(
+    #     (part for part in message.walk() if part.get_content_type() == "text/html"),
+    #     None,
+    # )
+    # if html_part is None:
+    #     raise ValueError(f"No text/html part found in {input_path}")
 
-    message = BytesParser(policy=policy.default).parsebytes(input_path.read_bytes())
-    html_part = next(
-        (part for part in message.walk() if part.get_content_type() == "text/html"),
-        None,
-    )
-    if html_part is None:
-        raise ValueError(f"No text/html part found in {input_path}")
+    # html, base_url = decode_html_part(html_part)
+    # title = title.strip() if title else extract_chapter_title(html)
+    # references, image_count = extract_images(message, images_dir)
+    html, base_url = read_input(input_path)
 
-    html, base_url = decode_html_part(html_part)
     title = title.strip() if title else extract_chapter_title(html)
-    references, image_count = extract_images(message, images_dir)
 
+    if input_path.suffix.lower() in {".mhtml", ".mht"}:
+        message = BytesParser(policy=policy.default).parsebytes(
+            input_path.read_bytes()
+        )
+        references, image_count = extract_images(message, images_dir)
+    else:
+        references = {}
+        image_count = 0
+#######
     image_link_prefix = Path(
         os.path.relpath(images_dir, output_path.parent)
     ).as_posix()
