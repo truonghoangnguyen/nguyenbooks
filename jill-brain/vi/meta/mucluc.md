@@ -1,15 +1,14 @@
 ---
 title: Mục lục
 ---
-
 - [LỜI TỰA](/jill-brain/vi/01-preface.md)
 - [CÂU CHUYỆN CỦA TÔI VÀ BỘ NÃO CỦA CHÚNG TA](/jill-brain/vi/02-mystory-and-our-brain.md)
 - [GIẢI PHẪU NÃO BỘ VÀ TÍNH CÁCH](/jill-brain/vi/03-brain-anatomy-and-personality.md)
 - [ĐỘI NGŨ TRONG NÃO BỘ: BỐN NHÂN CÁCH](/jill-brain/vi/04-our-brains-team-the-four-characters.md)
-- [*NHÂN CÁCH SỐ 1*: TƯ DUY BÁN CẦU NÃO TRÁI](/jill-brain/vi/05-character-1-left-brain-thinking.md)
+- [NHÂN CÁCH SỐ 1: TƯ DUY BÁN CẦU NÃO TRÁI](/jill-brain/vi/05-character-1-left-brain-thinking.md)
 - [NHÂN CÁCH SỐ 2: CẢM XÚC BÁN CẦU NÃO TRÁI](/jill-brain/vi/06-character-2-left-brain-emotional.md)
 - [NHÂN CÁCH SỐ 3: BÁN CẦU NÃO PHẢI CẢM XÚC](/jill-brain/vi/07-character-3-right-brain-emotional.md)
-- [*NHÂN CÁCH SỐ 4*: TƯ DUY NÃO PHẢI](/jill-brain/vi/08-character-4-right-brain-thinking.md)
+- [NHÂN CÁCH SỐ 4: TƯ DUY NÃO PHẢI](/jill-brain/vi/08-character-4-right-brain-thinking.md)
 - [HỌP NÃO: CÔNG CỤ QUYỀN NĂNG CHO SỰ BÌNH YÊN CỦA BẠN](/jill-brain/vi/09-the-brain-huddle-your-power-tool-for-peace.md)
 - [KẾT NỐI VỚI BẢN THÂN: BỐN NHÂN CÁCH VÀ CƠ THỂ](/jill-brain/vi/10-connection-to-ourself-our-four-characters-and-the-body.md)
 - [MỐI LIÊN KẾT VỚI NGƯỜI KHÁC: _BỐN NHÂN CÁCH_ TRONG QUAN HỆ TÌNH CẢM](/jill-brain/vi/11-connection-with-others-our-four-characters-in-romantic-r-elationships.md)

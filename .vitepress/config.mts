@@ -2,6 +2,7 @@
 import { defineConfig, FilelistNav } from 'vitepress-next-prev-nav'
 import feymanNav from '../feyman/v1/nav.json'
 import feymanViNav from '../feyman-vi/v1-1/nav.json'
+import jillBrain from '../jill-brain/vi/meta/nav.json'
 import { katex } from '@mdit/plugin-katex'
 
 const mathMLElements = [
@@ -17,7 +18,7 @@ export default defineConfig({
   title: "Nguyên Books",
   description: "A VitePress Site",
   plugins: [
-      FilelistNav(feymanNav, feymanViNav),
+      FilelistNav(feymanNav, feymanViNav, jillBrain),
   ],
   head: [
     ['link', {
