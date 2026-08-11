@@ -7,6 +7,10 @@ settings:
 importers:
 
   .:
+    dependencies:
+      vitepress-next-prev-nav:
+        specifier: ^0.1.0
+        version: 0.1.0(vitepress@1.6.4(@algolia/client-search@5.56.0)(markdown-it-mathjax3@4.3.2)(postcss@8.5.25)(search-insights@2.17.3))(vue@3.5.41)
     devDependencies:
       '@mdit/plugin-katex':
         specifier: ^1.0.2
@@ -17,9 +21,6 @@ importers:
       vitepress:
         specifier: 1.6.4
         version: 1.6.4(@algolia/client-search@5.56.0)(markdown-it-mathjax3@4.3.2)(postcss@8.5.25)(search-insights@2.17.3)
-      vitepress-next-prev-nav:
-        specifier: file:/Users/ng/projects/vitepress-next-prev-nav
-        version: file:../vitepress-next-prev-nav(vitepress@1.6.4(@algolia/client-search@5.56.0)(markdown-it-mathjax3@4.3.2)(postcss@8.5.25)(search-insights@2.17.3))(vue@3.5.41)
 
 packages:
 
@@ -968,8 +969,8 @@ packages:
       terser:
         optional: true
 
-  vitepress-next-prev-nav@file:../vitepress-next-prev-nav:
-    resolution: {directory: ../vitepress-next-prev-nav, type: directory}
+  vitepress-next-prev-nav@0.1.0:
+    resolution: {integrity: sha512-tm/yILNxXoakoOXj+1t8UqfIQQjtc23ptreEBTtDikUR+QJJ1mk8mrd3W5P3r4YX8VHjyt+NjJmX80PrUp0l7w==}
     engines: {node: '>=18'}
     hasBin: true
     peerDependencies:
@@ -1964,7 +1965,7 @@ snapshots:
     optionalDependencies:
       fsevents: 2.3.3
 
-  vitepress-next-prev-nav@file:../vitepress-next-prev-nav(vitepress@1.6.4(@algolia/client-search@5.56.0)(markdown-it-mathjax3@4.3.2)(postcss@8.5.25)(search-insights@2.17.3))(vue@3.5.41):
+  vitepress-next-prev-nav@0.1.0(vitepress@1.6.4(@algolia/client-search@5.56.0)(markdown-it-mathjax3@4.3.2)(postcss@8.5.25)(search-insights@2.17.3))(vue@3.5.41):
     dependencies:
       vitepress: 1.6.4(@algolia/client-search@5.56.0)(markdown-it-mathjax3@4.3.2)(postcss@8.5.25)(search-insights@2.17.3)
       vue: 3.5.41

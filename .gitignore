@@ -4,3 +4,4 @@ dist/
 .DS_Store
 .vitepress/cache/
 .env
+.scripts/feynman_browser_profile/

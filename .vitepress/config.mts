@@ -17,6 +17,11 @@ const mathMLElements = [
 export default defineConfig({
   title: "Nguyên Books",
   description: "A VitePress Site",
+  srcExclude: [
+    '**/docsource/**',
+    '**/feyman/**'
+  ],
+  ignoreDeadLinks: true,
   plugins: [
       FilelistNav(feymanNav, feymanViNav, jillBrain),
   ],
