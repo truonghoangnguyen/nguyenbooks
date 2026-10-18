@@ -7,7 +7,6 @@ man—I call good and correct. And if indeed this one is correct, all the others
 
 GLAUCON: What are they?
 
-(b)
 > *I was going to describe them in the order in which I thought they developed*
 > *out of one another.[1] But Polemarchus, who was sitting not far from Adeimantus, extended his hand, gripped the latter’s cloak by the shoulder from above,*
 > *drew Adeimantus toward him, and, leaning forward himself, said some things*
@@ -74,7 +73,7 @@ doubts than the topics we have discussed so far. One might, in fact, doubt
 whether what we proposed is possible, and, even if one granted that it is
 entirely so, one might still have doubts about whether it would be for the
 best.That, then, is why I was somewhat hesitant to bring it up: I was afraid,
-my dear comrade, that our argument might seem to be no more than wishful thinking. (d) 
+my dear comrade, that our argument might seem to be no more than wishful thinking. (d)
 
 GLAUCON: Do not hesitate at all.You see, your audience won’t be inconsiderate, or incredulous, or hostile.
 
@@ -180,7 +179,7 @@ And we will remind them that it is not long since the Greeks thought it
 shameful and ridiculous (as many barbarians still do) for men to be seen
 stripped, and that when ﬁrst the Cretans and then the Lacedaemonians
 a began the gymnasiums, the wits of the time had the opportunity to make
-comedy of it all. Or don’t you think so? (d) 
+comedy of it all. Or don’t you think so? (d)
 
 GLAUCON: I certainly do.
 
@@ -190,7 +189,7 @@ laughter in the eyes faded away because of what the arguments had proved
 to be best. And this showed that it is a fool who ﬁnds anything ridiculous
 except what is bad, or tries to raise a laugh at the sight of anything except
 what is stupid or bad, or—putting it the other way around—who takes
-seriously any standard of what is beautiful other than what is good. (e) 
+seriously any standard of what is beautiful other than what is good. (e)
 
 GLAUCON: Absolutely.
 
@@ -295,7 +294,7 @@ SOCRATES: And is it ridiculous for any other reason than that we did not
 have in mind every kind of difference and sameness in nature, but were
 keeping our eyes only on the kind of difference and sameness that was pertinent to the pursuits themselves? We meant, for example, that a male and
 female whose souls are suited for medicine have the same nature. Or don’t
-you think so? (d) 
+you think so? (d)
 
 GLAUCON: I do.
 
@@ -342,7 +341,7 @@ instruction and attention, does not even retain what he was taught; that the
 bodily capacities of the one adequately serve his mind, while those of the
 other obstruct his? Are there any other factors than these, by which you
 distinguish a person who is naturally well suited for each pursuit from one
-who is not?” (c) 
+who is not?” (c)
 
 GLAUCON: No one will be able to mention any others.
 
@@ -351,7 +350,7 @@ which the male sex is not superior to the female in all those ways? Or must
 we make a long story of it by discussing weaving and the preparation of
 baked and boiled food[12]—the very pursuits in which the female sex is
 thought to excel, and in which its defeat would expose it to the greatest
-ridicule of all? (d) 
+ridicule of all? (d)
 
 GLAUCON: It is true that the one sex shows greater mastery than the other
 in pretty much every area.Yet there are many women who are better than
@@ -435,7 +434,7 @@ GLAUCON: Clearly.
 SOCRATES: Now, as regards producing a woman who is equipped for
 guardianship, we won’t have one sort of education that will produce our
 guardian men, will we, and another our women—especially not when it
-will have the same nature to work on in both cases? (d) 
+will have the same nature to work on in both cases? (d)
 
 GLAUCON: No, we won’t.
 
@@ -726,7 +725,7 @@ day, if one should happen to be conceived; but if one does force its way
 out, they must dispose of it on the understanding that no nurture is available for such a child.
 
 GLAUCON: All that sounds reasonable. But how will they recognize one
-another’s fathers, daughters, and the others you mentioned? (d) 
+another’s fathers, daughters, and the others you mentioned? (d)
 
 (e) SOCRATES: They won’t. Instead, from the day a man becomes a bridegroom, he will call all offspring born in the tenth month afterward (and in the seventh, of course) his sons,[26] if they are male, and his daughters, if they
 are female; and they will call him father. Similarly, he will call their children
@@ -768,7 +767,7 @@ pain at the same gains or losses?
 
 GLAUCON: Absolutely.
 
-SOCRATES: On the other hand, doesn’t the privatization of these things dissolve the city—when some are overwhelmed with distress and others overjoyed by the same things happening to the city or some of its inhabitants? (c) 
+SOCRATES: On the other hand, doesn’t the privatization of these things dissolve the city—when some are overwhelmed with distress and others overjoyed by the same things happening to the city or some of its inhabitants? (c)
 
 GLAUCON: Of course.
 
@@ -1180,7 +1179,7 @@ that at sacriﬁces and all other such occasions, we too will honor good
 men—insofar as they have exhibited their goodness—not only with hymns
 and all the other things we mentioned, but also with “seats of honor, cuts of
 meats, and well-ﬁlled cups of wine,”[37] so that while honoring our good
-men and women, we may train them at the same time. (e) 
+men and women, we may train them at the same time. (e)
 
 GLAUCON: That’s an excellent idea.
 
@@ -1214,7 +1213,7 @@ GLAUCON: In what respect?
 SOCRATES: First, as regards enslavement, do you think it is just for Greek
 cities to enslave other Greeks, or should they try as hard as possible not
 even to allow other cities to do so, and make a habit of sparing the Greek
-race as a precaution against being enslaved by barbarians? (c) 
+race as a precaution against being enslaved by barbarians? (c)
 
 GLAUCON: Sparing them is by far the best course.
 
@@ -1237,7 +1236,7 @@ corpse? And isn’t it small-minded and womanish to regard a dead body as
 your enemy, when the enemy himself has ﬂitted away leaving behind only
 the instrument with which he fought? Do you think that people who do
 this are any different from dogs who get angry with the stones thrown at
-them but leave the person throwing them alone? (e) 
+them but leave the person throwing them alone? (e)
 
 GLAUCON: No different at all.
 
@@ -1283,7 +1282,7 @@ Greeks, we will say that that is warfare, that they are natural enemies, and
 that such hostilities should be called war. But when Greeks engage in such
 things with Greeks, we will say they are natural friends, that Greece is sick
 and divided into factions in such a situation, and that such hostilities should
-be called faction. (d) 
+be called faction. (d)
 
 GLAUCON: I, for one, agree to think that way.
 
@@ -1375,7 +1374,7 @@ SOCRATES: Oh, nothing. However, if we discover the nature of justice,
 should we also expect the just man not to differ from justice itself in any
 way, but, on the contrary, to have entirely the same nature it does? Or will
 we be satisﬁed if he approximates as closely as possible to it and partakes in
-it far more than anyone else? (c) 
+it far more than anyone else? (c)
 
 GLAUCON: Yes, we will be satisﬁed with that.
 
@@ -1385,7 +1384,7 @@ could exist, and what he would be like if he did; and similarly with injustice a
 to us to stand with regard to happiness and its opposite, we would also be
 compelled to agree about ourselves as well: that the one who was most like
 them would have a fate most like theirs. But we were not doing this in
-order to demonstrate that it is possible for these men to exist. (d) 
+order to demonstrate that it is possible for these men to exist. (d)
 
 GLAUCON: That’s true.
 
@@ -1508,7 +1507,7 @@ ones are “children of the gods.” As for the “honey-colored,” do you thin
 that this very term is anything but the euphemistic coinage of a lover who
 found it easy to tolerate a sallow complexion, provided it was accompanied
 by the bloom of youth? In a word, you people ﬁnd any excuse, and use any
-expression, to avoid rejecting anyone whose ﬂower is in full bloom. (e) 
+expression, to avoid rejecting anyone whose ﬂower is in full bloom. (e)
 
 (475a) GLAUCON: If you insist on taking me as your example of what passionate
 men do, I will go along with you . . . for the sake of argument!
@@ -1843,7 +1842,7 @@ being, or as both, or as neither.
 
 SOCRATES: Do you know what to do with them, then, or anywhere better to put them than in between being and not being? Surely they cannot
 be more opaque than what is not, by not-being more than it; nor clearer
-than what is, by being more than it. (d) 
+than what is, by being more than it. (d)
 
 GLAUCON: That’s absolutely true.
 
@@ -1873,7 +1872,7 @@ GLAUCON: Once again, we would have to.
 
 SOCRATES: Shall we say, then, that these people are passionately devoted
 to and love the things with which knowledge deals, as the others are
-(480a) devoted to and love the things with which belief deals? We have not forgotten, have we, that the latter love and look at beautiful sounds, colors, and 
+(480a) devoted to and love the things with which belief deals? We have not forgotten, have we, that the latter love and look at beautiful sounds, colors, and
 things of that sort, but cannot even bear the idea that the beautiful itself is a
 thing that is?
 

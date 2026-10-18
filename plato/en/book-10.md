@@ -1,5 +1,7 @@
 # *Book 10*
+
 SOCRATES’ NARRATION CONTINUES:
+
 (595a) SOCRATES: You know that there are many other things about our city that
 make me think we were entirely right in founding it as we did, but I am
 particularly thinking of poetry when I say that.
@@ -20,9 +22,7 @@ what it is really like as a drug to counteract it.
 GLAUCON: What do you have in mind in saying that?
 
 SOCRATES: I will have to tell you, even though a sort of reverential love I
-have had for Homer since childhood makes me hesitate to speak.You see,
-(c) he seems to have been the ﬁrst teacher and leader of all these ﬁne tragedi-
-ans. All the same, a man should not be honored more than the truth. So, as
+have had for Homer since childhood makes me hesitate to speak. You see, he seems to have been the ﬁrst teacher and leader of all these ﬁne tragedians. All the same, a man should not be honored more than the truth. So, as
 I say, I will have to tell you.
 
 GLAUCON: Of course.
@@ -46,7 +46,7 @@ do the looking yourself.
 SOCRATES: Do you want us to begin our investigation with the following
 point, then, in accordance with our usual procedure? I mean, as you know,
 we usually posit some one particular form in connection with each set of
-many things to which we apply the same name.1 Or don’t you understand?
+many things to which we apply the same name.[^1] Or don’t you understand?
 
 GLAUCON: I do.
 
@@ -70,22 +70,19 @@ GLAUCON: How could he?
 SOCRATES: Well, now, see what you would call this craftsman?
 (c) GLAUCON: Which?
 
-SOCRATES: The one who makes everything each individual handicrafts-
-man makes.
+SOCRATES: The one who makes everything each individual handicraftsman makes.
 
 GLAUCON: That’s an amazingly clever man you are talking about!
 
 SOCRATES: Wait a minute and you will have even more reason to say that!
 
-You see, this same handicraftsman is able to make not only every manufac-
-tured item, but he also makes all the plants that grow from the earth, and
+You see, this same handicraftsman is able to make not only every manufactured item, but he also makes all the plants that grow from the earth, and
 produces all the animals, including himself; and, in addition, he produces
 earth and sky and gods and everything in the sky, and everything in Hades
 beneath the earth.
 (d) GLAUCON: You are talking about a wholly amazing sophist!
 
-SOCRATES: You do not believe me? Tell me, do you think such a crafts-
-(a) man is completely impossible? Or do you think there is a way in which
+SOCRATES: You do not believe me? Tell me, do you think such a craftsman is completely impossible? Or do you think there is a way in which a
 maker of all these things could exist, and a way in which he could not?
 
 Don’t you see there is a certain way in which even you yourself could
@@ -95,8 +92,6 @@ GLAUCON: What way is that?
 
 SOCRATES: It is not difﬁcult. On the contrary, it is a sort of craftsmanship
 that is widely available and quick—and quickest of all, I suppose, if you are
-[1]: See 478e7–480a13, 507b2–7.
-
 willing to take a mirror and turn it around in all directions.That way you
 (e) will quickly make the sun and the things in the sky; you will quickly make
 the earth, yourself and the other animals, manufactured items, plants, and
@@ -117,9 +112,7 @@ painter also makes a couch. Isn’t that right?
 GLAUCON: Yes, he also makes the appearance of one.
 
 SOCRATES: What about the couch-maker? Didn’t you just say that he does
-not make the form—which we say is what a couch is2—but only a particu-
-(597a)
-lar couch?
+not make the form—which we say is what a couch is[^2]—but only a particular couch?
 
 GLAUCON: Yes, I did say that.
 
@@ -131,9 +124,9 @@ is, he probably would not be speaking the truth?
 GLAUCON: That, at any rate, is what those who occupy themselves with
 such arguments would think.
 
-SOCRATES: So we should not be surprised if it also turns out to be some-
-what dim in comparison to the truth.
-(b) GLAUCON: No, we should not.
+SOCRATES: So we should not be surprised if it also turns out to be somewhat dim in comparison to the truth.
+
+GLAUCON: No, we should not.
 
 SOCRATES: Would you like us, then, to use these same examples to search
 for that imitator of ours and what he really is?
@@ -141,17 +134,13 @@ for that imitator of ours and what he really is?
 GLAUCON: I would, if you would.
 
 SOCRATES: Well, then, we have these three sorts of couches. One, that is
-in nature,3 which I think we would say a god makes. Or is it someone else?
+in nature,[^3] which I think we would say a god makes. Or is it someone else?
 
 GLAUCON: No one, I suppose.
 
 SOCRATES: One the carpenter makes.
 
 GLAUCON: Yes.
-
-[2]: See Glossary of Terms s.v. what it is.
-
-[3]: I.e., that is in its nature a couch. See 597c2 and 490b3.
 
 SOCRATES: And one the painter makes. Isn’t that so?
 
@@ -160,36 +149,32 @@ GLAUCON: It is.
 SOCRATES: So painter, carpenter, and god—these three oversee three
 kinds of couches?
 
-[15]: GLAUCON: Yes, three.
+GLAUCON: Yes, three.
 
 SOCRATES: Now, the god, either because he did not want to, or because it
 (c) was somehow necessary for him not to make more than one that is in its
-nature a couch, made only the one that is what a couch itself is.4 Two or
+nature a couch, made only the one that is what a couch itself is.[^4] Two or
 more of these have not been naturally developed by the god and never will
 be naturally developed.
 
 GLAUCON: Why is that?
 
 SOCRATES: Because, if he were to make only two, one would again come
-to light whose form they in turn would both possess, and it would be what
-(a) couch itself is, not the two.
+to light whose form they in turn would both possess, and it would be what a couch itself is, not the two.
 
 GLAUCON: That’s right.
 
 SOCRATES: The god knew this, I suppose, and, wishing to be the real
-(d) maker of the real couch and not just some particular maker of some partic-
-ular couch, naturally developed the one that is in its nature unique.
+(d) maker of the real couch and not just some particular maker of some particular couch, naturally developed the one that is in its nature unique.
 
 GLAUCON: Probably so.
 
-SOCRATES: Would you like us to call him its natural maker, then, or some-
-thing like that?
+SOCRATES: Would you like us to call him its natural maker, then, or something like that?
 
 GLAUCON: It would be right to do so, at any rate, since it is by nature that
 he has made it and all the others.
 
-SOCRATES: What about the carpenter? Shouldn’t we call him the crafts-
-man who makes a couch?
+SOCRATES: What about the carpenter? Shouldn’t we call him the craftsman who makes a couch?
 
 GLAUCON: Yes.
 
@@ -207,10 +192,7 @@ natural one, you call an imitator?
 
 GLAUCON: Certainly.
 
-[4]: See 490b3, 532b1.
-
-SOCRATES: So the tragedian too, if indeed he is an imitator, will be some-
-one who is by his nature third from king and truth,5 and so will all the
+SOCRATES: So the tragedian too, if indeed he is an imitator, will be someone who is by his nature third from king and truth,[^5] and so will all the
 other imitators.
 
 GLAUCON: It looks that way.
@@ -259,11 +241,8 @@ and imitation.
 
 GLAUCON: That’s absolutely true.
 
-[5]: God is called king at Laws 10.904a6.
-
 SOCRATES: Well, then, we must next consider tragedy and its leader,
-Homer, since we hear from some that these men know every craft, every-
-(e) thing relevant to human virtue and vice, and even all about divine matters.
+Homer, since we hear from some that these men know every craft, everything relevant to human virtue and vice, and even all about divine matters.
 
 They claim, you see, that if a good poet is to write beautiful poetry about
 the things he writes about, he must have knowledge of them when he
@@ -278,8 +257,7 @@ the things about which the masses think they speak so well.
 GLAUCON: We certainly must consider that.
 
 SOCRATES: Do you think, then, that if someone could make both what is
-imitated and its image, he would allow himself to take making images seri-
-(b) ously, and put it at the forefront of his life as the best ability he had?
+imitated and its image, he would allow himself to take making images seriously, and put it at the forefront of his life as the best ability he had?
 
 GLAUCON: No, I do not.
 
@@ -294,12 +272,10 @@ in honor or in beneﬁt.
 SOCRATES: Let’s not demand an account, then, of the other things from
 (c) Homer or any other poet. Let’s not ask if any of them is a doctor or only an
 imitator of what doctors say; or which people any of the poets, old or new,
-has reportedly made healthy, as Asclepius did; or which students of medi-
-cine he left behind, as Asclepius did his sons. And let’s not ask them about
+has reportedly made healthy, as Asclepius did; or which students of medicine he left behind, as Asclepius did his sons. And let’s not ask them about
 the other crafts either, but leave them aside. When it comes, however, to
 the most important and most beautiful things of which Homer undertakes
-to speak—warfare, generalship, city government, and a person’s educa-
-tion—surely, it is fair to question him as follows: “My dear Homer, if you
+to speak—warfare, generalship, city government, and a person’s education—surely, it is fair to question him as follows: “My dear Homer, if you
 (d) are not third removed from the truth about virtue, and are not the sort of
 craftsman of an image, which is what we deﬁned an imitator to be, but if
 you are even in second place and capable of knowing what practices make
@@ -311,9 +287,10 @@ who beneﬁted it? Italy and Sicily give it to Charondas, and we give it to
 Solon.Who gives it to you?”Will he be able to name one?
 
 GLAUCON: I suppose not. At any rate, none is mentioned even by the
-Homeridae themselves.6
-SOCRATES: Then is any war in Homer’s time remembered that was well
-(600a) fought because of his leadership or advice?
+Homeridae themselves.[^6]
+
+(600a)SOCRATES: Then is any war in Homer’s time remembered that was well
+fought because of his leadership or advice?
 
 GLAUCON: None at all.
 
@@ -332,7 +309,7 @@ for a way of life they call Pythagorean?
 
 GLAUCON: Again, we are told nothing of this kind. Indeed, Socrates,
 Creophylus, the companion of Homer, would presumably seem even more
-ridiculous than his name7 suggests as an example of such education, if the
+ridiculous than his name[^7] suggests as an example of such education, if the
 story told about Homer is true.You see, we are told that while he was alive,
 (c) Creophylus completely neglected him.
 
@@ -340,8 +317,7 @@ SOCRATES: Yes, we are told that. But, Glaucon, if Homer had really been
 able to educate people and make them better, if he had been able, not to
 imitate such matters but to know about them, wouldn’t he have had many
 companions who honored and loved him? Protagoras of Abdera, Prodicus
-of Ceos, and a great many others are able to convince anyone who associ-
-ates with them in private that he wouldn’t be able to manage his household
+of Ceos, and a great many others are able to convince anyone who associates with them in private that he wouldn’t be able to manage his household
 (d) or city unless they themselves supervised his education, and they are so
 intensely loved because of this wisdom of theirs that their disciples do
 everything except carry them around on their shoulders. Are we to believe,
@@ -354,25 +330,19 @@ had received sufﬁcient education?
 
 GLAUCON: I think what you say is entirely true, Socrates.
 
-[6]: The rhapsodes and poets who recited and expounded Homer throughout the
-Greek world.
-
-[7]: It derives from two words, kreas (meat) and phylon (race or kind).A modern equiv-
-alent might be “meathead.”
-
 SOCRATES: Are we to conclude, then, that all poets, beginning with
 Homer, imitate images of virtue and of all the other things they write
 about, and have no grasp of the truth? Although, as we were saying just
 now, a painter will make what seems to be a shoemaker to those who know
 (601a) as little about shoemaking as he does himself, but who look at things in
-terms of their colors and shapes.8
+terms of their colors and shapes.[^8]
+
 GLAUCON: That’s right.
 
 SOCRATES: Similarly, I suppose, we will say that the poet uses words and
 phrases to paint colored pictures of each of the crafts, even though he
 knows only how to imitate them; so that others like himself, who look at
-things in terms of words, will think he speaks extremely well about shoe-
-making or generalship or anything else, provided he speaks with meter,
+things in terms of words, will think he speaks extremely well about shoe-making or generalship or anything else, provided he speaks with meter,
 (b) rhythm, and harmony. That is how great a natural spell these things cast.
 
 For if a poet’s works are stripped of their musical colorings and spoken just
@@ -412,8 +382,6 @@ this, but only the one who knows how to use them, the horseman?
 GLAUCON: That’s absolutely true.
 
 SOCRATES: So, won’t we say that the same holds for everything?
-
-[8]: See 476b4–8.
 
 GLAUCON: What?
 
@@ -480,8 +448,7 @@ seriously; and that tragic poets, whether in iambic or epic verse, are as imitat
 
 GLAUCON: Absolutely.
 
-SOCRATES: In the name of Zeus, then, this business of imitation is con-
-(c) cerned with what is third removed from the truth. Isn’t that right?
+SOCRATES: In the name of Zeus, then, this business of imitation is concerned with what is third removed from the truth. Isn’t that right?
 
 GLAUCON: Yes.
 
@@ -521,14 +488,11 @@ simultaneously appears to hold of these same things.
 GLAUCON: Yes.
 
 SOCRATES: And didn’t we say that it is impossible for the same thing to
-believe opposites about the same thing at the same time?9
-[9]: 436b8–c1.
+believe opposites about the same thing at the same time?[^9]
 
 GLAUCON: Yes, and we were right to say it.
 
-SOCRATES: So, the element in the soul that believes contrary to the mea-
-surements and the one that believes in accord with the measurements could
-(603a) not be the same.
+SOCRATES: So, the element in the soul that believes contrary to the measurements and the one that believes in accord with the measurements could not be the same.
 
 GLAUCON: No, they could not.
 
@@ -581,9 +545,7 @@ then? Or, just as in the case of visible representation, where he was split
 same time, is he also split into factions and at war with himself in matters of
 action? But I am reminded that there is really no need now for us to reach
 
-agreement on this question.You see, in our earlier arguments, we were suf-
-ﬁciently agreed about all that when we said that our soul is ﬁlled with myr-
-iad opposites of that sort at the same time.10
+agreement on this question.You see, in our earlier arguments, we were sufﬁciently agreed about all that when we said that our soul is ﬁlled with myriad opposites of that sort at the same time.[^10]
 GLAUCON: And rightly so.
 
 SOCRATES: Yes, it was right. But we omitted something then that I now
@@ -592,8 +554,7 @@ SOCRATES: Yes, it was right. But we omitted something then that I now
 GLAUCON: What’s that?
 
 SOCRATES: When a good man suffers some stroke of bad luck, such as the
-loss of a son or something else he values very highly, we also said in our ear-
-lier arguments, as you know, that he will bear it more easily than others.11
+loss of a son or something else he values very highly, we also said in our earlier arguments, as you know, that he will bear it more easily than others.[^11]
 
 GLAUCON: We certainly did.
 
@@ -625,18 +586,13 @@ elements in him.
 
 GLAUCON: Of course.
 
-SOCRATES: Isn’t one part ready to be persuaded to follow the law, wher-
-ever the law leads?
+SOCRATES: Isn’t one part ready to be persuaded to follow the law, wherever the law leads?
 
 GLAUCON: Can you explain how?
 
 SOCRATES: The law says, as you know, that it is best to keep as quiet as
 possible in misfortunes and not get irritated, since what is really good or
 bad in such things is not clear. There is nothing to be gained by taking
-
-[10]: 439c2–441c7.
-[11]: 387d4–e4.
-
 them hard, nor is any aspect of human affairs worth getting very serious
 about. And the very thing whose aid we need as quickly as possible in such
 (c) circumstances is the one our grieving hinders.
@@ -694,13 +650,13 @@ ones. Similarly, we will say an imitative poet produces a bad constitution in
 the soul of each individual by making images that are very far removed
 (c) from the truth and by gratifying the element in it that lacks understanding
 and cannot distinguish bigger from smaller, but believes the same things to
-be now large, now small.12
+be now large, now small.[^12]
+
 GLAUCON: He does, indeed.
 
 SOCRATES: But we haven’t yet brought our chief charge against imitation.
 
-For its power to corrupt all but a very few good people is surely an alto-
-gether terrible one.
+For its power to corrupt all but a very few good people is surely an altogether terrible one.
 
 GLAUCON: It certainly is, if it really can do that.
 
@@ -721,8 +677,7 @@ is what a woman does.
 GLAUCON: I do realize that.
 
 SOCRATES: Is praise of that sort rightly bestowed, then? Is it right to look
-at the sort of man we would be, not honored, but rather ashamed to resem-
-ble, and instead of being disgusted by what we see to enjoy and praise it?
+at the sort of man we would be, not honored, but rather ashamed to resemble, and instead of being disgusted by what we see to enjoy and praise it?
 
 GLAUCON: No, by Zeus, that does not seem reasonable.
 
@@ -732,15 +687,12 @@ SOCRATES: Yes, it does. At least, it does if you look at it in the following
 GLAUCON: How?
 
 SOCRATES: If you reﬂect as follows: what is forcibly kept in check in our
-personal misfortunes and has an insatiable hunger for weeping and lament-
-ing—since that is what it has a natural appetite for—is the very factor that
+personal misfortunes and has an insatiable hunger for weeping and lamenting—since that is what it has a natural appetite for—is the very factor that
 gets satisfaction and enjoyment from the poets. Second, our naturally best
 element, since it has not been adequately educated by reason or habit,
 relaxes its guard over the lamenting one, since it is watching the sufferings
 (b) of somebody else and thinks there is no shame involved for it in praising
 and pitying another purportedly good man who grieves excessively. On the
-[12]: See 523b9–524a5.
-
 contrary, it thinks that to be a clear proﬁt—I mean the pleasure it gets. And
 it would not want to be deprived of it by despising the whole poem.You
 see, I think only a few people are able to calculate that the enjoyment of
@@ -762,8 +714,7 @@ GLAUCON: Exactly.
 (d) SOCRATES: And in the case of sexual desires, anger, and all the appetites,
 pains, and pleasures in the soul, which we say accompany every action of
 ours, the effect of poetic imitation on us is the same. I mean, it nurtures
-and waters them when they should be dried up, and establishes them as rul-
-ers in us when—if we are to be become better and happier rather than
+and waters them when they should be dried up, and establishes them as rulers in us when—if we are to be become better and happier rather than
 worse and more wretched—they should be ruled.
 
 GLAUCON: I cannot disagree with you.
@@ -786,16 +737,12 @@ poetry, which shows that, given her nature, we were right to banish her from
 the city earlier, since our argument compelled us. But let’s also tell her—in
 case we are charged with some harshness and boorishness—that there is an
 ancient quarrel between poetry and philosophy. For such expressions as “the
-
-bitch yelping at its master” and “howling,” and “great in the empty elo-
-(c) quence of fools,” and “control by a mob of the omni-wise,” and “the subtle
-thinkers who are beggars all,” and countless others are signs of this old oppo-
-sition.13 All the same, let it be said that, if the imitative poetry that aims at
+bitch yelping at its master” and “howling,” and “great in the empty eloquence of fools,” and “control by a mob of the omni-wise,” and “the subtle
+thinkers who are beggars all,” and countless others are signs of this old opposition.[^13] All the same, let it be said that, if the imitative poetry that aims at
 pleasure has any argument to show it should have a place in a well-governed
 city, we would gladly welcome it back, since we are well aware of being
 charmed by it ourselves. Still, it is not pious to betray what one believes to be
-the truth.What about you, my friend; aren’t you also charmed by it, espe-
-(d) cially when it is through Homer that you look at it?
+the truth.What about you, my friend; aren’t you also charmed by it, especially when it is through Homer that you look at it?
 
 GLAUCON: Very.
 
@@ -808,8 +755,7 @@ SOCRATES: Then we will surely allow her defenders—the ones who are
 not poets themselves, but lovers of poetry—to argue without meter on her
 behalf, showing that she gives not only pleasure but also beneﬁt both to
 constitutions and to human life. Indeed, we will listen to them graciously,
-since we would certainly proﬁt if poetry were shown to be not only pleas-
-(e) ant but also beneﬁcial.
+since we would certainly proﬁt if poetry were shown to be not only pleasant but also beneﬁcial.
 
 GLAUCON: How could we fail to proﬁt?
 
@@ -817,8 +763,7 @@ SOCRATES: But if it is not, my dear comrade, we will behave like men
 who have fallen in love. If they do not believe their passion is beneﬁcial,
 hard though it is, they nonetheless stay away. And we too, because of the
 passion for this sort of poetry implanted in us by our upbringing in those
-(608a) ﬁne constitutions, are well disposed to have her appear in the best and tru-
-est light. But as long as she is not able to produce such a defense, then
+(608a) ﬁne constitutions, are well disposed to have her appear in the best and truest light. But as long as she is not able to produce such a defense, then
 whenever we listen to her, we will chant to ourselves the argument we just
 now put forward as a counter-charm to prevent us from slipping back into
 the childish passion that the masses have. For we have come to see that such
@@ -831,17 +776,12 @@ GLAUCON: I completely agree.
 
 SOCRATES: It is a great struggle, my dear Glaucon, greater than people
 think, to become good rather than bad. So, we must not be tempted by
-
-[13]: Philosophers, such as Xenophanes and Heraclitus, attacked Homer and Hesiod for
-their immoral tales about the gods. Poets, such as Aristophanes in his Clouds, attacked
-philosophers for subverting traditional ethical and religious values.The sources of
-these particular quotations, however, are unknown.
-
 honor, money, or any sort of ofﬁce whatever—not even by poetry!—into
 thinking that it is worthwhile to neglect justice and the rest of virtue.
 
 GLAUCON: I agree with you on the basis of what we have said. And so, I
 think, would anyone else.
+
 (c) SOCRATES: And yet the greatest rewards of virtue, and the prizes proposed
 for it, have not been discussed.
 
@@ -854,8 +794,7 @@ when compared to the whole of time.
 
 GLAUCON: It’s a mere nothing.
 
-SOCRATES: Well, then, do you think an immortal thing should be seri-
-(d) ously concerned with that period rather than the whole of time?
+SOCRATES: Well, then, do you think an immortal thing should be seriously concerned with that period rather than the whole of time?
 
 GLAUCON: I suppose not, but what exactly do you have in mind by that?
 
@@ -863,10 +802,10 @@ SOCRATES: Haven’t you realized that our souls are immortal and never
 destroyed?
 
 > *He looked at me and said in amazement:*
+
 No, by Zeus, I have not. But are you really in a position to assert that?
 
-SOCRATES: I certainly ought to be, and I think you are, too.There is noth-
-ing difﬁcult about it.
+SOCRATES: I certainly ought to be, and I think you are, too.There is nothing difﬁcult about it.
 
 GLAUCON: There is for me. So I would be glad to hear from you about
 this non-difﬁcult topic!
@@ -920,8 +859,7 @@ GLAUCON: Certainly. All the things we were discussing earlier: injustice,
 (c) intemperance, cowardice, and ignorance.
 
 SOCRATES: Do any of these break it down and destroy it? Think about it,
-so we are not deceived into believing that when an unjust and foolish per-
-son is caught, he is destroyed by injustice, which is a deﬁciency in a soul.
+so we are not deceived into believing that when an unjust and foolish person is caught, he is destroyed by injustice, which is a deﬁciency in a soul.
 
 Instead, let’s proceed this way: just as the body’s deﬁciency, which is disease,
 wastes and destroys a body, and brings it to the point of not being a body at
@@ -949,15 +887,13 @@ staleness, rottenness, or anything else. But if the foods’ own deﬁciency
 induces bodily deterioration, we will say the body was destroyed through
 them by its own badness, which is disease. But we will never admit that the
 body is destroyed by the deﬁciency belonging to foods—since they and the
-(610a) body are different things—except when external badness induces the natu-
-ral badness.
+(610a) body are different things—except when external badness induces the natural badness.
 
 GLAUCON: That’s absolutely right.
 
 SOCRATES: By the same argument, then, if the body’s deﬁciency does not
 induce a soul’s own deﬁciency in a soul, we will never admit that a soul is
-destroyed by external badness in the absence of its own peculiar deﬁ-
-ciency—one thing by another’s badness.
+destroyed by external badness in the absence of its own peculiar deﬁciency—one thing by another’s badness.
 
 GLAUCON: Yes, that’s reasonable.
 
@@ -974,8 +910,7 @@ badness is absent, let’s not allow anyone to say that a soul or anything else
 GLAUCON: But you may be sure no one will ever prove that the souls of
 the dying are made more unjust by death!
 
-SOCRATES: But suppose someone dares to come to grips with our argu-
-ment and—simply in order to avoid having to agree that our souls are
+SOCRATES: But suppose someone dares to come to grips with our argument and—simply in order to avoid having to agree that our souls are
 immortal—dares to say that a dying man does become worse and more
 unjust.We are sure to reply that if what he says is true, injustice must be as
 deadly as a disease to those who have it, and that those who catch it must
@@ -991,8 +926,7 @@ evils! But I am more inclined to think that it will be shown to be entirely
 very lively indeed—and not just lively, but positively sleepless! That’s how
 far it is, in my view, from being deadly.
 
-SOCRATES: You are right. After all, if its own deﬁciency—its own bad-
-ness—is not enough to kill and destroy the soul, an evil designed for the
+SOCRATES: You are right. After all, if its own deﬁciency—its own badness—is not enough to kill and destroy the soul, an evil designed for the
 destruction of something else will hardly destroy the soul, or anything else
 except what it is designed to destroy.
 
@@ -1006,8 +940,7 @@ GLAUCON: It must be.
 
 SOCRATES: Well, then, let’s assume it to be so. And if it is so, you realize
 that the same ones will always exist. I mean, they surely could not become
-fewer in number if none is destroyed, or more numerous either. For if any-
-thing immortal is increased, you know that the increase would have to
+fewer in number if none is destroyed, or more numerous either. For if anything immortal is increased, you know that the increase would have to
 come from the mortal, and then everything would end up being immortal.
 
 GLAUCON: True.
@@ -1018,9 +951,7 @@ not allow it. And we must not think, either, that the soul in its truest nature
 
 GLAUCON: How do you mean?
 
-SOCRATES: It is not easy for something to be immortal when it is com-
-posed of many elements and is not composed in the most beautiful way—
-which is how the soul now seemed to us.
+SOCRATES: It is not easy for something to be immortal when it is composed of many elements and is not composed in the most beautiful way-which is how the soul now seemed to us.
 
 GLAUCON: It probably isn’t.
 
@@ -1034,7 +965,7 @@ And you will ﬁnd it to be a much more beautiful thing than we thought
 and get a much clearer view of all the cases of justice and injustice and of all
 the other things that we have so far discussed. So far, what we have said
 about the soul is true of it as it appears at present. But the condition we
-have seen it in is like that of all the sea god Glaucus,14 whose original nature
+have seen it in is like that of all the sea god Glaucus,[^14] whose original nature
 (d)
 cannot easily be made out by those who catch glimpses of him, because
 some of the original parts of his body have been broken off, others have
@@ -1046,30 +977,22 @@ should be looking in another direction.
 
 GLAUCON: Where?
 
-[14]: Ancient paintings may have represented Glaucus in the way Plato describes him
-here. His name appears in the accusative (Glaukon), suggesting a play on Glaucon
-> *(Glaukôn).*
-
-SOCRATES: To its love of wisdom.15 We must keep in mind what it grasps
+SOCRATES: To its love of wisdom.[^15] We must keep in mind what it grasps
 (e) and the kinds of things with which it longs to associate, because it is akin to
 what is divine and immortal and what always exists, and what it would
 become if it followed this longing with its whole being and if that impulse
 (612a) lifted it out of the sea in which it now is, and struck off the rocks and shells
 that, because it now feasts on earth, have grown around it in a wild, earthy,
-and stony profusion as a result of those so-called happy feastings.16 And then
-you would see its true nature, whether multiform or uniform,17 or some-
-how some other way. But we have given a pretty good account now, I
+and stony profusion as a result of those so-called happy feastings.[^16] And then
+you would see its true nature, whether multiform or uniform,[^17] or somehow some other way. But we have given a pretty good account now, I
 think, of what its condition is and what form it takes in human life.
 
 GLAUCON: We certainly have.
 
 SOCRATES: In the course of our discussion, then, did we respond to the
-other points, without having to invoke the rewards and reputations of jus-
-tice, as you all said Homer and Hesiod did?18 Instead, haven’t we found
-(b)
-that justice itself is the best thing for the soul itself, and that the soul should
+other points, without having to invoke the rewards and reputations of justice, as you all said Homer and Hesiod did?[^18] Instead, haven’t we found that justice itself is the best thing for the soul itself, and that the soul should
 do what is just, whether it has Gyges’ ring or not, or even the cap of Hades
-as well.19
+as well.[^19]
 
 GLAUCON: That’s absolutely true.We have.
 
@@ -1089,22 +1012,8 @@ SOCRATES: I granted you that the just man should seem unjust and the
 unjust one just. For you thought that even if it would be impossible for
 these things to remain hidden from both gods and human beings, all the
 same, it had to be granted for the sake of argument, so that justice itself
-could be judged in relation to injustice itself.20 Don’t you remember?
+could be judged in relation to injustice itself.[^20] Don’t you remember?
 (d)
-[15]: Philosophia.
-
-[16]: See 519a8–b5.
-
-[17]: Eite polueidês eite monoeidês: having many elements or only one.
-
-[18]: The reference is to the challenge posed by Glaucon and Adeimantus at 357a1–
-367e5. But they, of course, are renewing the challenge posed by Thrasymachus in
-Book 1 (see 358b1–c1).
-
-[19]: The ring of Gyges is discussed at 359c6–360c5.The cap of Hades also made its
-wearer invisible.
-
-[20]: See 360e1–361d3, 367b2–e5.
 
 GLAUCON: I would be unjust if I didn’t!
 
@@ -1122,14 +1031,14 @@ remain hidden from the gods what each of the two is like?
 GLAUCON: We will.
 
 SOCRATES: But if it does not remain hidden, one would be loved by the
-gods and one hated, as we agreed at the beginning.21
+gods and one hated, as we agreed at the beginning.[^21]
 
 GLAUCON: That’s right.
 
 SOCRATES: And won’t we also agree that everything that comes to the one
 who is loved by gods—insofar as it comes from the gods themselves—is the
-(613a) best possible, unless it is some unavoidable bad thing due to him for an ear-
-lier mistake?22
+(613a) best possible, unless it is some unavoidable bad thing due to him for an earlier mistake?[^22]
+
 GLAUCON: Certainly.
 
 SOCRATES: Similarly, we must suppose that if a just man falls into poverty
@@ -1153,41 +1062,28 @@ GLAUCON: That’s certainly what I believe.
 SOCRATES: What about from human beings? What does a just man get
 from them? If we are to assert what is really the case, isn’t it this? Aren’t
 clever but unjust men precisely like runners who run well on the ﬁrst leg
-but not on the return one?23 They leap away sharply at ﬁrst, but in the end
-[21]: 352a10–b2, 363a5–e4.
-
-[22]: A foreshadowing of the doctrine of reincarnation introduced below.
-
-[23]: The race is a sprint from one end of the stadium to the other and back.
-
+but not on the return one?[^23] They leap away sharply at ﬁrst, but in the end
 they become ridiculous and, heads drooping, run off the ﬁeld uncrowned.
 (c) True runners, on the other hand, make it to the end, collect the prizes, and
-are crowned as victors. And isn’t it also generally what happens to just peo-
-(a) ple? Toward the end of each course of action and association and of life as
+are crowned as victors. And isn’t it also generally what happens to just people? Toward the end of each course of action and association and of life as a
 whole, don’t they enjoy a good reputation and collect the prizes that come
 from human beings?
 
 GLAUCON: Of course.
 
 SOCRATES: Will you then allow me to say about them what you said about
-the unjust?24 For I will claim that it is the just who, when they are old
-(d)
+the unjust?[^24] For I will claim that it is the just who, when they are old
 enough, hold the ruling ofﬁces in their city if they choose, marry from
-whatever family they choose, and give their children in marriage to whom-
-ever they please. Indeed, all the things that you said about the others, I now
+whatever family they choose, and give their children in marriage to whomever they please. Indeed, all the things that you said about the others, I now
 say about these. As for the unjust, the majority of them, even if they remain
-hidden when they are young, are caught by the end of the race and ridi-
-culed, and, by the time they get old, have become wretched and are show-
-ered with abuse by foreigners and citizens, beaten with whips, and made to
-(e) suffer those punishments you rightly described as crude, such as racking
+hidden when they are young, are caught by the end of the race and ridiculed, and, by the time they get old, have become wretched and are showered with abuse by foreigners and citizens, beaten with whips, and made to suffer those punishments you rightly described as crude, such as racking
 and burning. Imagine I have claimed that they suffer all such things.Well,
 as I say, see if you will stand for it.
 
 GLAUCON: Of course I will.What you say is right.
 
 SOCRATES: Well, then, while the just man is alive, these are the sorts of
-(614a) prizes, wages, and gifts he receives from gods and human beings, in addi-
-tion to those good things that justice itself provides.
+prizes, wages, and gifts he receives from gods and human beings, in addition to those good things that justice itself provides.
 
 GLAUCON: Fine and secure ones they are, too!
 
@@ -1200,17 +1096,7 @@ GLAUCON: Please describe them, then, since there are not many things it
 (b) would be more pleasant to hear.
 
 SOCRATES: Well, it is not an Alcinous-story I am going to tell you, but
-that of a brave man called Er, the son of Armenias, by race a Pamphylian.25
-[24]: 361d7–362c8.
-
-[25]: Books 9–11 of the Odyssey were traditionally referred to as Alkinou apologoi, the
-tales of Alcinous. Included among them is the story in Book 11 of Odysseus’ descent
-into Hades. Since the word translated by “brave” is alkimou, which is very similar to
-Alkinou, some sort of pun seems to be involved.The following is one attractive way
-to interpret it. Alkinou might be taken as a compound of alkê (strength) + nous
-(understanding) and alkimou as a compound of alkê + Mousa (a Muse). Socrates
-would then be saying something like: it isn’t a tale that shows strength of understand-
-ing that I’m going to tell but one that shows the strength of the Muse of storytelling.
+that of a brave man called Er, the son of Armenias, by race a Pamphylian.[^25]
 
 Once upon a time, he was killed in battle. On the tenth day, when the rest
 of the dead were picked up, they were already putrefying, but he was
@@ -1219,15 +1105,13 @@ on the pyre before his funeral on the twelfth day, he revived and, after
 reviving, told what he had seen in the other world.
 
 He said that when his soul had departed, it traveled together with many
-others and came to a daimonic26 place, where there were two adjacent
-(c)
+others and came to a daimonic[^26] place, where there were two adjacent
 openings in the earth and two in the heavens above and opposite them.
 
-Judges were seated between these. And, when they had made their judg-
-ments, they told the just to go to the right up through the heavens, with
+Judges were seated between these. And, when they had made their judgments, they told the just to go to the right up through the heavens, with
 signs of the judgments attached to their fronts. But the unjust they told to
 travel to the left and down. And they too had on their backs signs of all
-(a) (d) their deeds. When he himself came forward, they said that he was to be
+their deeds. When he himself came forward, they said that he was to be a
 messenger to human beings to tell them about the things happening there,
 and they told him to listen to and look at everything in the place.
 
@@ -1260,13 +1144,9 @@ pious, they received commensurate awards.
 
 He said some other things about the stillborn and those who lived for
 (c) only a short time, but they are not worth recounting. And he told of even
-[26]: See Glossary of Terms s.v. daimon.
-
 greater wages for impiety or piety toward gods or parents, and for murder.
 
-He said he was there, you see, when someone asked where the great Ardi-
-aius was.This Ardiaius had been a tyrant in a city in Pamphylia just a thou-
-sand years before that, and was said to have killed his aged father and older
+He said he was there, you see, when someone asked where the great Ardiaius was.This Ardiaius had been a tyrant in a city in Pamphylia just a thousand years before that, and was said to have killed his aged father and older
 (d) brother and committed many other impious deeds as well. He said the one
 who was asked responded: “He has not come here and never will. For in
 fact this, too, was one of the terrible sights we saw.When we were near the
@@ -1283,8 +1163,7 @@ these people and led them away. But in the case of Ardiaius and others, they
 
 They dragged them along the road outside, lacerating them on thorn
 bushes.They explained to those who were passing by at the time why they
-were being dragged away, and said that they were to be thrown into Tar-
-tarus. He said that of the many and multifarious fears they experienced
+were being dragged away, and said that they were to be thrown into Tartarus. He said that of the many and multifarious fears they experienced
 there, the greatest each of them had was that the sound would be heard as
 he came up, and that each was very pleased when it was silent as he went
 up. Such then were the penalties and punishments, and the rewards that
@@ -1301,25 +1180,20 @@ this light is what binds the heavens, like the cables underneath a trireme,
 thus holding the entire revolving thing together. From those ends hangs the
 spindle of Necessity, by means of which all the revolving things are turned.
 
-Its shaft and hook were adamant, while its whorl27 was adamant mixed with
+Its shaft and hook were adamant, while its whorl[^27] was adamant mixed with
 materials of other kinds. The nature of the whorl was as follows. Its shape
 (d) was like the ones here on Earth, but from Er’s description, we must think
 of it as being like this: in one large whorl, hollow and scooped out, lay
 another just like it, only smaller, that ﬁtted into it exactly, the way nested
 bowls ﬁt together; and similarly a third and a fourth, and four others. For
-[27]: Sphondulon: the circular weight that twirls a spindle in weaving.
-
 there were eight whorls altogether, lying inside one another, with their
 rims appearing as circles from above, while from the back they formed one
-(e) continuous whorl around the shaft, which is driven right through the cen-
-ter of the eighth.
+continuous whorl around the shaft, which is driven right through the center of the eighth.
 
 Now, the ﬁrst or outermost whorl had the broadest circular rim, that of
 the sixth was second, third was that of the fourth, fourth that of the eighth,
 ﬁfth that of the seventh, sixth that of the ﬁfth, seventh that of the third, and
-eighth that of the second.That of the largest was spangled; that of the sev-
-enth was brightest; that of the eighth took its color from the seventh’s shin-
-(617a) ing on it; that of the second and ﬁfth were very similar to one another,
+eighth that of the second.That of the largest was spangled; that of the seventh was brightest; that of the eighth took its color from the seventh’s shining on it; that of the second and ﬁfth were very similar to one another,
 being yellower than the rest; the third was the whitest in color; the fourth
 was reddish; and the sixth was second in whiteness.
 
@@ -1328,43 +1202,20 @@ revolving whole the seven inner circles gently revolved in the opposite
 direction to the whole. Of these, the eighth moved fastest; second, and at
 (b) the same speed as one another, were the seventh, sixth, and ﬁfth; third, it
 seemed to them, in the speed of its counter-revolution, was the fourth;
-fourth was the third; and ﬁfth the second.28
-The spindle revolved on the lap of Necessity. On top of each of its cir-
-cles stood a Siren, who was carried around by its rotation, emitting a single
+fourth was the third; and ﬁfth the second.[^28]
+The spindle revolved on the lap of Necessity. On top of each of its circles stood a Siren, who was carried around by its rotation, emitting a single
 sound, one single note. And from all eight in concord, a single harmony
-was produced. And there were three other women seated around it equi-
-(c) distant from one another, each on a throne. They were the daughters of
+was produced. And there were three other women seated around it equidistant from one another, each on a throne. They were the daughters of
 Necessity, the Fates, dressed in white with garlands on their heads—
 Lachesis, Clotho, and Atropos—and they sang to the accompaniment of
 the Sirens’ harmony, Lachesis singing of the past, Clotho of the present,
 and Atropos of the future. Clotho, using her right hand, touched the outer
-[28]: Plato’s description of the beam of light and the spindle is difﬁcult. He compares
-the light to hypozomata, or the ropes that bind a trireme together.These ropes seem
-to have girded the trireme from stem to stern and to have entered it at both places.
-
-Within the trireme, they were connected to some sort of twisting device that
-allowed them to be tightened when the water caused them to stretch and become
-slack.The spindle of Necessity seems to be just such a twisting device. Hence, the
-extremities of the light’s bonds must enter into the universe just as the hypozomata
-enter the trireme, and the spindle must be attached to these extremities, so that its
-spinning tightens the light and holds the universe together.The light is thus like two
-rainbows around the universe (or the whorl of the spindle), whose ends enter the
-universe and are attached to the spindle.The upper half of the whorl of the spindle
-consists of concentric hemispheres that ﬁt into one another, with their lips or rims
-ﬁtting together in a single plane.The outer hemisphere is that of the ﬁxed stars; the
-second is the orbit of Saturn; the third of Jupiter; the fourth of Mars; the ﬁfth of
-Mercury; the sixth of Venus; the seventh of the sun; and the eighth of the moon.The
-earth is in the center.The hemispheres are transparent and the width of their rims is
-the distance of the heavenly bodies from one another.A convincing discussion is J. S.
-
-Morrison,“Parmenides and Er.”The Journal of Hellenic Studies (1955) 75: 59–68.
-
 circumference of the spindle and helped it turn, pausing from time to time;
 Atropos, with her left, did the same to the inner ones; and Lachesis used
 (d) each hand in turn to touch both.
 
 When the souls arrived, they had to go straight to Lachesis. A sort of
-spokesman29 ﬁrst arranged them in ranks; then, taking lots and models of
+spokesman[^29] ﬁrst arranged them in ranks; then, taking lots and models of
 lives from the lap of Lachesis, he mounted a high platform, and said:
 
 “The word of Lachesis, maiden daughter of Necessity! Ephemeral souls.
@@ -1392,13 +1243,11 @@ choice of a different life it would inevitably become different. But all the
 other qualities were mixed with each other and with wealth or poverty,
 sickness or health, or the states in between.
 
-Here, it seems, my dear Glaucon, a human being faces the greatest dan-
-ger of all, and because of that each must, to the neglect of all other subjects,
+Here, it seems, my dear Glaucon, a human being faces the greatest danger of all, and because of that each must, to the neglect of all other subjects,
 (c) take care above all else to be a seeker and student of that subject which will
 enable him to learn and discover who will give him the ability and the
 knowledge to distinguish a good life from a bad, so that he will always and
-in any circumstances choose the better one from among those that are pos-
-sible. He must calculate the effect of all the things we have mentioned just
+in any circumstances choose the better one from among those that are possible. He must calculate the effect of all the things we have mentioned just
 now, both jointly and severally, on the virtue of a life, so as to know what
 the good and bad effects of beauty are when it is mixed with wealth or
 (d) poverty and this or that state of the soul; what the effects are of high and
@@ -1406,8 +1255,6 @@ low birth, private lives and ruling ofﬁces, physical strength and weaknesses,
 ease and difﬁculties in learning, and all the things that are either naturally
 part of the soul or can be acquired by it, when they are mixed with one
 another. On the basis of all that he will be able, by considering the nature
-[29]: Prophêtês: a prophet. Here in the sense of someone who speaks on behalf of a god.
-
 of the soul, to reason out which life is better and which worse and choose
 (e) accordingly, calling worse the one that will lead the soul to become more
 unjust, and better the one that leads it to become more just. Everything else
@@ -1415,9 +1262,8 @@ he will ignore. For we have seen that this is the best way to choose,
 whether in life or death.
 
 Holding this belief with adamantine determination, he must go down to
-Hades, so that even there he won’t be dazzled30 by wealth and other such
-(619a)
-evils, and won’t rush into tyrannies or other similar practices and so commit
+Hades, so that even there he won’t be dazzled[^30] by wealth and other such
+(619a) evils, and won’t rush into tyrannies or other similar practices and so commit
 irreparable evils, and suffer even greater ones; but instead will know to
 choose the middle life in such circumstances, and avoid either of the
 extremes, both in this life, so far as is possible, and in the whole of the life
@@ -1428,18 +1274,13 @@ spokesman said this:“Even for the one who comes last, if he chooses wisely
 and lives earnestly, there is a satisfactory life available, not a bad one. Let not
 the ﬁrst to choose be careless, nor the last discouraged.”
 When the spokesman had told them that, Er said, the one who drew the
-ﬁrst lot came up and immediately chose the greatest tyranny. In his foolish-
-ness and greed, you see, he chose it without adequately examining every-
-thing, and did not notice that it involved being fated to eat his own
+ﬁrst lot came up and immediately chose the greatest tyranny. In his foolishness and greed, you see, he chose it without adequately examining everything, and did not notice that it involved being fated to eat his own
 (c) children, among other evils.When he examined the life at leisure, however,
 he beat his breast and bemoaned his choice, ignoring the warning of the
-spokesman. For he did not blame himself for these evils, but chance, dai-
-mons, and everything except himself. He was one of those who had come
-down from heaven, having lived his previous life in an orderly constitu-
-tion,31 sharing in virtue through habit but without philosophy.
+spokesman. For he did not blame himself for these evils, but chance, daimons, and everything except himself. He was one of those who had come
+down from heaven, having lived his previous life in an orderly constitution,[^31] sharing in virtue through habit but without philosophy.
 (d) Generally speaking, not the least number of the people caught out in
-this way were souls who came from heaven, and so were untrained in suf-
-ferings. The majority of those from the earth, on the other hand, because
+this way were souls who came from heaven, and so were untrained in sufferings. The majority of those from the earth, on the other hand, because
 they had suffered themselves and had seen others doing so, were in no rush
 to make their choices. Because of that, and also because of the chance of
 the lottery, there was an exchange of evils and goods for most of the souls.
@@ -1449,28 +1290,20 @@ philosophy in a sound manner, and if the fall of the lot did not put his
 (e) choice of life among the last, it is likely, from what was reported by Er
 about the next world, that not only will he be happy here, but also that his
 journey from here to there and back again will not be underground and
-rough,32 but smooth and through the heavens.
-
-[30]: See 364d3, 576d8.
-
-[31]: Tetagmenê politeia: see 500c2 where the forms the philosopher looks to in design-
-ing the constitution of Kallipolis are also said to be orderly.
-
-[32]: See 364d3, 516e7.
+rough,[^32] but smooth and through the heavens.
 
 He said it was a sight worth seeing how the various souls chose their
 (620a) lives, since seeing it caused pity, ridicule, and surprise. For the most part,
 their choice reﬂected the character of their former life. He saw the soul that
 had once belonged to Orpheus, he said, choosing a swan’s life: he hated the
 female sex because of his death at their hands, and so was unwilling to be
-(a) conceived in a woman and born.33 He saw the soul of Thamyris choosing
+conceived in a woman and born.[^33] He saw the soul of Thamyris choosing a
 nightingale’s life, a swan changing to the choice of a human life, and other
 (b) musical animals doing the same.The twentieth soul chose the life of a lion.
 
 It was that of Ajax, son of Telamon, who avoided human life because he
-remembered the judgment about the armor.34 The next was that of
-Agamemnon, which also hated the human race on account of what it suf-
-fered, and so changed to the life of an eagle. Allotted a place in the middle,
+remembered the judgment about the armor.[^34] The next was that of
+Agamemnon, which also hated the human race on account of what it suffered, and so changed to the life of an eagle. Allotted a place in the middle,
 the soul of Atalanta, when it saw the great honors of a male athlete, unable
 to pass them by, chose his life. After her, he saw the soul of Epeius, son of
 (c) Panopeus, taking on the nature of a craftswoman. Further on, among the
@@ -1499,16 +1332,8 @@ was empty of trees and earthly vegetation.They camped, since evening was
 coming on, beside the river of forgetfulness, whose water no vessel can
 hold. All of them had to drink a certain measure of this water. But those
 not saved by wisdom drank more than the measure. And as each of them
-[33]: According to one myth, Orpheus was killed and dismembered by Thracian
-women, or Maenads.
-
-[34]: Ajax thought that he deserved to be awarded the armor of the dead Achilles, but
-instead it was awarded to Odysseus. Ajax was maddened by this injustice and later
-killed himself because of the terrible things he had done while mad.
-
 drank, he forgot everything. When they were asleep and midnight came,
-(b) there was a clap of thunder and an earthquake, and they were suddenly car-
-ried away from there, this way and that, up to their births, like shooting
+there was a clap of thunder and an earthquake, and they were suddenly carried away from there, this way and that, up to their births, like shooting
 stars. But Er himself was prevented from drinking the water.Yet how or
 where he had come back to his body, he did not know, but suddenly
 recovering his sight he now saw himself lying on the pyre at dawn.

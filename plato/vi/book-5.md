@@ -1,2084 +1,1217 @@
-# *Book 5*
-SOCRATES’ NARRATION CONTINUES:
-(449a) SOCRATES: That, then, is the sort of city and constitution—and the sort of
-man—I call good and correct. And if indeed this one is correct, all the oth-
-ers are bad and mistaken, both as city governments and as ways of organiz-
-ing the souls of private individuals.The deﬁcient ones fall into four kinds.
-
-GLAUCON: What are they?
-
-> *I was going to describe them in the order in which I thought they developed*
-> *out of one another.1 But Polemarchus, who was sitting not far from Adeiman-*
-(b)
-> *tus, extended his hand, gripped the latter’s cloak by the shoulder from above,*
-> *drew Adeimantus toward him, and, leaning forward himself, said some things*
-> *in his ear.We overheard nothing of what he said, other than this:*
-Shall we let it go, then, or what?
-
-ADEIMANTUS: (Now speaking aloud.) Certainly not.
-
-SOCRATES: What is it exactly you won’t let go?
-
-ADEIMANTUS: You!
-(c) SOCRATES: Why exactly?
-(a) ADEIMANTUS: We think you are being lazy, that you are robbing us of
-whole important section of the argument in order to avoid having to explain
-it.You thought we would not notice when you said—as though it were
-something inconsequential—that, as regards women and children, anyone
-could see that it will be a case of friends sharing everything in common.2
-
-SOCRATES: But isn’t that correct, Adeimantus?
-
-ADEIMANTUS: Yes, it is. But it is just like all the rest we have discussed; its
-correctness requires an explanation of how the sharing will be arranged,
-since there are many ways to bring it about. So, do not omit to tell us about
-(d) the particular one you have in mind. We have all been waiting for a long
-time in the expectation that you would surely discuss how procreation will
-be handled, how the children that are born will be reared, and the whole
-[1]: This task is taken up in Book 8.
-
-[2]: See 423e4–424a2.
-
-subject of what you mean by sharing women and children.You see, we
-think that this makes a considerable difference—indeed, all the difference—
-to whether a constitution is correct or incorrect. So now that you are
-beginning to describe another constitution without having analyzed this
-matter adequately, we are resolved, as you overheard, not to let you go until
-(450a) you explain all this just as you did the rest.
-
-GLAUCON: Include me, too, as having a share in this vote.
-
-> *And Thrasymachus said:*
-In fact, you can take it as the resolution of all of us, Socrates.
-
-SOCRATES: What a thing to do, attacking me like that.You have started up
-(a) huge discussion about the constitution—it will be like starting from the
-beginning. I was delighted to think I had already completed its description
-by this time and was satisﬁed to have what I had said earlier be accepted as
-is.You do not realize what a swarm of arguments you are now stirring up
-(b) by making this demand. It was because I could see it that I left the topic
-aside, to avoid all the trouble it would cause us.
-
-THRASYMACHUS: What of it? Don’t you think these people have come
-here now to listen to arguments, not to smelt ore?3
-SOCRATES: Yes—within moderation, at least.
-
-GLAUCON: But surely it is within moderation, Socrates, for people with
-any sense to listen to such arguments their whole life long. So never mind
-about us. Don’t you get tired of explaining your views on what we asked
-(c) about: namely, what the sharing of children and women will amount to for
-our guardians, and how the children will be brought up while they are still
-small. After all, the time between birth and the beginning of formal educa-
-tion seems to be the most troublesome period of all. So, try to tell us in
-what way it should be handled.
-
-SOCRATES: It is not easy to explain, my happy fellow. It raises even more
-doubts than the topics we have discussed so far. One might, in fact, doubt
-whether what we proposed is possible, and, even if one granted that it is
-entirely so, one might still have doubts about whether it would be for the
-best.That, then, is why I was somewhat hesitant to bring it up: I was afraid,
-my dear comrade, that our argument might seem to be no more than wish-
-(d) ful thinking.
-
-GLAUCON: Do not hesitate at all.You see, your audience won’t be incon-
-siderate, or incredulous, or hostile.
-
-[3]: A proverbial expression applied to those who neglect the task at hand for an uncer-
-tain proﬁt.Thrasymachus is reminding Socrates of his own words at 336e4–9.
-
-SOCRATES: My very good fellow, are you saying that because you want to
-encourage me?
-
-GLAUCON: I am.
-
-SOCRATES: Well, you are having precisely the opposite effect. If I were
-conﬁdent that I was speaking with knowledge, your encouragement
-would be all very well. When one is among knowledgeable and beloved
-friends, and one is speaking what one knows to be the truth about the
-most important and most beloved things, one can feel both secure and
-(e) conﬁdent. But to produce arguments when one is uncertain and search-
-(451a) ing, as I am doing, is a frightening thing and makes one feel insecure. I am
-not afraid of being ridiculed—that would be childish, indeed—but I am
-afraid that if I fail to secure the truth, just where it is most important to do
-so, I will not only fall myself but drag my friends down as well. So I bow
-to Adrasteia, Glaucon, for what I am about to say.You see, I suspect that
-involuntary homicide is a lesser crime than misleading people about beau-
-tiful, good, and just conventions. That is a risk it would be better to run
-among enemies than among friends. So you have well and truly encour-
-(b) aged me.
-
-> *Glaucon laughed and said:*
-Well, Socrates, if we suffer from any false note you strike in the argument,
-we will release you, as we would in a homicide case, as guiltless and no
-deceiver of us. So you may speak with conﬁdence.
-
-SOCRATES: Well, it is true; the one who is acquitted in that situation is
-guiltless, so the law says. And if it is true there, it is probably true here, too.
-
-GLAUCON: On these grounds, then, tell us.
-
-SOCRATES: I will have to go back again, then, and say now what perhaps I
-(c) should have said then in the proper place. But maybe it is all right, after
-having completed a male drama, to perform a female one next4—especially
-when you demand it in this way. For people born and educated as we have
-described, then, there is, I believe, no correct way to acquire and employ
-children and women other than to follow the path on which we ﬁrst set
-them. Surely, in our argument, we tried to establish the men as guard-dogs
-of their ﬂock.
-
-GLAUCON: Yes.
-
-SOCRATES: Then let’s proceed by giving corresponding rules for birth and
-(d) rearing, and see whether they suit us or not.
-
-[4]: This may be an allusion to the mimes of Sophron of Syracuse (c. 470–400 BCE),
-which were divided into male mimes, in which men were represented, and female
-ones, in which women were represented.
-
-GLAUCON: How?
-
-SOCRATES: As follows. Do we think that the females of our guard-dogs
-should join in guarding precisely what the males guard, hunt with them,
-and share everything with them? Or do we think that they should stay
-indoors and look after the house,5 on the grounds that they are incapable of
-doing this because they must bear and rear the puppies, while the males
-should work and have the entire care of the ﬂock?
-
-GLAUCON: They should share everything—except that we employ the
-(e) females as we would weaker animals, and the males as we would stronger
-ones.
-
-SOCRATES: Is it possible, then, to employ an animal for the same tasks as
-another if you do not give it the same upbringing and education?
-
-GLAUCON: No, it is not.
-
-SOCRATES: Then if we employ women for the same tasks as men, they
-must also be taught the same things.
-(452a) GLAUCON: Yes.
-
-SOCRATES: Now, we gave the latter musical and physical training.
-
-GLAUCON: Yes.
-
-SOCRATES: So, we must also give these two crafts, as well as military train-
-ing, to the women, and employ them in the same way.
-
-GLAUCON: That seems reasonable, given what you say.
-
-SOCRATES: But perhaps many of the things we are now saying, because
-they are contrary to custom, would seem ridiculous if they were put into
-practice.
-
-GLAUCON: Indeed, they would.
-
-SOCRATES: What do you see as the most ridiculous aspect of them? Isn’t it
-obvious that it is the idea of the women exercising stripped in the palestras
-alongside the men?6 And not just the young women, but the older ones
-(b) too—like the old men we see in gymnasiums who, even though their bod-
-ies are wrinkled and not pleasant to look at, still love physical training.
-
-[5]: Respectable, well-to-do women lived secluded lives in most Greek states: they
-were conﬁned to the household (see 579b8) and to domestic work and were largely
-excluded from the public spheres of culture, politics, and warfare. See John Gould,
-“Law, Custom and Myth: Aspects of the Social Position of Women in Classical Ath-
-ens,” Journal of Hellenic Studies 100 (1980): 38–59.
-
-[6]: The women will be gumnozomenas, which can mean stripped naked, but often also
-means wearing a tunic, or undergarment, without a cloak (see 457a6–7). A palestra
-was a wrestling school and training ground.
-
-GLAUCON: Yes, by Zeus, that would look really ridiculous, at least under
-present conditions.
-
-SOCRATES: Yet, since we have started to discuss the matter, we must not
-be afraid of the various jokes that the wits will make both about this sort of
-change in musical and physical training and—even more so—about the
-change in the bearing of arms and the mounting of cavalry horses.7
-(c)
-GLAUCON: You are right.
-
-SOCRATES: But since we have started, we must move on to the rougher
-part of the law, and ask these wits not to do their own job, but to be serious.
-
-And we will remind them that it is not long since the Greeks thought it
-shameful and ridiculous (as many barbarians still do) for men to be seen
-stripped, and that when ﬁrst the Cretans and then the Lacedaemonians
-(a) began the gymnasiums, the wits of the time had the opportunity to make
-(d) comedy of it all. Or don’t you think so?
-
-GLAUCON: I certainly do.
-
-SOCRATES: But when it became clear, I take it, to those who employed
-these practices, that it was better to strip than to cover up all such parts, the
-laughter in the eyes faded away because of what the arguments had proved
-to be best. And this showed that it is a fool who ﬁnds anything ridiculous
-except what is bad, or tries to raise a laugh at the sight of anything except
-what is stupid or bad, or—putting it the other way around—who takes
-(e) seriously any standard of what is beautiful other than what is good.
-
-GLAUCON: Absolutely.
-
-SOCRATES: Well, then, shouldn’t we ﬁrst agree about whether our propos-
-als are viable or not? And mustn’t we give anyone who wishes to do so—
-whether it is someone who loves a joke or someone serious—the opportu-
-(453a) nity to dispute whether the female human does have the natural ability to
-share in all the tasks of the male sex, or in none at all, or in some but not
-others; and, in particular, whether this holds in the case of warfare? By
-making the best beginning in this way, wouldn’t one also be likely to reach
-the best conclusion?
-
-GLAUCON: Of course.
+**QUYỂN V — Lời kể của Socrates tiếp tục**
 
-SOCRATES: So, would you like us to dispute with one another on their
-behalf, so that their side of the argument won’t be attacked without
-defenders?
-(b) GLAUCON: Why not?
-
-[7]: A reference, perhaps, to Aristophanes, Assembly Women, which makes fun of the
-idea of women having political power and making laws like these. As in English, the
-term hoplon (“weapon” or “tool”) was used to refer to the male genitals, and ocheuein
-(“mounting,”“riding”) to refer to sexual intercourse (as at 454e1).
-
-SOCRATES: Then let’s say this on their behalf: “Socrates and Glaucon, you
-do not need other people to dispute you. After all, you yourselves, when you
-were beginning to found your city, agreed that each one had to do the one
-job for which he was naturally suited.”
-GLAUCON: We did agree to that, I think. Of course we did.
+(449a) SOCRATES: Vậy đó là kiểu *thành bang* (city) và *hiến chế* (constitution)—và kiểu con người—mà tôi gọi là tốt và đúng. Nếu nó đúng, mọi kiểu khác đều xấu và sai lệch, cả với chính quyền lẫn với cách sắp xếp linh hồn của từng cá nhân. Những kiểu thiếu khuyết chia thành bốn loại.
 
-SOCRATES: “Can it be, then, that a woman is not by nature very different
-from a man?”
-GLAUCON: Of course she is different.
+GLAUCON: Chúng là những loại nào?
 
-SOCRATES: “Then isn’t it also appropriate to assign a different job to each
-of them, the one for which they are naturally suited?”
-(c) GLAUCON: Certainly.
+> *Tôi định mô tả chúng theo thứ tự tôi tưởng chúng đã phát triển ra từ nhau.[1] Nhưng Polemarchus, ngồi không xa Adeimantus, đưa tay ra, nắm mép áo choàng của Adeimantus từ phía sau vai, kéo Adeimantus lại phía mình, rồi cúi người nói nhỏ vào tai anh ấy. Chúng tôi không nghe được gì ngoài câu này:*
 
-SOCRATES: “How is it, then, that you are not making a mistake now and
-contradicting yourselves, when you say that men and women must do the
-same jobs, seeing that they have natures that are most distinct?” Do you
-have any defense, you amazing fellow, against that attack?
+Vậy ta bỏ qua chuyện này hay sao?
 
-GLAUCON: It is not easy to think of one on the spur of the moment. On
-the contrary, I shall ask—indeed, I am asking—you to explain the argu-
-ment on our side as well, whatever it is.
+ADEIMANTUS: (nói to lên) Nhất định không.
 
-SOCRATES: That, Glaucon, and many other problems of the same sort,
-(d) which I foresaw long ago, was what I was afraid of when I hesitated to
-tackle the law concerning the possession and upbringing of women and
-children.
+SOCRATES: Chính xác các anh không muốn bỏ qua điều gì?
 
-GLAUCON: No, by Zeus, it certainly does not seem to be a simple matter.
+ADEIMANTUS: Chính anh!
 
-SOCRATES: No, it is not. But the fact is that whether one falls into a small
-diving pool or into the middle of the largest sea, one has to swim all the
-same.
+(c) SOCRATES: Vì sao chứ?
 
-GLAUCON: Of course.
+ADEIMANTUS: Chúng tôi thấy anh đang làm biếng. Anh lấy khỏi chúng tôi cả một phần quan trọng của cuộc bàn luận để khỏi phải giải thích nó. Anh tưởng chúng tôi không nhận ra khi anh nói—như thể chuyện ấy chẳng đáng kể—rằng về phụ nữ và trẻ em, ai cũng thấy rõ đó sẽ là trường hợp bạn bè chia sẻ mọi thứ chung với nhau.[2]
 
-SOCRATES: Then we must swim, too, and try to save ourselves from the
-sea of argument, hoping for a dolphin to pick us up, or for some other
-unlikely rescue.8
-(e) GLAUCON: It seems so.
+SOCRATES: Nhưng thế chẳng phải đúng sao, Adeimantus?
 
-SOCRATES: Come on, then, let’s see if we can ﬁnd a way out. We have
-agreed, of course, that different natures must have different pursuits, and
-that the natures of a woman and a man are different. But we now say that
-those different natures must have the same pursuits. Isn’t that the charge
-against us?
+ADEIMANTUS: Đúng. Nhưng cũng như mọi điều trước đó: cái đúng ấy vẫn cần giải thích xem việc chia sẻ sẽ được sắp xếp ra sao, vì có nhiều cách để làm. Vậy đừng bỏ qua việc cho chúng tôi biết cách cụ thể anh đang nghĩ tới (d). Tất cả chúng tôi đã chờ lâu, mong rằng anh sẽ bàn xem việc sinh sản sẽ được xử lý thế nào, những đứa trẻ sinh ra sẽ được nuôi dạy ra sao, và toàn bộ ý nghĩa của chuyện “chia sẻ phụ nữ và trẻ em” là gì. Anh thấy đấy, chúng tôi cho rằng điều này tạo nên khác biệt lớn—thật ra là toàn bộ khác biệt—đối với việc một hiến chế là đúng hay sai. Vậy giờ khi anh bắt đầu mô tả một hiến chế khác mà chưa phân tích thỏa đáng vấn đề này, chúng tôi đã quyết, như anh nghe được, không để anh đi cho tới khi (450a) anh giải thích tất cả những điều ấy như các phần trước.
 
-[8]: The story of Arion’s rescue by the dolphin is told in Herodotus, Histories 1.23–4.
+GLAUCON: Cho tôi cũng có phần trong lá phiếu đó.
 
-GLAUCON: Yes, exactly.
+> *Và Thrasymachus nói:*
 
-SOCRATES: What a noble power, Glaucon, the craft of disputation9 pos-
-(454a) sesses!
+Thật ra, anh có thể coi đó là quyết định của tất cả chúng tôi, Socrates.
 
-GLAUCON: Why is that?
+SOCRATES: Thật là một việc làm—tấn công tôi như thế! Các anh đã khơi ra một cuộc bàn luận khổng lồ về hiến chế, chẳng khác nào bắt đầu lại từ đầu. Tôi đã tưởng mô tả của mình hoàn tất và thấy đủ khi những điều nói trước được chấp nhận. Anh không nhận ra anh vừa khuấy lên bầy lập luận nào đâu (b). Chính vì thấy trước chuyện ấy mà tôi đã bỏ qua chủ đề, để tránh mọi rắc rối.
 
-SOCRATES: Because many people seem to me to fall into it even against
-their wills, and think they are engaging not in eristic,10 but in discussion.
+THRASYMACHUS: Thì sao? Anh không nghĩ những người ở đây đến để nghe lập luận, chứ không phải để nấu quặng sao?[3]
 
-This happens because they are unable to examine what has been said by
-dividing it up into kinds. Instead, it is on the purely verbal level that they
-look for the contradiction in what has been said, and employ eristic, not
-dialectic, on one another.
+SOCRATES: Có chứ—ít ra là với mức độ vừa phải.
 
-GLAUCON: Yes, that certainly does happen to many people. But surely it is
-not pertinent to us at the moment, is it?
+(c) GLAUCON: Nhưng chắc chắn là vừa phải, Socrates, khi những người có chút lý trí nghe những lập luận như vậy suốt đời. Vậy đừng bận tâm về chúng tôi. Anh đừng mệt mỏi giải thích quan điểm của mình về điều chúng tôi đã hỏi: đối với các *vệ binh* (guardians), việc chia sẻ trẻ em và phụ nữ sẽ như thế nào, và trẻ em sẽ được nuôi dưỡng ra sao khi còn nhỏ. Rốt cuộc, thời gian từ lúc sinh đến khi bắt đầu giáo dục chính thức có vẻ là giai đoạn rối rắm nhất. Hãy cố nói cho chúng tôi nên xử lý nó thế nào.
 
-SOCRATES: It most certainly is. At any rate, we are in danger of uncon-
-(b) sciously dealing in disputation.
-
-GLAUCON: How?
-
-SOCRATES: We are trying to establish the principle that different natures
-should not be assigned the same pursuits in a bold and eristic manner, on the
-verbal level. But we did not at all investigate what kind of natural difference
-or sameness we had in mind, or in what regard the distinction was perti-
-nent, when we assigned different pursuits to different natures and the same
-ones to the same.
+SOCRATES: Không dễ giải thích, anh bạn vui tính của tôi ạ. Nó dấy lên nhiều nghi ngờ hơn cả những gì ta đã bàn. Người ta có thể nghi ngờ đề xuất ấy có khả thi không; và dù cho là hoàn toàn khả thi, người ta vẫn có thể nghi nó có phải là tốt nhất không. Đó là lý do tôi hơi chần chừ khi nêu nó: tôi sợ, anh bạn thân mến, lập luận của chúng ta sẽ chỉ giống một ước mơ viển vông. (d)
 
-GLAUCON: No, we did not investigate that.
+GLAUCON: Đừng chần chừ gì cả. Khán giả của anh không thiếu cân nhắc, không đa nghi, cũng không thù địch.
 
-SOCRATES: And because we did not, it is open to us, apparently, to ask
-(c) ourselves whether the natures of bald and long-haired men are the same or
-opposite. And, once we agree that they are opposite, it is open to us to for-
-bid the long-haired ones to be shoemakers, if that is what the bald ones are
-to be, or vice versa.
+SOCRATES: Anh bạn rất tốt của tôi, anh nói vậy là để khuyến khích tôi sao?
 
-GLAUCON: But that would be ridiculous.
+GLAUCON: Đúng.
 
-SOCRATES: And is it ridiculous for any other reason than that we did not
-have in mind every kind of difference and sameness in nature, but were
-keeping our eyes only on the kind of difference and sameness that was per-
-(d) tinent to the pursuits themselves? We meant, for example, that a male and
-female whose souls are suited for medicine have the same nature. Or don’t
-you think so?
+(451a) SOCRATES: Ồ, anh đang tạo ra đúng hiệu quả ngược lại. Nếu tôi tin mình nói với tri thức, lời khuyến khích ấy sẽ hoàn toàn ổn. Khi ở giữa những người bạn hiểu biết và yêu quý, nói điều mình biết là thật về những việc quan trọng nhất và thân thiết nhất, người ta có thể an tâm và tự tin (e). Nhưng đưa ra lập luận khi còn hồ nghi và đang tìm tòi, như tôi đây, là một việc đáng sợ, khiến người ta bất an. Tôi không sợ bị cười nhạo—điều đó thật trẻ con—mà sợ rằng nếu bỏ lỡ sự thật đúng nơi quan trọng nhất, tôi không chỉ tự ngã mà kéo cả bạn bè xuống theo. Vậy tôi cúi mình trước Adrasteia, Glaucon, cho điều tôi sắp nói. Tôi ngờ rằng vô tình giết người còn là tội nhẹ hơn so với lừa dối người khác về những quy ước đẹp, tốt và đúng. Thà chịu rủi ro ấy giữa kẻ thù còn hơn giữa bạn bè. Vậy là anh đã khuyến khích tôi đúng mức. (b)
 
-GLAUCON: I do.
+> *Glaucon cười và nói:*
 
-SOCRATES: But a male doctor and a male carpenter have different ones?
+Này Socrates, nếu chúng tôi vấp phải nốt sai nào trong lập luận của anh, chúng tôi sẽ trả tự do cho anh, như trong vụ án mạng vậy, coi anh vô tội và không lừa dối chúng tôi. Vậy anh có thể nói với sự tự tin.
 
-[9]: See Glossary of Terms s.v. disputation.
+SOCRATES: Đúng vậy; trong trường hợp ấy, người được tha là vô tội, luật nói thế. Và nếu điều đó đúng ở đấy, có lẽ cũng đúng ở đây.
 
-[10]: See Glossary of Terms s.v. eristic.
+GLAUCON: Với những lý do ấy, hãy nói cho chúng tôi.
 
-GLAUCON: Of course, completely different.
+(c) SOCRATES: Vậy tôi sẽ phải quay lại lần nữa và nói bây giờ điều lẽ ra nên nói đúng chỗ. Nhưng có lẽ cũng ổn: đã diễn xong một vở kịch nam, giờ diễn tiếp một vở nữ[4]—nhất là khi anh yêu cầu theo cách này. Với những người đã sinh ra và được giáo dục như ta mô tả, tôi tin rằng không có cách đúng nào để có và dùng phụ nữ cùng trẻ em ngoài con đường mà ta đã đặt họ lên ngay từ đầu. Chẳng phải trong lập luận của mình, ta đã cố lập những người đàn ông thành chó giữ đàn sao?
 
-SOCRATES: In the case of both the male and the female sex, then, if one of
-them is shown to be different from the other with regard to a particular
-craft or pursuit, we will say that is the one who should be assigned to it.
+GLAUCON: Đúng.
 
-But if it is apparent that they differ in this respect alone, that the female
-bears the offspring while the male mounts the female, we will say it has not
-(e) yet been demonstrated that a woman is different from a man with regard to
-what we are talking about, and we will continue to believe our guardians
-and their women should have the same pursuits.
+(d) SOCRATES: Vậy hãy tiếp tục bằng cách đặt ra những luật tương ứng về sinh đẻ và nuôi dạy, rồi xem chúng có hợp với ta không.
 
-GLAUCON: And rightly so.
+GLAUCON: Bằng cách nào?
 
-SOCRATES: Next, won’t we urge our opponent to tell us the precise craft
-(455a) or pursuit, relevant to the organization of the city, for which a woman’s
-nature and a man’s are not the same but different?
+SOCRATES: Như sau. Ta có nghĩ rằng những con chó giữ đàn cái cũng phải cùng giữ đúng những gì chó đực giữ, cùng đi săn, chia sẻ mọi việc với chúng? Hay nên để chúng ở trong nhà trông nhà,[5] vì chúng không có khả năng làm việc ấy do phải mang thai và nuôi con, còn chó đực thì làm việc và lo toàn bộ đàn?
 
-GLAUCON: That would be a fair question, at least.
-(a) SOCRATES: Perhaps, then, this other person might say, just as you did
-moment ago,11 that it is not easy to give an adequate answer on the spur of
+(e) GLAUCON: Chúng nên chia sẻ mọi thứ—trừ việc ta dùng con cái như dùng loài yếu hơn, và con đực như loài mạnh hơn.
 
-the moment, but that after reﬂection it would not be at all difﬁcult.
+SOCRATES: Vậy có thể dùng một con vật cho cùng công việc như con khác nếu không cho nó cùng cách nuôi dạy và giáo dục không?
 
-GLAUCON: Yes, he might say that.
+GLAUCON: Không.
 
-SOCRATES: Do you want us to ask the one who disputes things in this way,
-then, to follow us to see whether we can somehow show him that there is
-(b) no pursuit relevant to the management of the city that is peculiar to
-women?
+SOCRATES: Vậy nếu dùng phụ nữ cho cùng công việc như đàn ông, họ cũng phải được dạy cùng những điều ấy.
 
-GLAUCON: Of course.
+(452a) GLAUCON: Đúng.
 
-SOCRATES: Come on, then, we will say to him, give us an answer: “Is this
-what you meant by one person being naturally well suited for something
-and another naturally unsuited: that the one learns it easily, the other with
-difﬁculty; that the one, after a little instruction, can discover a lot for him-
-self in the subject being studied, whereas the other, even if he gets a lot of
-instruction and attention, does not even retain what he was taught; that the
-bodily capacities of the one adequately serve his mind, while those of the
-(c) other obstruct his? Are there any other factors than these, by which you
-distinguish a person who is naturally well suited for each pursuit from one
-who is not?”
-GLAUCON: No one will be able to mention any others.
+SOCRATES: Ta đã dạy đàn ông âm nhạc và thể chất.
 
-SOCRATES: Do you know of anything practiced by human beings, then, at
-which the male sex is not superior to the female in all those ways? Or must
-we make a long story of it by discussing weaving and the preparation of
-[11]: 453c7–9.
+GLAUCON: Đúng.
 
-baked and boiled food12—the very pursuits in which the female sex is
-thought to excel, and in which its defeat would expose it to the greatest
-(d) ridicule of all?
+SOCRATES: Vậy ta cũng phải dạy hai thứ ấy, cùng với huấn luyện quân sự, cho phụ nữ, và dùng họ theo cùng cách.
 
-GLAUCON: It is true that the one sex shows greater mastery than the other
-in pretty much every area.Yet there are many women who are better than
-many men at many things. But on the whole, it is as you say.
+GLAUCON: Điều đó có vẻ hợp lý, theo điều anh nói.
 
-SOCRATES: Then, my friend, there is no pursuit relevant to the manage-
-(a) ment of the city that belongs to a woman because she is a woman, or to
-man because he is a man; but the various natural capacities are distributed
-in a similar way between both creatures, and women can share by nature in
-every pursuit, and men in every one, though for the purposes of all of them
-women are weaker than men.13
-(e)
-GLAUCON: Of course.
+SOCRATES: Nhưng có lẽ nhiều điều ta đang nói, vì trái phong tục, sẽ trông lố bịch nếu đem ra thực hành.
 
-SOCRATES: So shall we assign all of them to men and none to women?
+GLAUCON: Thật vậy.
 
-GLAUCON: How could we?
+(b) SOCRATES: Anh thấy khía cạnh nào của chúng là lố bịch nhất? Chẳng phải rõ ràng là ý tưởng phụ nữ tập luyện khỏa thân trong các palaestra cùng đàn ông sao?[6] Không chỉ phụ nữ trẻ mà cả phụ nữ lớn tuổi nữa—như những cụ ông ta thấy trong phòng tập, dù thân thể nhăn nheo và khó coi, vẫn yêu thể dục.
 
-SOCRATES: We could not. For we will say, I imagine, that one woman is
-suited for medicine, another not, and that one is naturally musical, another
-not.
+GLAUCON: Đúng, thề có Zeus, điều đó sẽ trông thật lố bịch, ít nhất dưới những điều kiện hiện nay.
 
-GLAUCON: Of course.
+SOCRATES: Nhưng đã bắt tay bàn vấn đề, ta không được sợ những trò đùa mà kẻ khôn vặt sẽ tạo ra, cả về sự thay đổi trong giáo dục âm nhạc và thể chất lẫn—càng hơn nữa—về thay đổi trong cách cầm vũ khí và cưỡi ngựa của phụ nữ.[7]
 
-SOCRATES: Won’t one be suited for physical training or war, then, while
-(456a) another is unwarlike and not a lover of physical training?
+(c) GLAUCON: Anh nói đúng.
 
-GLAUCON: I suppose so.
+SOCRATES: Nhưng đã khởi sự, ta phải bước tới phần thô ráp hơn của luật, và yêu cầu những kẻ hay đùa ấy đừng làm công việc của họ, mà hãy nghiêm túc. Ta sẽ nhắc họ rằng mới gần đây người Hy Lạp còn thấy xấu hổ và lố bịch—như nhiều dân man di vẫn vậy—khi đàn ông bị thấy khỏa thân; và khi người Crete, rồi người Lacedaemon, khai lập phòng tập, những kẻ khôi hài thời ấy có dịp chế giễu tất cả. Anh không nghĩ vậy sao? (d)
 
-SOCRATES: And one a philosopher (lover of wisdom), another a “misoso-
-pher” (hater of wisdom)? And one spirited, another spiritless?
+GLAUCON: Tôi chắc chắn nghĩ vậy.
 
-GLAUCON: That too.
+SOCRATES: Nhưng khi những người thực hành những tập tục ấy nhận ra rõ rằng khỏa thân tốt hơn che giấu mọi phần như thế, tiếng cười trong mắt họ lụi đi, vì lập luận đã chứng minh điều tốt nhất. Điều đó cho thấy kẻ ngu mới thấy bất cứ gì lố bịch ngoài cái xấu, hay cố gây cười trước bất cứ gì ngoài cái ngu hoặc xấu, hoặc—nói ngược lại—coi trọng tiêu chuẩn nào về cái đẹp khác ngoài cái tốt. (e)
 
-SOCRATES: So there is also a woman who is suited to be a guardian, and
-one who is not. Or wasn’t that the sort of nature we selected for our male
-guardians, too?14
-GLAUCON: It certainly was.
+GLAUCON: Hoàn toàn đúng.
 
-SOCRATES: A woman and a man can have the same nature, then, relevant
-to guarding the city—except to the extent that she is weaker and he is
-stronger.
+(453a) SOCRATES: Vậy trước hết chẳng phải ta nên đồng ý xem các đề xuất có khả thi hay không? Và chẳng phải ta phải cho bất cứ ai muốn—dù là kẻ thích đùa hay người nghiêm túc—cơ hội tranh luận xem giống người nữ có thực sự có năng lực tự nhiên để chia sẻ mọi công việc của nam giới, hay không việc nào, hay chỉ một số chứ không phải những việc khác; và nhất là liệu điều này có đúng trong chiến tranh? Khởi đầu theo cách tốt nhất như vậy, chẳng phải ta cũng dễ đi tới kết luận tốt nhất sao?
 
-GLAUCON: Apparently so.
+GLAUCON: Tất nhiên.
 
-[12]: Men were in charge of roasting meat. See 404b10–c4.
+SOCRATES: Vậy anh có muốn chúng ta tranh luận thay họ, để phía họ không bị tấn công mà không có người bênh vực?
 
-[13]: Epi pasi:The claim is not that no woman is stronger or better than any man in any
-such pursuit (which would contradict 455d4–5), but that the physical weakness of
-women is a relevant factor in all of them. See 451e1–2, 456a10–11.
-[14]: 374e4–376c5.
+(b) GLAUCON: Sao lại không?
 
-SOCRATES: Women of that sort, then, must be selected to live and guard
-(b) with men of the same sort, since they are competent to do so and are akin
-to the men by nature.
+SOCRATES: Vậy hãy nói thay họ: “Socrates và Glaucon, các anh không cần người khác tranh luận với mình. Chính các anh, khi bắt đầu lập thành bang, đã đồng ý rằng mỗi người phải làm một công việc thích hợp với bản tính tự nhiên của mình.”
 
-GLAUCON: Of course.
+GLAUCON: Tôi nghĩ ta đã đồng ý vậy. Dĩ nhiên là có.
 
-SOCRATES: And mustn’t we assign the same pursuits to the same natures?
+SOCRATES: “Vậy có thể nào phụ nữ không khác biệt nhiều về bản tính so với đàn ông không?”
 
-GLAUCON: Yes, the same ones.
+GLAUCON: Dĩ nhiên cô ấy khác.
 
-SOCRATES: We have come around, then, to what we said before, and we
-are agreed that it is not against nature to assign musical and physical training
-to the female guardians.
+SOCRATES: “Vậy chẳng phải cũng thích đáng khi giao cho mỗi giới một công việc khác nhau, công việc hợp với bản tính của họ?”
 
-GLAUCON: Absolutely.
+(c) GLAUCON: Chắc chắn.
 
-SOCRATES: So, we are not legislating impossibilities or mere fantasies, at
-any rate, since the law we were proposing is in accord with nature. Rather,
-(c) it is the contrary laws that we have now that turn out to be more contrary
-to nature, it seems.
+SOCRATES: “Vậy sao bây giờ các anh không sai lầm và mâu thuẫn với chính mình, khi nói đàn ông và phụ nữ phải làm cùng công việc, trong khi bản tính của họ rất khác nhau?” Anh có cách tự vệ nào trước đòn ấy không, anh bạn kỳ diệu?
 
-GLAUCON: It does seem that way.
+GLAUCON: Không dễ nghĩ ra ngay lập tức. Trái lại, tôi sẽ xin—thực ra tôi đang xin—anh giải thích lập luận phía chúng ta, dù nó là gì.
 
-SOCRATES: Now, wasn’t our inquiry about whether our proposals were
-both viable and best?
+(d) SOCRATES: Chính điều đó, Glaucon, cùng nhiều vấn đề cùng loại mà tôi đã thấy trước, khiến tôi chần chừ giải quyết luật về việc có và nuôi dạy phụ nữ cùng trẻ em.
 
-GLAUCON: Yes, it was.
+GLAUCON: Không, thề Zeus, nó thật sự không có vẻ đơn giản.
 
-SOCRATES: And that they are in fact viable has been agreed, hasn’t it?
+SOCRATES: Không đơn giản. Nhưng rơi xuống một cái ao nhỏ hay rơi giữa biển lớn nhất thì cũng phải bơi.
 
-GLAUCON: Yes.
+GLAUCON: Dĩ nhiên.
 
-SOCRATES: So, we must next come to an agreement about whether they
-are for the best?
+SOCRATES: Vậy ta cũng phải bơi, cố tự cứu mình khỏi biển lập luận, hy vọng có một con cá heo đón lên, hay một cuộc cứu viện khó ngờ nào khác.[8]
 
-GLAUCON: Clearly.
+(e) GLAUCON: Có vẻ vậy.
 
-SOCRATES: Now, as regards producing a woman who is equipped for
-guardianship, we won’t have one sort of education that will produce our
-guardian men, will we, and another our women—especially not when it
-(d) will have the same nature to work on in both cases?
+SOCRATES: Nào, xem chúng ta có tìm được lối ra không. Ta đã đồng ý rằng bản tính khác nhau phải có những việc theo đuổi khác nhau, và bản tính của phụ nữ và đàn ông là khác nhau. Nhưng giờ ta lại nói những bản tính khác nhau ấy phải có cùng những việc theo đuổi. Chẳng phải đó chính là lời buộc tội chống lại ta sao?
 
-GLAUCON: No, we won’t.
+GLAUCON: Đúng, chính xác.
 
-SOCRATES: What is your belief about this, then?
+(454a) SOCRATES: *Kỹ thuật* (craft/technē) tranh luận[9] có một sức mạnh cao quý làm sao, Glaucon!
 
-GLAUCON: What?
+GLAUCON: Vì sao?
 
-SOCRATES: The notion that one man is better or worse than another—or
-do you think they are all alike?
+SOCRATES: Vì nhiều người, tôi thấy, rơi vào nó dù không muốn, và tưởng mình đang tham gia bàn luận, chứ không phải đang đánh đố chữ nghĩa.[10] Điều ấy xảy ra vì họ không biết xem xét điều đã nói bằng cách chia nó ra thành các loại. Thay vào đó, họ chỉ tìm mâu thuẫn ở mặt chữ, rồi dùng kiểu tranh biện đánh đố với nhau, chứ không dùng phép biện chứng.
 
-GLAUCON: Not at all.
+GLAUCON: Đúng, điều đó xảy ra với nhiều người. Nhưng lúc này nó có can hệ gì tới chúng ta không?
 
-SOCRATES: In the city we are founding, who do you think will turn out
-to be better men: our guardians, who get the education we have described,
-or the shoemakers, who are educated in shoemaking?
+(b) SOCRATES: Rất can hệ. Ít nhất chúng ta đang có nguy cơ vô tình tranh luận kiểu đánh đố.
 
-GLAUCON: What a ridiculous question!
+GLAUCON: Sao vậy?
 
-(e) SOCRATES: I realize that. Aren’t the guardians the best of the citizens?
+SOCRATES: Ta đang cố thiết lập nguyên tắc rằng bản tính khác nhau không được giao cùng công việc, một cách táo bạo và theo mặt chữ. Nhưng ta chưa hề xem xét loại khác biệt hay giống nhau về bản tính nào ta có trong đầu, hay ở khía cạnh nào sự phân biệt ấy là can hệ, khi ta giao công việc khác nhau cho bản tính khác nhau và cùng công việc cho bản tính giống nhau.
 
-GLAUCON: By far.
+GLAUCON: Đúng, ta chưa xem xét điều đó.
 
-SOCRATES: And what about the female guardians? Won’t they be the best
-of the women?
+(c) SOCRATES: Và vì chưa xem xét, hóa ra ta có thể tự hỏi liệu bản tính của người hói và người tóc dài là giống nhau hay đối lập. Rồi khi đã đồng ý là đối lập, ta có thể cấm người tóc dài làm thợ đóng giày nếu người hói làm nghề ấy, hoặc ngược lại.
 
-GLAUCON: Yes, they are by far the best, too.
+GLAUCON: Nhưng thế thì lố bịch.
 
-SOCRATES: Is there anything better for a city than that the best possible
-men and women should come to exist in it?
+SOCRATES: Và nó lố bịch chẳng vì lý do nào khác ngoài việc ta không nhắm tới mọi loại khác biệt và giống nhau về bản tính, mà chỉ nhìn loại khác biệt và giống nhau có can hệ tới chính công việc. Chẳng hạn, ta muốn nói rằng một người nam và một người nữ có linh hồn phù hợp với y thuật thì có cùng bản tính. Anh không nghĩ vậy sao? (d)
 
-GLAUCON: No, there is not.
+GLAUCON: Tôi nghĩ vậy.
 
-SOCRATES: And that is what musical and physical training, employed as we
-(457a) have described, will achieve?
+SOCRATES: Nhưng một bác sĩ nam và một thợ mộc nam thì có bản tính khác nhau?
 
-GLAUCON: Of course.
+GLAUCON: Dĩ nhiên, hoàn toàn khác.
 
-SOCRATES: Then the law we were proposing was not only possible, but
-also best for a city?
+SOCRATES: Vậy với cả giống nam lẫn giống nữ, nếu một người được chứng minh là khác người kia về một kỹ thuật hay công việc cụ thể, ta sẽ nói người ấy nên được giao việc đó. Nhưng nếu họ chỉ khác ở chỗ người nữ mang thai còn người nam làm người nữ thụ thai, thì ta sẽ nói rằng chưa chứng minh được phụ nữ khác đàn ông về điều ta đang nói; và ta vẫn tin các vệ binh cùng những người phụ nữ của họ nên có cùng công việc. (e)
 
-GLAUCON: Yes.
+GLAUCON: Và đúng là nên vậy.
 
-SOCRATES: Then the female guardians must strip, clothing themselves in
-virtue instead of cloaks.15 They must share in warfare, and whatever else
-guarding the city involves, and do nothing else. But within these areas, the
-women must be assigned lighter tasks than the men, because of the weakness of their sex. And the man who laughs at the sight of women stripped
-for physical training, when their stripping is for the best, is “plucking the
-unripe fruit of laughter’s wisdom,”16 and knows nothing, it seems, about
-(b)
-what he is laughing at or what he is doing. For it is, and always will be, the
-ﬁnest saying that what is beneﬁcial is beautiful; what is harmful ugly.
+SOCRATES: Tiếp theo, chẳng phải ta sẽ yêu cầu đối thủ của mình nói rõ kỹ thuật (455a) hay nghề nào, liên quan đến việc tổ chức thành bang, mà bản tính phụ nữ và bản tính đàn ông không giống nhau mà khác nhau?
 
-GLAUCON: Absolutely.
+GLAUCON: Ít ra đó sẽ là một câu hỏi công bằng.
 
-SOCRATES: May we claim, then, that we are avoiding one wave,17 as it
-were, in our discussion of the law about women, so that we are not alto-
-gether swept away when we declare that our male and female guardians must
-(c) share all their pursuits, and that our argument is somehow self-consistent
-when it states that this is both viable and beneﬁcial?
+SOCRATES: Có lẽ khi ấy người kia sẽ nói, như anh vừa nói ban nãy,[11] rằng không dễ đưa ra câu trả lời thỏa đáng ngay lúc đó, nhưng sau khi suy nghĩ kỹ thì chẳng khó gì.
 
-GLAUCON: It is certainly no small wave that you are avoiding.
+GLAUCON: Đúng, anh ta có thể nói vậy.
 
-SOCRATES: You won’t think it is so big when you see the next one.
+(b) SOCRATES: Vậy anh có muốn ta yêu cầu người tranh biện kiểu ấy đi theo ta, để xem liệu ta có thể bằng cách nào chỉ ra rằng không có công việc nào liên quan tới việc quản lý thành bang lại là đặc thù riêng của phụ nữ?
 
-GLAUCON: I won’t see it unless you tell me about it.18
-SOCRATES: The law that is consistent with that one, and with the others
-that preceded it, is this, I take it.
+GLAUCON: Dĩ nhiên.
 
-[15]: See Glossary of Terms s.v. cloak.
+SOCRATES: Nào, ta sẽ nói với người ấy: “Hãy trả lời ta: có phải đây là điều anh muốn nói khi cho rằng một người có bản tính phù hợp với việc gì đó còn người khác thì không: người này học nó dễ, người kia học khó; người này sau một ít chỉ dẫn đã có thể tự khám phá nhiều điều trong môn đang học, còn người kia dù được chỉ dạy và chăm sóc nhiều cũng không nhớ nổi điều đã học; năng lực của thân thể người này phục vụ tâm trí đầy đủ, còn thân thể người kia cản trở? Có yếu tố nào khác nữa để phân biệt người có bản tính phù hợp với từng công việc và người không phù hợp không?” (c)
 
-[16]: Plato is adapting a phrase of Pindar.
+GLAUCON: Không ai có thể kể ra yếu tố nào khác.
 
-[17]: The metaphor begins at 453c10–d7.
+SOCRATES: Vậy anh có biết việc gì do con người làm mà giống nam không vượt trội giống nữ về mọi phương diện ấy không? Hay phải kể một câu chuyện dài về dệt vải và việc chuẩn bị món ăn nướng, món luộc[12]—những nghề mà người ta cho rằng nữ giới trội hơn, và nếu thua ở đó thì sẽ bị cười nhạo dữ dội nhất? (d)
 
-[18]: See 432c3–4.
+GLAUCON: Đúng là giống này tỏ ra thông thạo hơn giống kia trong gần như mọi lĩnh vực. Tuy vậy, có nhiều phụ nữ giỏi hơn nhiều đàn ông ở nhiều việc. Nhưng nhìn chung thì như anh nói.
 
-GLAUCON: What?
+SOCRATES: Vậy, bạn ạ, không có công việc nào liên quan tới việc quản lý thành bang thuộc về phụ nữ bởi vì cô ấy là phụ nữ, cũng không thuộc về đàn ông bởi vì anh ta là đàn ông; mà các năng lực tự nhiên được phân bố tương tự ở cả hai giống, và phụ nữ có thể theo bản tính mà chia sẻ mọi công việc, đàn ông cũng vậy, chỉ có điều trong mọi công việc, phụ nữ yếu hơn đàn ông.[13]
 
-SOCRATES: That all these women should be shared among all the men,
-(d) that no individual woman and man should live together, and that the chil-
-dren, too, should be shared, with no parent knowing its own offspring, and
-no child its parent.
+(e) GLAUCON: Dĩ nhiên.
 
-GLAUCON: That wave is far bigger and more dubitable than the other,
-both as regards its viability and its beneﬁt.
+SOCRATES: Vậy ta sẽ giao mọi công việc cho đàn ông và không giao gì cho phụ nữ?
 
-SOCRATES: As far as its beneﬁt is concerned, at least, I do not think any-
-one would argue that the sharing of women and children is not the greatest
-good, if indeed it is viable. But I imagine there would be a lot of dispute
-about whether or not it is viable.
-(e) GLAUCON: No, both could very well be disputed.
+GLAUCON: Làm sao có thể?
 
-SOCRATES: You mean I will have to face a coalition of arguments. I
-thought I had at least escaped one of them—namely, whether you thought
-the proposal was beneﬁcial—and that I would just be left with the argu-
-ment about whether it is viable or not.
+SOCRATES: Không thể. Vì ta sẽ nói, tôi tưởng, rằng có người phụ nữ phù hợp với y thuật, người khác thì không; người này có năng khiếu âm nhạc, người kia thì không.
 
-GLAUCON: Well, you did not escape unnoticed. So you will have to give
-an argument for both.
+GLAUCON: Dĩ nhiên.
 
-SOCRATES: I must pay the penalty. But do me this favor: let me take a hol-
-(458a) iday and act like those lazy people who make a banquet for themselves of
-their own thoughts when they are walking alone. People like that, as you
-know, do not bother to ﬁnd out how any of their appetites might actually
-be fulﬁlled, so as to avoid the trouble of deliberating about what is possible
-and what is not. They assume that what they want is available, and then
-proceed to arrange all the rest, taking pleasure in going through everything
-they will do when they get it—thus making their already lazy souls even
-(b) lazier. Well, I, too, am succumbing to this weakness at the moment and
-want to postpone consideration of the viability of our proposals until later. I
-will assume now that they are viable, if you will permit me to do so, and
-examine how the rulers will arrange them when they come to pass. And I
-will try to show that, if they were put into practice, they would be the most
-beneﬁcial arrangements of all, both for the city and for its guardians.These
-are the things I will try to examine with you ﬁrst, leaving the others for
-later—if indeed you will permit this.
+SOCRATES: Chẳng phải có người phù hợp với thể dục hay chiến tranh, (456a) còn người khác thì không thích chiến tranh và không yêu thể dục?
 
-GLAUCON: You have my permission; so proceed with the examination.
+GLAUCON: Tôi cho là vậy.
 
-SOCRATES: Well, then, I imagine that if indeed our rulers, and likewise
-(c) their auxiliaries, are worthy of their names, the latter will be prepared to
-carry out orders, and the former to give orders, obeying our laws in some
-cases and imitating them in the others that we leave to their discretion.
+SOCRATES: Và người này là *triết gia* (philosopher, người yêu sự khôn ngoan), người kia là “misosopher” (kẻ ghét sự khôn ngoan)? Và người này có *khí phách*, người kia không có khí phách?
 
-GLAUCON: Probably so.
+GLAUCON: Điều đó nữa.
 
-SOCRATES: Now, you are their lawgiver, and in just the way you selected
-these men, you will select as the women to hand over to them those who
-have natures as similar to theirs as possible. And because they have shared
-dwellings and meals, and none of them has any private property of that
-(d) sort, they will live together; and through mixing together in the gymnasia
-and in the rest of their daily life, they will be driven by innate necessity, I
-take it, to have sex with one another. Or don’t you think I am talking about
-necessities here?
+SOCRATES: Vậy cũng có người phụ nữ phù hợp để làm vệ binh, và người phụ nữ không phù hợp. Chẳng phải đó cũng là loại bản tính ta đã chọn cho các vệ binh nam sao?[14]
 
-GLAUCON: Not geometric necessities, certainly, but erotic ones; and they
-probably have a sharper capacity to persuade and attract most people.
+GLAUCON: Chắc chắn là vậy.
 
-SOCRATES: They do, indeed. But the next point, Glaucon, is that for
-them to have unregulated sexual intercourse with one another, or to do
-anything else of that sort, would not be a pious thing in a city of happy
-(e) people, and the rulers won’t allow it.
+SOCRATES: Vậy một phụ nữ và một đàn ông có thể có cùng bản tính liên quan đến việc canh giữ thành bang—trừ chỗ cô ấy yếu hơn và anh ta mạnh hơn.
 
-GLAUCON: No, it would not be just.
+GLAUCON: Có vẻ vậy.
 
-SOCRATES: It is clear, then, that we will next have to make marriages as
-sacred as possible.And sacred marriages will be those that are most beneﬁcial.
+(b) SOCRATES: Vậy những phụ nữ ấy phải được chọn để sống và canh giữ cùng những người đàn ông cùng loại, vì họ có năng lực làm việc đó và có họ hàng về bản tính với đàn ông.
 
-GLAUCON: Absolutely.
+GLAUCON: Dĩ nhiên.
 
-SOCRATES: How, then, will the most beneﬁcial ones come about? Tell me
-(459a) this, Glaucon. I see you have hunting dogs and quite a ﬂock of noble birds
-at home.19 Have you, by Zeus, noticed anything in particular about their
-“marriages” and breeding?
+SOCRATES: Và chẳng phải ta phải giao cùng công việc cho cùng bản tính?
 
-GLAUCON: Like what?
+GLAUCON: Đúng, cùng công việc.
 
-SOCRATES: In the ﬁrst place, though they are all noble animals, aren’t
-there some that are, or turn out to be, the very best?
+SOCRATES: Vậy ta đã quay lại điều nói trước đó, và đồng ý rằng giao giáo dục âm nhạc và thể chất cho các vệ binh nữ không phải là trái với tự nhiên.
 
-GLAUCON: There are.
+GLAUCON: Hoàn toàn đúng.
 
-SOCRATES: Do you breed from them all to the same extent, then, or do
-you try hard to breed as far as possible from the best ones?
+SOCRATES: Vậy ta không lập ra những điều bất khả hay viển vông, vì luật ta đề xuất phù hợp với tự nhiên. (c) Trái lại, những luật hiện hành mới có vẻ trái với tự nhiên hơn, như ta thấy.
 
-GLAUCON: From the best ones.
-(b) SOCRATES: And do you breed from the youngest, the oldest, or as far as
-possible from those in their prime?
+GLAUCON: Có vẻ vậy.
 
-GLAUCON: From those in their prime.
+SOCRATES: Chẳng phải cuộc điều tra của ta là xem các đề xuất có khả thi và có tốt nhất không?
 
-SOCRATES: And if they were not bred in this way, do you think that your
-race of birds and dogs would get much worse?
+GLAUCON: Đúng.
 
-GLAUCON: I do.
+SOCRATES: Và đã đồng ý rằng chúng thực sự khả thi?
 
-SOCRATES: And what do you think about horses and other animals? Is the
-situation any different with them?
+GLAUCON: Đúng.
 
-[19]: Both hunting dogs and aviaries were common in rich Greek households.
+SOCRATES: Vậy tiếp theo ta phải đồng ý xem chúng có phải là tốt nhất không?
 
-GLAUCON: It would be strange if it were.
+GLAUCON: Rõ ràng.
 
-SOCRATES: Good heavens, my dear comrade! Then our need for eminent
-rulers is quite desperate, if indeed the same also holds for the human race.
-(c) GLAUCON: Well, it does hold of them. But so what?
+SOCRATES: Về việc đào tạo một phụ nữ đủ khả năng làm vệ binh, ta sẽ không có một nền giáo dục tạo ra vệ binh nam và một nền khác tạo ra nữ—nhất là khi cùng một bản tính được tác động trong cả hai trường hợp? (d)
 
-SOCRATES: It follows that our rulers will then have to employ a great
-many drugs.You know that when people do not need drugs for their bod-
-ies, and they are prepared to follow a regimen, we regard even an inferior
-doctor as adequate. But when drugs are needed, we know that a much
-bolder doctor is required.
+GLAUCON: Không, ta sẽ không làm vậy.
 
-GLAUCON: That’s true. But what is your point?
+SOCRATES: Vậy anh tin gì về điều này?
 
-SOCRATES: This: it looks as though our rulers will have to employ a great
-many lies and deceptions for the beneﬁt of those they rule. And you
-remember, I suppose, we said all such things were useful as a kind of drug.20
-(d)
-GLAUCON: And we were correct.
+GLAUCON: Điều gì?
 
-SOCRATES: Well, in the case of marriages and procreation, its correctness
-is particularly evident.
+SOCRATES: Ý niệm rằng một người đàn ông tốt hơn hay kém hơn người khác—hay anh cho tất cả đều như nhau?
 
-GLAUCON: How so?
+GLAUCON: Không hề.
 
-SOCRATES: It follows from our previous agreement that the best men
-should mate with the best women in as many cases as possible, while the
-opposite should hold of the worst men and women; and that the offspring
-of the former should be reared, but not that of the latter, if our ﬂock is
-(e) going to be an eminent one. And all this must occur without anyone
-knowing except the rulers—if, again, our herd of guardians is to remain as
-free from faction as possible.
+SOCRATES: Trong thành bang ta đang lập, ai theo anh sẽ trở thành những người tốt hơn: các vệ binh, những người được giáo dục như ta mô tả, hay những thợ đóng giày được giáo dục trong nghề đóng giày?
 
-GLAUCON: That’s absolutely right.
+GLAUCON: Câu hỏi lố bịch làm sao!
 
-SOCRATES: So then, we will have to establish by law certain festivals and
-sacriﬁces at which we will bring together brides and bridegrooms, and our
-(460a) poets must compose suitable hymns for the marriages that take place. We
-will leave the number of marriages for the rulers to decide.That will enable
-them to keep the number of males as constant as possible, taking into
-account war, disease, and everything of that sort; so that the city will, as far
-as possible, become neither too big nor too small.21
+(e) SOCRATES: Tôi biết. Nhưng chẳng phải vệ binh là những công dân tốt nhất sao?
 
-GLAUCON: That’s right.
+GLAUCON: Vượt xa.
 
-SOCRATES: I imagine that some sophisticated lotteries will have to be cre-
-ated, then, so that an inferior person of that sort will blame chance rather
-than the rulers at each mating time.
-[20]: 382c6–d3.
+SOCRATES: Còn các vệ binh nữ? Họ chẳng phải là những người phụ nữ tốt nhất sao?
 
-[21]: See 423b4–c5.
+GLAUCON: Đúng, họ tốt nhất, vượt xa.
 
-GLAUCON: Yes, indeed.
+SOCRATES: Có điều gì tốt hơn cho một thành bang hơn việc những người đàn ông và phụ nữ tốt nhất có thể có tồn tại trong đó?
 
-SOCRATES: And presumably, the young men who are good at war or at
-(b) other things must—among other prizes and awards—be given a greater
-opportunity to have sex with the women, in order that a pretext may also
-be created at the same time for having as many children as possible fathered
-by such men.
+GLAUCON: Không.
 
-GLAUCON: That’s right.
+SOCRATES: Và đó chính là điều giáo dục âm nhạc và thể chất, khi được dùng như ta mô tả, sẽ tạo ra? (457a)
 
-SOCRATES: And then, as offspring are born, won’t they be taken by the
-ofﬁcials appointed for this purpose, whether these are men or women or
-both—for surely our ofﬁces are also open to both women and men.
+GLAUCON: Dĩ nhiên.
 
-GLAUCON: Yes.
+SOCRATES: Vậy luật ta đề xuất không chỉ khả thi mà còn là điều tốt nhất cho thành bang?
 
-SOCRATES: And I suppose they will take the offspring of good parents to
-(c) the rearing pen and hand them over to special nurses who live in a separate
-part of the city. But those of inferior parents, or any deformed offspring of
-the others, they will hide in a secret and unknown place, as is ﬁtting.22
+GLAUCON: Đúng.
 
-GLAUCON: Yes, if indeed the race of guardians is going to remain pure.
+SOCRATES: Vậy các vệ binh nữ phải khỏa thân, mặc lấy *sự hoàn thiện* (virtue/aretē) thay cho áo choàng.[15] Họ phải chia sẻ chiến tranh và mọi việc khác liên quan đến việc canh giữ thành bang, và không làm gì khác. Nhưng trong các lĩnh vực ấy, phụ nữ phải được giao việc nhẹ hơn nam giới, vì giới tính của họ yếu hơn. Kẻ nào cười khi thấy phụ nữ khỏa thân tập thể chất vì điều tốt nhất, kẻ ấy đang “hái trái chưa chín của sự khôn ngoan bằng tiếng cười,”[16] và có vẻ chẳng biết gì về điều mình đang cười hay việc mình đang làm. Vì câu nói đẹp nhất, xưa nay và mãi mãi, là: cái có lợi là cái đẹp; cái có hại là cái xấu. (b)
 
-SOCRATES: And won’t these nurses also take care of the children’s feeding
-by bringing the mothers to the rearing pen when their breasts are full,
-while devising every device23 to ensure that no mother will recognize her
-(d) offspring? And won’t they provide other women as wet nurses if the moth-
-ers themselves have insufﬁcient milk—taking care, however, that the moth-
-ers breast-feed the children for only a moderate period of time, and
-assigning sleepless nights and similar burdens to the nurses and wet nurses?
+GLAUCON: Hoàn toàn đúng.
 
-GLAUCON: You are making childbearing a soft job for the guardians’
-women.
+(c) SOCRATES: Vậy có thể nói ta đã tránh được một cơn sóng,[17] trong cuộc bàn về luật liên quan đến phụ nữ, để không bị cuốn phăng hoàn toàn khi tuyên bố rằng các vệ binh nam và nữ phải chia sẻ mọi công việc, và lập luận của ta có phần tự nhất quán khi nói rằng điều này vừa khả thi vừa có lợi?
 
-SOCRATES: Yes, properly so. But let’s take up the next thing we proposed.
+GLAUCON: Đó chắc chắn không phải là một cơn sóng nhỏ mà anh né được.
 
-We said, as you know, that offspring should be bred from parents who are
-in their prime.24
+SOCRATES: Anh sẽ không thấy nó lớn đến thế khi anh thấy cơn sóng tiếp theo.
 
-GLAUCON: True.
-(a) SOCRATES: Do you agree that a woman’s prime lasts, on average, for
-(e) period of twenty years and a man’s for thirty?
+GLAUCON: Tôi sẽ không thấy được nếu anh không nói cho tôi biết.[18]
 
-GLAUCON: Which years are those?
+SOCRATES: Luật nhất quán với luật ấy và với những luật trước, tôi tưởng, là thế này.
 
-SOCRATES: A woman should bear children for the city from the age of
-twenty to that of forty; whereas a man should beget them for the city
-[22]: Infanticide by exposure was commonly used in ancient Greece as a method of
-birth control.
+GLAUCON: Gì?
 
-[23]: See 414b8–c2.
-[24]: 452b1–3.
+(d) SOCRATES: Rằng tất cả những phụ nữ ấy sẽ là chung cho tất cả đàn ông, không người phụ nữ và người đàn ông nào sống riêng với nhau, và con cái cũng chung, không cha mẹ nào biết con mình, không đứa trẻ nào biết cha mẹ mình.
 
-from the time that he passes his peak as a runner until he reaches ﬁfty-
-ﬁve.25
-(461a) GLAUCON: At any rate, that is the physical and mental prime for both.
+GLAUCON: Cơn sóng ấy lớn hơn nhiều và đáng nghi hơn cơn trước, cả về khả năng thực hiện lẫn lợi ích.
 
-SOCRATES: Then if any male who is younger or older than that engages in
-reproduction for the community, we will say that his offense is neither
-pious nor just. For the child he fathers for the city, if it escapes discovery,
-will be begotten and born without the beneﬁt of sacriﬁces, or of the
-prayers that priestesses, priests, and the entire city will offer at every mar-
-riage festival, asking that from good and beneﬁcial parents ever better and
-(b) more beneﬁcial offspring should be produced. On the contrary, it will be
-born in darkness through a terrible act of lack of self-control.
+SOCRATES: Về lợi ích, ít ra tôi không nghĩ ai sẽ tranh luận rằng chia sẻ phụ nữ và con cái không phải là lợi ích lớn nhất, nếu quả thật nó khả thi. Nhưng tôi tưởng sẽ có nhiều tranh cãi về việc nó có khả thi hay không.
 
-GLAUCON: That’s right.
+(e) GLAUCON: Không, cả hai đều có thể bị tranh cãi lắm.
 
-SOCRATES: The same law will apply if a man who is still of breeding age
-has sex with a woman in her prime when the rulers have not mated them.
+SOCRATES: Ý anh là tôi sẽ phải đối mặt với một liên minh lập luận. Tôi tưởng ít ra mình đã thoát được một trong hai—tức là liệu anh có cho đề xuất ấy có lợi hay không—và chỉ còn lại lập luận về khả năng thực hiện.
 
-We will say that he is imposing an illegitimate, unauthorized, and unholy
-child on the city.
+GLAUCON: Anh đã không thoát mà không bị nhận ra. Vậy anh sẽ phải đưa ra lập luận cho cả hai.
 
-GLAUCON: That’s absolutely right.
+(458a) SOCRATES: Tôi phải trả hình phạt. Nhưng hãy ban cho tôi ân huệ này: cho tôi được nghỉ một chút và hành xử như những kẻ lười biếng tự bày tiệc bằng chính ý nghĩ của mình khi đi dạo một mình. Những người như thế, như anh biết, không buồn tìm xem các bản năng của họ có thể được thỏa mãn ra sao, để tránh rắc rối phải suy xét cái gì khả thi và cái gì không. Họ cho rằng điều mình muốn là sẵn có, rồi sắp đặt mọi thứ còn lại, thích thú duyệt qua mọi việc mình sẽ làm khi có được nó—nhờ vậy khiến những linh hồn vốn đã lười càng lười hơn (b). Tôi lúc này cũng đang khuất phục trước nhược điểm ấy và muốn hoãn việc xem xét khả năng thực hiện các đề xuất của ta đến sau. Tôi sẽ giả định bây giờ rằng chúng khả thi, nếu anh cho phép, và xem các nhà cai trị sẽ sắp xếp chúng thế nào khi chúng thành hiện thực. Rồi tôi sẽ cố chỉ ra rằng, nếu được đem ra thực hành, chúng sẽ là cách sắp xếp có lợi nhất cho cả thành bang lẫn các vệ binh. Đó là những điều tôi muốn cùng anh xem xét trước, để phần còn lại về sau—nếu anh thực sự cho phép.
 
-SOCRATES: But when women and men have passed breeding age, I imag-
-ine we will leave them free to have sex with whomever they wish—except
-(c) that a man may not have sex with his daughter, mother, daughters’ daugh-
-ters, or mother’s female ancestors, or a woman with her son and his descen-
-dants or her father and his ancestors. And we will permit all that only after
-telling them to be very careful not to let even a single fetus see the light of
-day, if one should happen to be conceived; but if one does force its way
-out, they must dispose of it on the understanding that no nurture is avail-
-able for such a child.
+GLAUCON: Anh có phép của tôi; hãy xem xét.
 
-GLAUCON: All that sounds reasonable. But how will they recognize one
-(d) another’s fathers, daughters, and the others you mentioned?
+(c) SOCRATES: Vậy tôi tưởng nếu các nhà cai trị của ta, và cả các *trợ thủ* (auxiliaries), xứng với tên gọi, thì trợ thủ sẽ sẵn lòng thi hành mệnh lệnh, còn nhà cai trị sẽ ra lệnh, trong một số việc tuân theo luật của ta, trong những việc ta để họ tùy nghi thì bắt chước luật.
 
-SOCRATES: They won’t. Instead, from the day a man becomes a bride-
-groom, he will call all offspring born in the tenth month afterward (and in
-[25]: Greek women were often married before they turned twenty.The puzzling char-
-acterization of the minimum age for male procreation is, perhaps, explained by a pas-
-sage from Aristotle’s Politics:“As to the bodily characteristics in parents that are most
-beneﬁcial to the offspring being produced. . . . Neither the physical condition of
-athletes nor that of one who is overly reliant on medical treatment and poorly suited
-to exertion is useful from the point of view of health or procreation, or is the condi-
-tion needed in a good citizen. But the condition that is in a mean between these two
-is useful for these purposes.The proper physical condition, therefore, is one that is
-achieved by exertion, but not by violent exertion, and that promotes not just one
-thing, as the athletic condition does, but the actions of free people. And these should
-be provided to women and men alike” (7.16 1335b2–12).
+GLAUCON: Có lẽ vậy.
 
-the seventh, of course) his sons,26 if they are male, and his daughters, if they
-are female; and they will call him father. Similarly, he will call their children
-his grandchildren, and they, in turn, will call the group to which he belongs
-grandfathers and grandmothers.And those who were born at the same time
-as their mothers and fathers were breeding, they will call their brothers and
-(e) sisters. Thus, as we were saying just now, they will avoid sexual relations
-with each other. However, the law will allow brothers and sisters to have sex
-with one another, if the lottery works out that way and the Pythia
-approves.27
-GLAUCON: You are absolutely right.
+(d) SOCRATES: Anh là nhà lập pháp của họ; theo đúng cách anh đã chọn đàn ông, anh sẽ chọn những phụ nữ có bản tính giống họ nhất để trao cho họ. Và vì họ chia sẻ nhà ở, bữa ăn, và không ai có tài sản riêng kiểu ấy, họ sẽ sống cùng nhau; qua việc gặp gỡ trong phòng tập và trong đời sống hằng ngày, họ sẽ bị nhu cầu bẩm sinh thúc đẩy giao hợp với nhau, tôi tưởng. Hay anh không nghĩ tôi đang nói tới những tất yếu ở đây?
 
-SOCRATES: That, then, Glaucon, or something like it, is how the sharing
-of women and children by the guardians of your city will be handled.The
-next point we need to have conﬁrmed by argument, then, is that this
-arrangement is both consistent with the rest of the constitution and by far
-the best. Isn’t that so?
-(462a) GLAUCON: Yes, by Zeus, it is.
+GLAUCON: Không phải tất yếu hình học, chắc chắn, mà là tất yếu ái tình; và chúng có lẽ có khả năng thuyết phục và hấp dẫn phần lớn người ta mạnh hơn.
 
-SOCRATES: As a beginning step toward reaching agreement, shouldn’t we
-ask ourselves what we think is the greatest good for the organization of the
-city—the one at which the legislator should aim in making its laws—and
-what the greatest evil? And then examine whether what we have just
-described is in harmony with the tracks of the good we have found, and in
-disharmony with those of the bad?
+SOCRATES: Đúng thế. Nhưng điểm tiếp theo, Glaucon, là nếu để họ giao hợp không quy củ với nhau, hay làm bất cứ điều gì tương tự, thì trong một thành bang của những người hạnh phúc, đó sẽ không phải là điều thiêng liêng, và các nhà cai trị sẽ không cho phép. (e)
 
-GLAUCON: Absolutely.
+GLAUCON: Không, nó sẽ không đúng.
 
-SOCRATES: Now, do we know of any greater evil for a city than what tears
-(b) it apart and makes it many instead of one? Or any greater good than what
-binds it together and makes it one?
+SOCRATES: Vậy rõ ràng ta sẽ phải làm hôn nhân thiêng liêng hết mức có thể. Và hôn nhân thiêng liêng sẽ là những cuộc hôn nhân có lợi nhất.
 
-GLAUCON: No, we do not.
+GLAUCON: Hoàn toàn đúng.
 
-SOCRATES: Well, doesn’t sharing pleasure and pain bind it together—
-when, as far as possible, all the citizens feel more or less the same joy or
-pain at the same gains or losses?
+SOCRATES: Vậy làm thế nào để có những cuộc hôn nhân có lợi nhất? Nói cho tôi (459a) điều này, Glaucon. Tôi thấy anh có chó săn và một đàn chim quý ở nhà.[19] Anh có để ý điều gì đặc biệt về “hôn nhân” và sinh sản của chúng không?
 
-GLAUCON: Absolutely.
+GLAUCON: Như điều gì?
 
-SOCRATES: On the other hand, doesn’t the privatization of these things dis-
-solve the city—when some are overwhelmed with distress and others over-
-(c) joyed by the same things happening to the city or some of its inhabitants?
+SOCRATES: Trước hết, dù chúng đều là giống quý, chẳng phải có những con là tốt nhất, hoặc trở thành tốt nhất sao?
 
-GLAUCON: Of course.
+GLAUCON: Có.
 
-[26]: These are lunar months.The period is from roughly seven to roughly nine calen-
-dar months.A fetus of less than seven months was considered nonviable.
+SOCRATES: Vậy anh cho tất cả sinh sản như nhau, hay cố hết sức cho con tốt nhất sinh sản?
 
-[27]: Greek law did not usually permit marriage between biological siblings, who will
-be included in the class referred to here. See 427c3.
+GLAUCON: Từ con tốt nhất.
 
-SOCRATES: And isn’t that what happens when people do not apply such
-phrases as “mine” and “not mine” in unison in the city? And similarly with
-“someone else’s”?
+(b) SOCRATES: Và anh cho con trẻ nhất, con già nhất, hay cố hết sức cho những con đang độ sung mãn?
 
-GLAUCON: Precisely.
+GLAUCON: Từ những con sung mãn.
 
-SOCRATES: Then isn’t the city that is best governed the one in which the
-vast majority of people apply “mine” and “not mine” to the same things on
-the basis of the same principle?
+SOCRATES: Và nếu chúng không được gây giống theo cách ấy, anh có nghĩ nòi chim và chó của anh sẽ kém đi nhiều không?
 
-GLAUCON: Certainly.
+GLAUCON: Có.
 
-SOCRATES: And isn’t it the city whose condition is most like that of a sin-
-gle person? I mean, when one of us somehow hurts his ﬁnger, you know
-(a) the entire partnership—the one that binds body and soul together into
-single system under the ruling part within it—is aware of this, and all of it
-(d) as a whole feels the pain in unison with the part that suffers.That is why we
-say that this person has a pain in his ﬁnger. And the same principle applies,
-doesn’t it, to any other part of a person, whether it is suffering pain or
-relieved by pleasure?
+SOCRATES: Còn với ngựa và các loài khác? Tình hình có khác gì không?
 
-GLAUCON: Yes, the same one. And, to answer your question, the city that
-manages to come closest to this condition is the best-governed one.
+GLAUCON: Sẽ lạ nếu khác.
 
-SOCRATES: I imagine, then, that whenever one of its citizens has an expe-
-rience, whether good or bad, such a city will most certainly say that the
-(e) experience is its own, and all of it together will share his pleasure or pain.
+SOCRATES: Trời ơi, anh bạn thân mến! Vậy nhu cầu có những nhà cai trị xuất sắc là cực kỳ cấp thiết, nếu điều đó cũng đúng với loài người.
 
-GLAUCON: That must be so, since it is well governed.
+(c) GLAUCON: Đúng là nó đúng với loài người. Nhưng sao?
 
-SOCRATES: It is time for us to return to our own city, then, to look there
-for the features we have agreed on and to see whether it, or rather some
-other city, possesses them to the greatest degree.
+SOCRATES: Kéo theo là các nhà cai trị sẽ phải dùng rất nhiều thuốc. Anh biết rằng khi người ta không cần thuốc cho thân thể và sẵn sàng theo một chế độ, một bác sĩ tầm thường cũng đủ. Nhưng khi cần thuốc, ta biết cần một bác sĩ mạnh dạn hơn nhiều.
 
-GLAUCON: Yes, it is.
+GLAUCON: Đúng. Nhưng ý anh là gì?
 
-SOCRATES: Well, now, what about those other cities? Presumably there are
-(463a) rulers and people in them as well as in ours?
+SOCRATES: Rằng có vẻ các nhà cai trị sẽ phải dùng nhiều lời nói dối và mưu mẹo vì lợi ích của những người họ cai trị. Và anh nhớ, tôi tưởng, ta đã nói tất cả những thứ ấy hữu ích như một thứ thuốc.[20]
 
-GLAUCON: There are.
+(d) GLAUCON: Và ta đã đúng.
 
-SOCRATES: And won’t all of them call one another “citizens”?
+SOCRATES: Với hôn nhân và sinh sản, điều đúng ấy lại càng rõ ràng.
 
-GLAUCON: Of course.
+GLAUCON: Sao vậy?
 
-SOCRATES: But besides “citizens,” what do the people in those other cities
-call the rulers?
+SOCRATES: Theo thỏa thuận trước đó, những người đàn ông tốt nhất nên giao phối với những người phụ nữ tốt nhất trong càng nhiều trường hợp càng tốt, còn điều ngược lại nên xảy ra với những người xấu nhất; con của cặp tốt phải được nuôi, con của cặp xấu thì không, nếu đàn vệ binh của ta muốn trở thành một giống xuất sắc (e). Và tất cả điều ấy phải diễn ra mà không ai biết, ngoại trừ các nhà cai trị—một lần nữa, nếu đàn vệ binh của ta muốn càng ít phe phái càng tốt.
 
-GLAUCON: In most, they call them “masters,” but in democracies they are
-called just that—“rulers.”28
-[28]: The Athenian democracy had nine rulers (archons) in Plato’s time.These included
-the chief magistrates, the chief military leader, and an important authority in reli-
-gious matters.
+GLAUCON: Hoàn toàn đúng.
 
-SOCRATES: What about the people in our city? Besides “citizens,” what
-do they call the rulers?
+SOCRATES: Vậy ta sẽ phải lập ra một số lễ hội và tế lễ, tại đó ta đưa các cô dâu chú rể lại với nhau, và các nhà thơ phải soạn những bài thánh ca thích hợp cho những hôn lễ diễn ra. Số lượng hôn nhân sẽ do các nhà cai trị định đoạt. Điều đó giúp họ giữ số nam giới ổn định nhất có thể, tính đến chiến tranh, bệnh tật và mọi thứ tương tự; để thành bang, càng nhiều càng tốt, không trở nên quá lớn cũng không quá nhỏ.[21]
 
-GLAUCON: “Preservers”29 and “auxiliaries.”
-(b)
-SOCRATES: And what do they call the people?
+GLAUCON: Đúng.
 
-GLAUCON: “Paymasters” and “providers.”
-SOCRATES: What do the rulers in other cities call the people?
+SOCRATES: Tôi tưởng sẽ phải tạo ra những cuộc rút thăm tinh vi, để kẻ kém cỏi ấy đổ lỗi cho vận may chứ không cho các nhà cai trị trong mỗi lần ghép đôi.
 
-GLAUCON: “Slaves.”
-SOCRATES: And what do the rulers call each other?
+GLAUCON: Đúng thế.
 
-GLAUCON: “Co-rulers.”
-SOCRATES: And ours?
+(b) SOCRATES: Và có lẽ những người trẻ giỏi chiến tranh hay giỏi việc khác phải—trong số những phần thưởng và vinh dự khác—được trao nhiều cơ hội giao hợp với phụ nữ hơn, để đồng thời tạo ra cái cớ cho việc sinh ra càng nhiều đứa trẻ càng tốt từ những người như họ.
 
-GLAUCON: “Co-guardians.”
-SOCRATES: Now, can you tell me whether a ruler in other cities could
-address one of his co-rulers as his kinsman and another as an outsider?
+GLAUCON: Đúng.
 
-GLAUCON: Many do, at any rate.
+SOCRATES: Và khi con cái sinh ra, chẳng phải chúng sẽ được những viên chức được bổ nhiệm lo việc này mang đi—dù là nam hay nữ, hoặc cả hai, vì chắc chắn các chức vụ của ta cũng mở cho cả hai giới?
 
-SOCRATES: And doesn’t he regard and speak of his kinsman as belonging
-(c) to him, while he regards the outsider as not doing so?
+GLAUCON: Đúng.
 
-GLAUCON: Yes.
+(c) SOCRATES: Và tôi tưởng họ sẽ mang con của những bậc cha mẹ tốt đến chuồng nuôi trẻ và giao cho những bà vú đặc biệt sống ở một khu riêng của thành bang. Còn con của những bậc cha mẹ kém hơn, hoặc bất kỳ đứa con dị tật nào của những người khác, họ sẽ giấu ở một nơi bí mật không ai biết, cho xứng với việc ấy.[22]
 
-SOCRATES: What about your guardians? Could any of them regard or
-address a co-guardian as an outsider?
+GLAUCON: Đúng, nếu giống vệ binh phải được giữ trong sạch.
 
-GLAUCON: Certainly not. He will regard everyone he meets as a brother
-or a sister, a father or a mother, a son or a daughter, or some ancestor or
-descendant of these.
+(d) SOCRATES: Và chẳng phải các bà vú ấy sẽ lo việc cho trẻ bú bằng cách đưa những người mẹ đang căng sữa tới chuồng nuôi, đồng thời bày ra mọi mưu mẹo[23] để không người mẹ nào nhận ra con mình? Và nếu chính người mẹ không đủ sữa, họ sẽ cung cấp những người phụ nữ khác làm vú nuôi—nhưng lo sao để các bà mẹ chỉ cho con bú một thời gian vừa phải, còn những đêm thức trắng và những gánh nặng tương tự thì giao cho các bà vú và người trông trẻ?
 
-SOCRATES: Very well put. But tell me this, too: will your laws require
-them simply to use these terms of kinship, or must they also do all the
-(d) things that go along with the names? In the case of fathers, for example,
-must they show them the customary respect, solicitude, and obedience
-owed to parents? Will they fare worse at the hands of gods or men, as peo-
-ple whose actions are neither pious nor just, if they do otherwise? Will
-these be the sayings that are chanted by all the citizens, and that sound in
-their ears right from their earliest childhood? Or will they hear something
-else about their fathers—or the ones they are told to regard as their
-fathers—or about their other relatives?
+GLAUCON: Anh đang biến việc sinh con của những người phụ nữ vệ binh thành một công việc nhàn hạ.
 
-GLAUCON: They will hear those. It would be ridiculous if they only
-(e) mouthed the terms of kinship, without the actions.
+SOCRATES: Đúng, và hợp lý. Nhưng hãy bàn tiếp điểm sau mà ta đã đề ra. Ta nói, như anh biết, rằng con cái phải được sinh ra từ những bậc cha mẹ đang độ sung mãn.[24]
 
-SOCRATES: So, in this city more than in any other, when someone is
-(a) doing well or badly, they will utter in concord the words we mentioned
-[29]: See 429c5.
+GLAUCON: Đúng.
 
-moment ago, and say “my such-and-such is doing well” or “my so-and-so is
-doing badly.”
-GLAUCON: That’s absolutely true.
-(464a) SOCRATES: Well, didn’t we say that this conviction and way of talking are
-accompanied by the having of pleasures and pains in common?30
-GLAUCON: Yes, and we were right to do so.
+(e) SOCRATES: Anh có đồng ý rằng thời kỳ sung mãn của một người phụ nữ kéo dài trung bình hai mươi năm, còn của một người đàn ông là ba mươi năm không?
 
-SOCRATES: Then won’t our citizens share to the fullest, and call “mine,”
-the very same thing? And because they share it, won’t they experience to
-the fullest the sharing of pleasures and pains?
+GLAUCON: Những năm nào?
 
-GLAUCON: Of course.
+SOCRATES: Người phụ nữ nên sinh con cho thành bang từ tuổi hai mươi đến bốn mươi; còn người đàn ông nên sinh con cho thành bang từ lúc vượt qua đỉnh cao của một người chạy cho đến khi ông ta năm mươi lăm tuổi.[25]
 
-SOCRATES: And—in the context of the rest of the political system—isn’t
-the sharing of women and children by the guardians responsible for it?
+(461a) GLAUCON: Đó quả là thời kỳ sung mãn về thân thể và tinh thần cho cả hai.
 
-GLAUCON: Yes, it is by far the most important cause.
+SOCRATES: Vậy nếu một người nam trẻ hơn hoặc già hơn độ tuổi ấy mà còn sinh sản cho cộng đồng, ta sẽ nói lỗi của anh ta vừa không thiêng liêng vừa không đúng. Vì đứa con anh ta làm ra cho thành bang, nếu thoát khỏi bị phát hiện, sẽ được hoài thai và sinh ra mà không có tế lễ, cũng không có những lời cầu nguyện mà các nữ tư tế, nam tư tế và toàn thành bang dâng lên trong mọi lễ hôn nhân, cầu xin rằng từ cha mẹ tốt và có ích, những đứa con ngày càng tốt hơn và có ích hơn sẽ được sinh ra. Trái lại, nó sẽ được sinh ra trong bóng tối, qua một hành vi thiếu tự chủ khủng khiếp.
 
-SOCRATES: But we further agreed that this sharing is the greatest good for
-(b) (a) city, when we compared a well-governed city to the way a human body
-relates to pain and pleasure in one of its parts.
+GLAUCON: Đúng.
 
-GLAUCON: And we were right to agree.
+SOCRATES: Luật tương tự cũng áp dụng nếu một người đàn ông còn trong độ tuổi sinh sản giao hợp với một người phụ nữ đang độ sung mãn khi các nhà cai trị chưa ghép họ. Ta sẽ nói rằng anh ta đang áp đặt lên thành bang một đứa con ngoài luật, không được phép và không thiêng liêng.
 
-SOCRATES: Then we have shown that the cause of the greatest good for
-our city is the sharing of women and children by the auxiliaries.
+GLAUCON: Hoàn toàn đúng.
 
-GLAUCON: Yes, we certainly have.
+(c) SOCRATES: Nhưng khi phụ nữ và đàn ông đã qua độ tuổi sinh sản, tôi tưởng ta sẽ để họ tự do giao hợp với bất cứ ai mình muốn—trừ việc một người đàn ông không được giao hợp với con gái, mẹ, cháu gái của con gái, hoặc tổ tiên nữ bên mẹ; và một người phụ nữ không được giao hợp với con trai và hậu duệ của con trai, cũng không với cha và tổ tiên của cha. Và ta sẽ cho phép tất cả những điều ấy chỉ sau khi đã bảo họ phải hết sức cẩn thận đừng để một thai nhi nào thấy ánh sáng, nếu có thai ngoài ý; nhưng nếu nó cưỡng bức ra đời, họ phải xử lý với hiểu biết rằng không có sự nuôi dưỡng dành cho đứa trẻ ấy.
 
-SOCRATES: And what is more, it is consistent with what we said before.
+GLAUCON: Tất cả nghe có vẻ hợp lý. Nhưng làm sao họ nhận ra cha, con gái, và những người khác mà anh đã nói? (d)
 
-For we said, as you know, that if these people are going to be real guardians,
-they should not have private houses, land, or any other possession, but
-(c) should receive their upkeep from the other citizens as a wage for their
-guardianship, and should all eat communally.31
-GLAUCON: That’s right.
+(e) SOCRATES: Họ sẽ không nhận ra. Thay vào đó, từ ngày một người đàn ông trở thành chú rể, anh ta sẽ gọi mọi đứa trẻ sinh ra trong tháng thứ mười sau đó (và dĩ nhiên cả tháng thứ bảy) là con trai mình,[26] nếu là nam, và con gái, nếu là nữ; và những đứa trẻ ấy sẽ gọi anh ta là cha. Tương tự, anh ta sẽ gọi con của chúng là cháu, và chúng sẽ gọi nhóm của anh ta là ông bà. Còn những người sinh ra cùng thời với cha mẹ chúng, khi cha mẹ ấy đang sinh sản, chúng sẽ gọi là anh chị em. Như ta vừa nói, nhờ vậy họ sẽ tránh quan hệ tính dục với nhau. Tuy nhiên, luật sẽ cho phép anh chị em giao hợp với nhau nếu cuộc rút thăm đưa đến kết quả ấy và Pythia chuẩn y.[27]
 
-SOCRATES: So, as I say, doesn’t what was said earlier, as well as what is
-being said now, make them into even better guardians and prevent them
-from tearing the city apart by applying the term “mine” not to the same
-thing, but to different ones—with one person dragging into his own house
-(a) whatever he, apart from the others, can get his hands on, and another into
-(d) different house to a different wife and children, who create private plea-
-sures and pains at things that are private? Instead of that, don’t our guardians
-share a single conviction about what is their own, aim at the same goal,
-and, as far as possible, feel pleasure and pain in unison?
+GLAUCON: Hoàn toàn đúng.
 
-GLAUCON: Absolutely.
-[30]: 462b4–c9.
-[31]: 416d3–417b8.
+SOCRATES: Đó, Glaucon, hoặc đại khái như thế, là cách các vệ binh trong thành bang của anh sẽ chia sẻ phụ nữ và con cái. Điểm tiếp theo cần được lập luận xác nhận là: cách sắp xếp này vừa nhất quán với phần còn lại của hiến chế, vừa là tốt nhất, phải không? (462a)
 
-SOCRATES: What about lawsuits and accusations? Won’t they pretty much
-disappear from among them because they have no private possessions
-except their own bodies and share all the rest? As a result, won’t they be free
-from faction—at any rate, from the sort of faction that the possession of
-(e) property, children, and families causes among people?
+GLAUCON: Đúng, thề có Zeus.
 
-GLAUCON: Yes, they will inevitably be entirely free of it.
+SOCRATES: Để bắt đầu đi tới đồng thuận, chẳng phải ta nên hỏi chính mình xem đâu là lợi ích lớn nhất cho việc tổ chức thành bang—điều mà nhà lập pháp phải nhắm tới khi làm luật—và đâu là cái xấu lớn nhất? Rồi xét xem điều ta vừa mô tả có hòa hợp với dấu vết của cái tốt ta đã tìm thấy, và bất hòa với dấu vết của cái xấu không?
 
-SOCRATES: Moreover, lawsuits neither for violence nor for assault should
-justiﬁably occur among them. For we will declare, surely, that for people to
-defend themselves against others of the same age is a ﬁne and just thing,
-since it will compel them to stay in good physical shape.
+GLAUCON: Hoàn toàn đúng.
 
-GLAUCON: That’s right.
-(465a) SOCRATES: This law is also correct for another reason: if a spirited person
-vents his anger in this way, he will be less likely to move on to more serious
-sorts of faction.
+SOCRATES: Vậy ta có biết cái xấu nào lớn hơn cho một thành bang hơn cái xé nó ra và khiến nó thành nhiều thay vì một? Hay cái tốt nào lớn hơn cái gắn nó lại và khiến nó thành một? (b)
 
-GLAUCON: He certainly will.
+GLAUCON: Không, ta không biết.
 
-SOCRATES: As for an older person, he will be authorized to rule and pun-
-ish all the younger ones.
+SOCRATES: Chẳng phải việc chia sẻ niềm vui và nỗi đau sẽ gắn nó lại—khi, càng nhiều càng tốt, mọi công dân cảm thấy vui hay đau tương tự trước cùng một mất mát hay thu được?
 
-GLAUCON: Clearly.
+GLAUCON: Hoàn toàn đúng.
 
-SOCRATES: And, unless the rulers command it, it is unlikely that a younger
-person will ever employ any sort of violence against an older one, or strike
-him. And I do not imagine he will fail to show him respect in other ways
-either, since two guardians—fear and shame—are sufﬁcient to prevent it.
+SOCRATES: Ngược lại, chẳng phải việc tư nhân hóa những điều ấy làm tan rã thành bang—khi một số người chìm trong đau khổ, một số khác lại vui mừng vì cùng những việc xảy đến cho thành bang hay cho một số cư dân? (c)
 
-Shame will prevent him from laying a hand on his parents, as will the fear that
-(b) the others would come to his victim’s aid—some because they are his sons,
-some because they are his brothers, and some because they are his fathers.
+GLAUCON: Dĩ nhiên.
 
-GLAUCON: Yes, that is what would happen.
+SOCRATES: Và chẳng phải đó là điều xảy ra khi người ta không cùng nhau dùng những cụm như “của tôi” và “không phải của tôi” trong thành bang? Và tương tự với “của người khác”?
 
-SOCRATES: Then won’t the laws induce men to live at peace with one
-another in all respects?
+GLAUCON: Chính xác.
 
-GLAUCON: Very much so.
+SOCRATES: Vậy chẳng phải thành bang được cai trị tốt nhất là nơi phần lớn người dân dùng “của tôi” và “không phải của tôi” cho cùng những thứ, trên cùng một nguyên tắc?
 
-SOCRATES: And if there is no faction among the guardians, there is no ter-
-rible danger that the rest of the city will form factions, either against them
-or among themselves.
+GLAUCON: Chắc chắn.
 
-GLAUCON: No, there is not.
+SOCRATES: Và chẳng phải thành bang có tình trạng giống một con người nhất là thành bang ấy? Tôi muốn nói, khi một người trong ta làm đau ngón tay, anh biết rằng toàn thể liên kết—mối liên kết buộc thân thể và linh hồn thành một hệ thống dưới phần chỉ huy bên trong—đều nhận biết điều đó, và toàn thể cùng cảm thấy đau với phần bị đau (d). Đó là lý do ta nói người này bị đau ở ngón tay. Và nguyên tắc tương tự cũng áp dụng cho bất kỳ phần nào khác của con người, dù nó đang đau hay đang được khoan khoái, phải không?
 
-SOCRATES: As for the pettiest of the evils the guardians would escape, they
-are so unseemly, I hesitate even to mention them: the ﬂatteries of the rich
-(c) by the poor; the perplexities and sufferings involved in bringing up chil-
-dren; the need to make the money necessary to feed the household—the
-borrowings, the defaults, and all the things people have to do to provide an
-income to hand over to their wives and slaves to spend on housekeeping.
+GLAUCON: Đúng, cũng nguyên tắc ấy. Và để trả lời câu hỏi của anh: thành bang nào gần đạt được tình trạng này nhất là thành bang được cai trị tốt nhất.
 
-The various troubles men endure in these areas, my dear Glaucon, are
-obvious, quite demeaning, and not worth discussing.
-(d) GLAUCON: They are obvious even to the blind.
+(e) SOCRATES: Vậy tôi tưởng khi một công dân của nó trải qua điều gì, tốt hay xấu, một thành bang như thế chắc chắn sẽ nói rằng trải nghiệm ấy là của mình, và toàn thể thành bang sẽ cùng chia sẻ niềm vui hay nỗi đau với người ấy.
 
-SOCRATES: They will escape from all these things, then, and live a more
-blessedly happy life than the most blessedly happy one—that of the victors
-in the Olympian games.
+GLAUCON: Hẳn phải vậy, nếu nó được cai trị tốt.
 
-GLAUCON: How so?
-(a) SOCRATES: Surely, these victors are considered happy on account of only
-small part of what the guardians possess, since the latter victory is even
-ﬁner, and their upkeep from public funds more complete.32 After all, the
-victory they gain is the salvation of the whole city, and the crown of victory
-they and their children receive is their upkeep and all the necessities of life.
-(e) They receive privileges from their own city during their lifetime and a
-worthy burial after their death.
+SOCRATES: Vậy đã đến lúc quay lại thành bang của chúng ta, tìm ở đó những đặc điểm đã được đồng ý, và xem thành bang ấy—hay đúng hơn là một thành bang nào khác—có chúng ở mức cao nhất.
 
-GLAUCON: Yes, those are very ﬁne rewards.
+GLAUCON: Đúng.
 
-SOCRATES: Now, do you remember that earlier in our discussion we were
-rebuked by an argument—I forget whose—to the effect that we had not
-made our guardians happy, that though it was possible for them to have
-(466a) everything that belongs to the citizens, they actually had nothing? We said,
-didn’t we, that if this happened to come up at some point, we would look
-into it then, but that our concern at the time was to make our guardians
-guardians, and to make the city the happiest possible, rather than looking to
-any one group within it and molding it for happiness?33
+SOCRATES: Vậy còn những thành bang khác? Chắc chắn chúng cũng có các nhà cai trị và dân chúng như thành bang của ta? (463a)
 
-GLAUCON: I remember.
+GLAUCON: Có.
 
-SOCRATES: Well, then, if indeed the life of our auxiliaries has been shown
-to be much ﬁner and better than that of Olympian victors, is there any
-(b) need to compare it with the lives of shoemakers or any other craftsmen, or
-with that of the farmers?
+SOCRATES: Và tất cả họ sẽ gọi nhau là “công dân”?
 
-GLAUCON: I do not think there is.
+GLAUCON: Dĩ nhiên.
 
-SOCRATES: Nevertheless, it is surely right to repeat here what I also said
-on that earlier occasion: if a guardian tries to become happy in such a way
-that he is no longer a guardian at all, and is not satisﬁed with a life that is
-moderate, stable, and (we claim) best, but is seized by a foolish, adolescent
-belief about happiness, which incites him to use his power to take every-
-(c) thing in the city for himself—he will come to realize the true wisdom of
-Hesiod’s saying that, in a sense,“the half is worth more than the whole.”34
-[32]: Men victorious in the Olympic games were often awarded free meals for life by
-their cities. See Apology 36d5–9.
-[33]: 419a1–421c6.
+SOCRATES: Nhưng ngoài “công dân”, dân chúng trong những thành bang khác gọi các nhà cai trị là gì?
 
-[34]: Works and Days 40.
+GLAUCON: Trong phần lớn thành bang, họ gọi họ là “chủ nhân”, nhưng trong các nền dân chủ thì họ chỉ gọi đúng như thế—“người cai trị.”[28]
 
-GLAUCON: If he takes my advice, he will keep to the former life.
+SOCRATES: Còn dân chúng trong thành bang của ta? Ngoài “công dân”, họ gọi các nhà cai trị là gì?
 
-SOCRATES: Do you agree, then, that the women should share with the
-men, in the way we described, in the areas of education, children, and
-guarding the other citizens; that whether they remain in the city or go out
-to war, they must guard together and hunt together, as hounds do, and
-(d) share everything to the extent possible; and that by behaving in this way,
-they will be doing what is best, not something contrary to the natural rela-
-tionship of female to male, and the one they are most naturally ﬁtted to
-share in with one another?
+GLAUCON: “Người bảo vệ”[29] và “trợ thủ.”
 
-GLAUCON: I do agree.
+(b) SOCRATES: Và họ gọi dân chúng là gì?
 
-SOCRATES: Then doesn’t it remain for us to determine whether it is also
-possible among human beings, as it is among other animals, for this sort of
-sharing to come about, and if so, how?
+GLAUCON: “Người trả công” và “người cung cấp.”
 
-GLAUCON: You took the words out of my mouth.
+SOCRATES: Các nhà cai trị ở những thành bang khác gọi dân chúng là gì?
 
-SOCRATES: As far as war is concerned, I think it is clear how they will
-(e) wage it.
+GLAUCON: “Nô lệ.”
 
-GLAUCON: How?
+SOCRATES: Và các nhà cai trị gọi nhau là gì?
 
-SOCRATES: They will go to war together.What is more, they will take the
-children with them to the war, when they are sturdy enough, so that, like
-the children of other craftsmen, they can see what they will have to do in
-their own craft when they are grown up. But in addition to observing, they
-(467a) should help and assist in every aspect of war, and take care of their mothers
-and fathers. For haven’t you noticed in the other crafts how the children of
-potters, for example, assist and watch for a long time before actually putting
-their hands to the clay?
+GLAUCON: “Đồng cai trị.”
 
-GLAUCON: I have, indeed.
+SOCRATES: Còn của ta?
 
-SOCRATES: Well, should these people take more care than the guardians in
-training their children by appropriate experience and observation?
+GLAUCON: “Đồng vệ binh.”
 
-GLAUCON: Of course not.That would be completely ridiculous.
+SOCRATES: Vậy anh có thể nói cho tôi biết liệu một nhà cai trị ở thành bang khác có thể gọi một người đồng cai trị là họ hàng của mình, và một người khác là người ngoài không?
 
-SOCRATES: Besides, every animal will ﬁght better in the presence of its
-(b) young.
+GLAUCON: Nhiều người vẫn làm vậy.
 
-GLAUCON: That’s right. But there is a risk, Socrates, and not a small one
-(a) either, that in the event of a disaster of the sort that is likely to happen in
-war, they will lose their children’s lives as well as their own, making it
-impossible for the rest of the city to recover.
+(c) SOCRATES: Và chẳng phải anh ta xem và gọi người họ hàng là thuộc về mình, còn người ngoài là không thuộc về mình?
 
-SOCRATES: That’s true. But, in the ﬁrst place, do you think they should
-arrange for the avoidance of all risk?
+GLAUCON: Đúng.
 
-GLAUCON: Not at all.
+SOCRATES: Còn các vệ binh của anh? Có ai trong họ có thể xem hay gọi một người đồng vệ binh là người ngoài không?
 
-SOCRATES: Well, then, if they must face some risk, shouldn’t it be one in
-which they will be improved by success?
+GLAUCON: Nhất định không. Người ấy sẽ xem mọi người mình gặp là anh trai hay chị em gái, cha hay mẹ, con trai hay con gái, hoặc tổ tiên hay hậu duệ của những người ấy.
 
-GLAUCON: Clearly.
+(d) SOCRATES: Nói rất hay. Nhưng nói cho tôi điều này nữa: luật của anh sẽ chỉ buộc họ dùng những danh từ họ hàng ấy, hay họ còn phải làm tất cả những việc đi kèm với tên gọi? Chẳng hạn, với những người được gọi là cha, họ có phải thể hiện sự kính trọng, chăm sóc và vâng lời như thường lệ đối với cha mẹ không? Nếu họ làm khác, họ sẽ bị thần linh hay người đời đối xử tệ hơn, vì hành động của họ vừa không thiêng liêng vừa không đúng? Đây có phải là những lời sẽ được mọi công dân tụng đọc và vang vào tai họ ngay từ thuở nhỏ không? Hay họ sẽ nghe điều gì khác về cha mình—hoặc về những người họ được bảo phải xem là cha—hay về những người thân khác?
 
-SOCRATES: But you think, do you, that it makes little difference—and so
-(c) is not worth the risk—whether or not men who are going to be warriors
-watch warfare when they are still boys?
+(e) GLAUCON: Họ sẽ nghe những điều ấy. Sẽ thật lố bịch nếu họ chỉ nói miệng những danh từ họ hàng mà không làm những việc tương ứng.
 
-GLAUCON: No, it does make a difference to what you are talking about.
+SOCRATES: Vậy trong thành bang này hơn bất kỳ thành bang nào khác, khi ai đó làm tốt hay làm xấu, họ sẽ đồng thanh nói những lời ta đã nhắc ban nãy, và nói “người thân của tôi đang làm tốt” hay “người thân của tôi đang làm xấu.”
 
-SOCRATES: Starting from the assumption, then, that we are to make the
-children observers of war, we must further devise some way of keeping
-them safe.Then everything will be ﬁne, won’t it?
+GLAUCON: Hoàn toàn đúng.
 
-GLAUCON: Yes.
+(464a) SOCRATES: Chẳng phải ta đã nói rằng niềm tin và cách nói ấy đi kèm với việc có chung những niềm vui và nỗi đau sao?[30]
 
-SOCRATES: Well, in the ﬁrst place, their fathers won’t be ignorant, will
-they, but rather as knowledgeable as people can be, about which military
-(d) campaigns are dangerous and which are not?
+GLAUCON: Đúng, và ta đã đúng khi nói vậy.
 
-GLAUCON: Presumably so.
+SOCRATES: Vậy chẳng phải công dân của ta sẽ chia sẻ trọn vẹn nhất và gọi cùng một thứ là “của tôi”? Và vì họ chia sẻ nó, chẳng phải họ sẽ trải nghiệm trọn vẹn nhất việc có chung niềm vui và nỗi đau?
 
-SOCRATES: So, they will take the children on the latter, but be wary of
-taking them on the former.
+GLAUCON: Dĩ nhiên.
 
-GLAUCON: That’s right.
+SOCRATES: Và trong toàn bộ hệ thống chính trị còn lại, chẳng phải việc các vệ binh chia sẻ phụ nữ và con cái chính là nguyên nhân tạo ra điều đó?
 
-SOCRATES: And they will not put the worst people in charge of them, I
-presume, but those whose experience and age qualiﬁes them to be leaders
-and tutors.
+GLAUCON: Đúng, đó là nguyên nhân quan trọng nhất, vượt xa những nguyên nhân khác.
 
-GLAUCON: Yes, that would be proper.
+(b) SOCRATES: Nhưng ta đã đồng ý rằng sự chia sẻ ấy là lợi ích lớn nhất cho một thành bang, khi ta so một thành bang được cai trị tốt với cách một thân thể con người cảm nhận đau và vui ở một bộ phận của nó?
 
-SOCRATES: But we will say that the unexpected happens to many people
-and on many occasions.
+GLAUCON: Và ta đã đúng khi đồng ý.
 
-GLAUCON: Yes, indeed.
+SOCRATES: Vậy ta đã chỉ ra rằng nguyên nhân của lợi ích lớn nhất cho thành bang của ta là việc các trợ thủ chia sẻ phụ nữ và con cái.
 
-SOCRATES: So, with that in mind, my friend, we must provide the young
-children with wings at the outset, so that, if the need arises, they can ﬂy
-away and escape.
-(e) GLAUCON: What do you mean?
+GLAUCON: Đúng, chắc chắn là vậy.
 
-SOCRATES: We must mount them on horses when they are still very
-young, and when they have been taught to ride, they must be taken to view
-the ﬁghting, not on spirited or aggressive horses, but on the fastest and
-most manageable ones. In this way, they will get the best view of their own
-future job, and will be able to make the safest escape, if the need arises, by
-following their older leaders.
+SOCRATES: Hơn nữa, điều đó nhất quán với điều ta nói trước đó. Như anh biết, ta đã nói rằng nếu những người này thực sự là vệ binh, họ không được có nhà riêng, đất đai hay bất kỳ tài sản nào khác, mà phải nhận phí nuôi dưỡng từ những công dân khác như tiền công cho việc canh giữ, và tất cả phải ăn chung.[31]
 
-GLAUCON: I think you are right.
-(468a) SOCRATES: What about warfare itself? How should your soldiers behave
-toward one another and the enemy? Are my views correct or not?
+GLAUCON: Đúng.
 
-GLAUCON: Tell me what they are.
+(c) SOCRATES: Vậy, như tôi nói, chẳng phải điều đã nói trước đó cùng điều đang nói bây giờ khiến họ thành những vệ binh tốt hơn, và ngăn họ xé nát thành bang bằng cách dùng từ “của tôi” không cho cùng một thứ mà cho những thứ khác—người này kéo về nhà mình bất cứ gì anh ta riêng ra vớ được, người kia về nhà khác, với một người vợ khác và những đứa con khác, những kẻ tạo ra những vui buồn riêng cho những chuyện riêng? Thay vì thế, chẳng phải các vệ binh của ta chia sẻ một niềm tin duy nhất về cái thuộc về mình, cùng nhắm tới một mục tiêu, và càng nhiều càng tốt, cùng cảm thấy vui và đau?
 
-SOCRATES: If one of them leaves his post, throws away his shield, or does
-anything else of that sort out of cowardice, shouldn’t he be demoted to
-craftsman or farmer?
+GLAUCON: Hoàn toàn đúng.
 
-GLAUCON: Certainly.
+(e) SOCRATES: Còn các vụ kiện tụng và tố cáo? Chẳng phải chúng gần như sẽ biến mất khỏi họ, vì họ không có tài sản riêng nào ngoài chính thân thể mình và chia sẻ mọi thứ còn lại? Nhờ vậy, chẳng phải họ sẽ thoát khỏi phe phái—ít ra là loại phe phái mà việc sở hữu tài sản, con cái và gia đình gây ra giữa người ta?
 
-SOCRATES: And if anyone is captured alive by the enemy, shouldn’t he be
-presented to his captors as a catch to use however they wish?
-(b) GLAUCON: Absolutely.
+GLAUCON: Đúng, tất yếu họ sẽ hoàn toàn thoát khỏi nó.
 
-SOCRATES: But if someone distinguishes himself and earns high honors,
-do you or don’t you think that in the ﬁrst place, while still on campaign, he
-should be crowned in turn by each of the adolescents and children who are
-with the army?
+SOCRATES: Hơn nữa, những vụ kiện vì bạo hành hay hành hung cũng sẽ không xảy ra một cách có lý giữa họ. Vì ta sẽ tuyên bố rằng việc người ta tự vệ trước những người cùng tuổi với mình là một việc tốt và đúng, vì nó buộc họ phải giữ thân thể mình khỏe mạnh.
 
-GLAUCON: I do.
+GLAUCON: Đúng.
 
-SOCRATES: What about shaking him by the right hand?
+(465a) SOCRATES: Luật này cũng đúng vì một lý do khác: nếu một người có khí phách xả cơn giận theo cách ấy, anh ta sẽ ít có khả năng tiến tới những kiểu phe phái nghiêm trọng hơn.
 
-GLAUCON: That too.
+GLAUCON: Chắc chắn.
 
-SOCRATES: But I do not imagine you would go so far as this.
+SOCRATES: Còn một người lớn tuổi sẽ được quyền cai trị và trừng phạt tất cả những người trẻ hơn.
 
-GLAUCON: As what?
+GLAUCON: Rõ ràng.
 
-SOCRATES: That he should kiss, and be kissed by, each of them.
+SOCRATES: Và trừ khi các nhà cai trị ra lệnh, khó có chuyện một người trẻ tuổi dùng bất kỳ loại bạo lực nào đối với người lớn hơn, hay đánh họ. Và tôi cũng không tưởng anh ta sẽ thiếu tôn trọng họ theo những cách khác, vì đã có hai vệ binh—sợ hãi và xấu hổ—đủ để ngăn cản. (b) Xấu hổ sẽ ngăn anh ta giơ tay với cha mẹ, còn sợ hãi rằng những người khác sẽ đến cứu nạn nhân—có người vì là con, có người vì là anh em, có người vì là cha của người ấy.
 
-GLAUCON: By all means. And I would add to the law that while they are
-still on campaign, no one he wants to kiss shall be allowed to refuse, so that
-(c) if anyone passionately loves another, whether male or female, he will try
-harder to win the prize for bravery.
+GLAUCON: Đúng, đó là điều sẽ xảy ra.
 
-SOCRATES: Excellent! For we have already mentioned that more opportu-
-nities for marriage will be available for a good man,35 and that men like him
+SOCRATES: Vậy chẳng phải luật sẽ khiến người ta sống hòa bình với nhau về mọi mặt?
 
-will be selected more often than others for such things, so that as many
-children as possible may be produced from them.
+GLAUCON: Rất nhiều.
 
-GLAUCON: Yes, we did mention that.
+SOCRATES: Và nếu không có phe phái giữa các vệ binh, thì cũng không có nguy hiểm khủng khiếp rằng phần còn lại của thành bang sẽ chia phe, hoặc chống lại họ, hoặc chống lại nhau.
 
-SOCRATES: Moreover, according to Homer too, it is just to honor in such
-ways those young people who are good. For Homer says that when Ajax
-(d) distinguished himself in battle, he “was rewarded with the whole back-
-bone,”36 since he considered that to be an appropriate honor for a coura-
-geous young man because it honored him and built up his strength at the
-same time.
+GLAUCON: Không.
 
-GLAUCON: That’s absolutely right.
+(c) SOCRATES: Còn những điều xấu nhỏ nhất mà các vệ binh sẽ thoát khỏi, chúng không đứng đắn đến mức tôi ngần ngại nhắc tới: sự nịnh bợ của người nghèo đối với người giàu; những bối rối và đau khổ trong việc nuôi con; nhu cầu kiếm tiền cần thiết để nuôi gia đình—những khoản vay mượn, quỵt nợ, và tất cả những gì người ta phải làm để có thu nhập giao cho vợ và nô lệ tiêu vào việc nhà. Những rắc rối đủ loại mà đàn ông chịu đựng trong các lĩnh vực ấy, Glaucon thân mến, là hiển nhiên, khá hèn hạ và không đáng nói. (d)
 
-SOCRATES: Then we will follow Homer in this matter, at any rate. I mean
-that at sacriﬁces and all other such occasions, we too will honor good
-[35]: 460b1–5.
+GLAUCON: Ngay cả người mù cũng thấy.
 
-[36]: Iliad 7.321.
+SOCRATES: Vậy họ sẽ thoát khỏi tất cả những điều ấy, và sống một cuộc đời hạnh phúc hơn cả cuộc đời hạnh phúc nhất—cuộc đời của những người thắng Olympic.
 
-men—insofar as they have exhibited their goodness—not only with hymns
-and all the other things we mentioned, but also with “seats of honor, cuts of
-meats, and well-ﬁlled cups of wine,”37 so that while honoring our good
-(e) men and women, we may train them at the same time.
+GLAUCON: Sao vậy?
 
-GLAUCON: That’s an excellent idea.
+SOCRATES: Chắc chắn những người thắng ấy được coi là hạnh phúc chỉ vì một phần nhỏ so với những gì các vệ binh có, vì chiến thắng của vệ binh còn đẹp hơn, và việc nuôi dưỡng họ từ công quỹ còn trọn vẹn hơn.[32] Rốt cuộc, chiến thắng họ giành được là sự cứu rỗi của toàn thành bang, và vòng hoa chiến thắng mà họ cùng con cái nhận được là sự nuôi dưỡng cùng mọi nhu cầu của cuộc sống. (e) Họ nhận được những đặc ân từ thành bang của mình trong suốt cuộc đời, và một sự an táng xứng đáng sau khi chết.
 
-SOCRATES: All right. And if any of those who died while on campaign has
-had a particularly distinguished death, won’t we, in the ﬁrst place, declare
-that he belongs to the golden race?38
+GLAUCON: Đúng, đó là những phần thưởng rất đẹp.
 
-GLAUCON: Absolutely.
+SOCRATES: Bây giờ, anh có nhớ rằng trước đó trong cuộc bàn luận, chúng ta đã bị một lập luận—tôi quên là của ai—trách rằng ta chưa làm cho các vệ binh hạnh phúc; rằng trong khi họ có thể có mọi thứ thuộc về công dân, thì thật ra họ chẳng có gì? Ta đã nói, phải không, rằng nếu điều ấy có dịp xuất hiện, ta sẽ xem xét lúc đó, nhưng mối bận tâm của ta khi ấy là làm cho những người bảo vệ trở thành những người bảo vệ, và làm cho thành bang trở thành hạnh phúc nhất có thể, chứ không nhìn vào một nhóm riêng nào trong thành bang rồi nặn nó theo hạnh phúc?[33]
 
-SOCRATES: And won’t we believe with Hesiod that, whenever any of that
-(469a) race die, they become “unsullied daimons living upon the earth, noble
-beings, protectors against evil, guardians of articulate mortals?”39
-GLAUCON: We will certainly believe that.
+GLAUCON: Tôi nhớ.
 
-SOCRATES: Won’t we ask the god,40 then, to tell us how and with what
-distinction these daimons, these godlike people, should be buried, and per-
-form their burial in whatever way he prescribes?
+(b) SOCRATES: Vậy nếu đời sống của các trợ thủ đã được chứng minh là đẹp đẽ và tốt hơn nhiều so với đời sống của những người thắng Olympic, có cần phải so nó với đời sống của thợ đóng giày hay bất kỳ thợ thủ công nào khác, hay với đời sống của nông dân không?
 
-GLAUCON: Of course.
+GLAUCON: Tôi không nghĩ là cần.
 
-SOCRATES: And for the remainder of time, won’t we regard their graves as
-those of daimons, and take care of them and worship at them? And won’t
-(b) we follow these same rites whenever anyone who has been judged out-
-standingly good throughout his life dies of old age, or in some other way?
+(c) SOCRATES: Tuy vậy, chắc chắn đúng là nên nhắc lại ở đây điều tôi cũng đã nói trong dịp trước: nếu một vệ binh cố gắng trở nên hạnh phúc theo cách khiến anh ta không còn là vệ binh nữa, và không bằng lòng với một cuộc đời tiết độ, ổn định, mà ta cho là tốt nhất, mà lại bị một niềm tin trẻ con, ngu dại về hạnh phúc chiếm lấy, thúc đẩy anh ta dùng quyền lực để lấy mọi thứ trong thành bang về mình—anh ta sẽ nhận ra sự khôn ngoan thực sự của câu nói Hesiod, theo một nghĩa nào đó: “nửa còn hơn toàn.”[34]
 
-GLAUCON: It would be just to do so, at any rate.
+GLAUCON: Nếu nghe tôi, anh ta sẽ giữ cuộc đời trước.
 
-SOCRATES: Now, what about enemies? How will our soldiers behave
-toward them?
+SOCRATES: Vậy anh có đồng ý rằng phụ nữ nên chia sẻ với nam giới, theo cách ta đã mô tả, trong lĩnh vực giáo dục, con cái, và việc canh giữ các công dân khác; rằng dù họ ở lại trong thành bang hay ra trận, họ phải cùng canh giữ và cùng đi săn như những con chó (d), và chia sẻ mọi thứ tới mức có thể; và rằng bằng cách hành xử như vậy, họ sẽ làm điều tốt nhất, chứ không phải một điều trái với quan hệ tự nhiên giữa nữ và nam, cũng không trái với điều mà hai giới tự nhiên nhất được phù hợp để chia sẻ với nhau?
 
-GLAUCON: In what respect?
+GLAUCON: Tôi đồng ý.
 
-SOCRATES: First, as regards enslavement, do you think it is just for Greek
-cities to enslave other Greeks, or should they try as hard as possible not
-even to allow other cities to do so, and make a habit of sparing the Greek
-(c) race as a precaution against being enslaved by barbarians?
+SOCRATES: Vậy chẳng phải còn lại việc xác định xem trong loài người, như ở các loài vật khác, kiểu chia sẻ này có thể xảy ra không, và nếu có thì bằng cách nào?
 
-GLAUCON: Sparing them is by far the best course.
+GLAUCON: Anh vừa nói thay lời tôi.
 
-SOCRATES: So, they should not possess any Greek slaves themselves, and
-should advise the other Greeks to do the same?
+(e) SOCRATES: Về chiến tranh, tôi nghĩ rõ là họ sẽ chiến đấu thế nào.
 
-GLAUCON: By all means. In that way, at any rate, they would be more
-likely to turn against the barbarians and keep their hands off one another.
+GLAUCON: Thế nào?
 
-[37]: Iliad 8.162.
+SOCRATES: Họ sẽ cùng ra trận. Hơn nữa, họ sẽ mang theo cả trẻ em khi chúng đủ cứng cáp, để giống như con cái của những người thợ khác, chúng được thấy điều mình sẽ phải làm trong nghề của mình khi lớn lên. Nhưng ngoài việc quan sát, chúng (467a) cũng phải giúp đỡ và hỗ trợ trong mọi mặt của chiến tranh, chăm sóc mẹ và cha. Anh không để ý rằng trong những nghề khác, chẳng hạn con của thợ gốm, giúp đỡ và quan sát rất lâu trước khi thực sự đặt tay vào đất sét sao?
 
-[38]: See 415a1–c7.
+GLAUCON: Có, tôi để ý.
 
-[39]: Works and Days 122. See Glossary of Terms s.v. diamon.
+SOCRATES: Vậy những người này có nên chăm sóc con cái kém hơn các vệ binh trong việc luyện tập chúng bằng kinh nghiệm và quan sát phù hợp không?
 
-[40]: Apollo. See 427c2 note.
+GLAUCON: Dĩ nhiên không. Thế thì hoàn toàn lố bịch.
 
-SOCRATES: What about despoiling the dead? Is it a good thing to strip the
-dead of anything besides their armor after a victory? Doesn’t it give cowards
-(d) a pretext for not facing the enemy, since when they are greedily bending
-over corpses, they will be performing an important duty? And haven’t many
-armies been lost because of such plundering?
+(b) SOCRATES: Hơn nữa, mọi loài vật sẽ chiến đấu tốt hơn khi có con non ở bên.
 
-GLAUCON: Yes, indeed.
-(a) SOCRATES: Don’t you think it is illiberal and money-loving to strip
-corpse? And isn’t it small-minded and womanish to regard a dead body as
-your enemy, when the enemy himself has ﬂitted away leaving behind only
-the instrument with which he fought? Do you think that people who do
-this are any different from dogs who get angry with the stones thrown at
-(e) them but leave the person throwing them alone?
+GLAUCON: Đúng. Nhưng có một rủi ro, Socrates, và không nhỏ, rằng nếu gặp tai họa kiểu thường xảy ra trong chiến tranh, họ sẽ mất mạng con cái cùng mạng mình, khiến phần còn lại của thành bang không thể phục hồi.
 
-GLAUCON: No different at all.
+SOCRATES: Đúng. Nhưng trước hết, anh có nghĩ họ nên sắp xếp để tránh mọi rủi ro không?
 
-SOCRATES: So they should not strip corpses, should they, or refuse the
-enemy permission to pick up their dead?
+GLAUCON: Không hề.
 
-GLAUCON: No, by Zeus, they certainly should not.
+SOCRATES: Vậy nếu họ buộc phải đối mặt với một rủi ro nào đó, chẳng nên chọn rủi ro mà thành công sẽ khiến họ tốt hơn sao?
 
-SOCRATES: Moreover, we surely won’t take weapons to the temples as
-offerings, and if we care anything about the goodwill of other Greeks, we
-(470a) especially won’t do this with Greek weapons. On the contrary, we would
-even be afraid of polluting41 the temples if we brought them such things
-from our own race, unless, of course, the god ordains otherwise.
+GLAUCON: Rõ ràng.
 
-GLAUCON: That’s absolutely right.
+(c) SOCRATES: Nhưng anh có nghĩ rằng có ít khác biệt—và vì thế không đáng rủi ro—khi những người sẽ trở thành chiến binh có được xem chiến tranh khi còn là trẻ con hay không?
 
-SOCRATES: What about ravaging Greek land and burning Greek houses?
+GLAUCON: Không, nó tạo ra khác biệt đối với đúng điều anh đang nói.
 
-How will your soldiers behave toward their enemies?
+SOCRATES: Vậy bắt đầu từ giả định rằng ta phải cho trẻ em làm người quan sát chiến tranh, ta phải nghĩ ra cách giữ chúng an toàn. Khi ấy mọi thứ sẽ ổn, phải không?
 
-GLAUCON: I would like to hear what you believe about that.
+GLAUCON: Đúng.
 
-SOCRATES: Well, I believe they should do neither of these things, but
-(b) destroy only the year’s harvest. Do you want me to tell you why?
+SOCRATES: Vậy trước hết, cha của chúng sẽ không phải là người không hiểu biết, mà còn hiểu biết nhất có thể về những chiến dịch quân sự nào nguy hiểm và chiến dịch nào không? (d)
 
-GLAUCON: Of course.
+GLAUCON: Có lẽ vậy.
 
-SOCRATES: It seems to me that just as we have the two names “war” and
-“faction,” so there are also two things, and the names apply to differences
-between the two.The two I mean are, on the one hand, what is one’s own
-and kin, and, on the other, what is foreign and strange. “Faction” applies to
-hostility toward one’s own,“war” to hostility toward strangers.
+SOCRATES: Vậy họ sẽ đem trẻ theo trong những chiến dịch sau, và thận trọng khi đem chúng theo những chiến dịch trước.
 
-GLAUCON: Yes, there is nothing wrong with that claim.
-(c) SOCRATES: Consider, then, whether this too is correct. I say that the
-Greek race, in relation to itself, is its own and kin, but, in relation to bar-
-barians, is strange and foreign.
+GLAUCON: Đúng.
 
-[41]: Greek views on pollution are discussed in R. Parker, Miasma (Oxford: Clarendon
-Press, 1983).
+SOCRATES: Và họ sẽ không giao trẻ cho những người kém nhất, tôi tưởng, mà cho những người có kinh nghiệm và tuổi tác đủ để làm lãnh đạo và thầy dạy.
 
-GLAUCON: That’s right.
+GLAUCON: Đúng, thế mới thích đáng.
 
-SOCRATES: When Greeks ﬁght with barbarians, then, or barbarians with
-Greeks, we will say that that is warfare, that they are natural enemies, and
-that such hostilities should be called war. But when Greeks engage in such
-things with Greeks, we will say they are natural friends, that Greece is sick
-and divided into factions in such a situation, and that such hostilities should
-(d) be called faction.
+SOCRATES: Nhưng ta sẽ nói rằng điều bất ngờ xảy đến với nhiều người, trong nhiều dịp.
 
-GLAUCON: I, for one, agree to think that way.
+GLAUCON: Đúng là vậy.
 
-SOCRATES: Now, notice that whenever something of the sort that is cur-
-rently called faction occurs and a city is divided, if each side devastates the
-land and burns the houses of the other, the faction is thought abominable
-and neither party is thought to love the city—otherwise they would never
-have dared to ravage their own nurse and mother.42 But it is thought rea-
-sonable for the ones who have proved stronger to carry off the weaker ones’
-(e) crops, and to have the attitude of mind of people who will one day be rec-
-onciled and won’t always be at war.
+SOCRATES: Vậy với điều đó trong đầu, bạn ạ, ngay từ đầu ta phải cấp cho trẻ nhỏ đôi cánh, để nếu cần chúng có thể bay thoát.
 
-GLAUCON: That attitude of mind is far more civilized than the other.
+(e) GLAUCON: Anh muốn nói gì?
 
-SOCRATES: What about the city you are founding? Won’t it be Greek?
+SOCRATES: Ta phải cho chúng cưỡi ngựa khi còn rất nhỏ, và sau khi đã được dạy cưỡi, đưa chúng đi xem giao chiến, không phải trên những con ngựa hăng hái hay dữ tợn, mà trên những con nhanh nhất và dễ điều khiển nhất. Như vậy chúng sẽ vừa có cái nhìn tốt nhất về công việc tương lai của mình, vừa có thể chạy thoát an toàn nhất nếu cần, bằng cách theo sau những người lãnh đạo lớn tuổi hơn.
 
-GLAUCON: It will have to be.
+GLAUCON: Tôi nghĩ anh đúng.
 
-SOCRATES: So won’t its citizens be good and civilized people?
+(468a) SOCRATES: Còn bản thân chiến tranh? Những người lính của anh nên đối xử với nhau và với kẻ thù thế nào? Quan điểm của tôi có đúng hay không?
 
-GLAUCON: Indeed, they will.
+GLAUCON: Hãy nói cho tôi nghe.
 
-SOCRATES: Then won’t they be lovers of Greeks? Won’t they consider
-Greece as their own and share the same religious festivals as other Greeks?
+SOCRATES: Nếu một người trong họ bỏ vị trí, ném bỏ khiên, hay làm bất cứ điều gì tương tự vì hèn nhát, chẳng phải anh ta nên bị giáng xuống làm thợ thủ công hay nông dân sao?
 
-GLAUCON: Yes, indeed.
+GLAUCON: Chắc chắn.
 
-SOCRATES: Then won’t they regard their conﬂicts with Greeks—their
-(471a) own people—as faction, and not even use the name “war”?
+SOCRATES: Và nếu ai đó bị kẻ thù bắt sống, chẳng phải anh ta nên bị giao cho những kẻ bắt mình, để chúng dùng tùy ý sao?
 
-GLAUCON: No, they won’t use it.
+(b) GLAUCON: Hoàn toàn đúng.
 
-SOCRATES: And so, they will quarrel with the aim of being reconciled,
-won’t they?
+SOCRATES: Nhưng nếu ai đó lập được công trạng và giành được vinh dự cao, thì trong lúc còn ở chiến dịch, chẳng phải anh ta nên lần lượt được các thiếu niên và trẻ em theo quân đội trao vòng hoa sao?
 
-GLAUCON: Of course.
+GLAUCON: Tôi cho là vậy.
 
-SOCRATES: They will discipline their foes in a friendly spirit, then, and
-not punish them with enslavement and destruction, since they are disciplin-
-ers, not enemies.
+SOCRATES: Còn việc bắt tay phải thì sao?
 
-GLAUCON: That’s right.
+GLAUCON: Cũng như vậy.
 
-SOCRATES: As Greeks, then, they won’t devastate Greece or burn its
-houses, nor will they agree that all the inhabitants in any city—men,
-[42]: See 414e1–6.
+SOCRATES: Nhưng tôi không tưởng anh sẽ đi xa đến mức này.
 
-women, and children—are their enemies, but only those few responsible
-for the conﬂict. For all these reasons, they won’t be willing to devastate
-(b) their country, since the majority of the inhabitants are their friends, nor
-destroy the houses, and they will pursue the conﬂict only to the point at
-which those responsible are forced to pay the penalty by the innocent ones
-who are suffering painfully.
+GLAUCON: Mức nào?
 
-GLAUCON: I agree that this is how our citizens should treat their enemies,
-but they should treat barbarians the way Greeks currently treat each other.
+SOCRATES: Rằng anh ta sẽ được hôn và hôn lại từng người trong họ.
 
-SOCRATES: Then shall we also establish this law for the guardians, that
-(c) they should neither ravage Greek land nor burn Greek houses?
+(c) GLAUCON: Nhất định. Và tôi sẽ thêm vào luật rằng khi còn ở chiến dịch, không ai mà anh ta muốn hôn được phép từ chối, để nếu ai yêu nồng nhiệt một người khác, dù nam hay nữ, người ấy sẽ cố gắng hơn để giành giải thưởng dũng cảm.
 
-GLAUCON: Yes, let’s establish it. And let’s assume that this law and its pre-
-decessors are right. But, Socrates, I think that if you are allowed to go on
-talking about this sort of thing, you will never remember the topic you set
-aside in order to say all this—namely, whether it is possible for this consti-
-tution to come into existence, and how it could ever do so. I agree that if it
-came into existence, everything would be lovely for the city that had it. I
-will even add some advantages that you have left out: they would ﬁght
-excellently against their enemies because they would be least likely to
-(d) desert each other. After all, they recognize each other as brothers, fathers,
-and sons, and call each other by those names. And if the women, too,
-joined in their campaigns, either stationed in the same ranks or in the rear,
-either to strike terror in the enemy or to provide support should the need
-ever arise, I know that this would make them quite unbeatable. And I also
-see all the good things they would have at home that you have omitted.
-(e) Take it for granted that I agree that all these beneﬁts, as well as innumerable
-others, would result, if this constitution came into existence, and say no
-more about it. Instead, let’s now try to convince ourselves of just this: that
-it is possible and how it is possible, and let’s leave the rest aside.
-(472a) SOCRATES: All of a sudden, you have practically assaulted my argument
-and lost all sympathy for my holding back. Perhaps you do not realize that
-just as I have barely escaped from the ﬁrst two waves of objections, you are
-now bringing the biggest and most difﬁcult of the three down upon me.43
-When you see and hear it, you will have complete sympathy and recognize
-that I had good reason after all for hesitating and for being afraid to state
-and try to examine so paradoxical an argument.
+SOCRATES: Tuyệt vời! Vì ta đã nói rằng người tốt sẽ có nhiều cơ hội kết hôn hơn,[35] và những người như anh ta sẽ được chọn thường xuyên hơn những người khác cho những việc ấy, để từ họ có thể sinh ra càng nhiều đứa trẻ càng tốt.
 
-GLAUCON: The more you talk like that, the less we will let you get away
-(b) without explaining how this constitution could come into existence. So
-explain it, and do not delay any further.
+GLAUCON: Đúng, ta đã nói thế.
 
-SOCRATES: The ﬁrst thing to recall, then, is that it was our inquiry into
-the nature of justice and injustice that brought us to this point.
+SOCRATES: Hơn nữa, theo cả Homer nữa, việc tôn vinh những người trẻ tuổi tốt theo cách ấy là đúng. Vì Homer nói rằng khi Ajax lập được công trạng trong trận chiến (d), anh ta “được thưởng cả phần xương sống,”[36] vì Homer cho đó là một vinh dự thích đáng cho một chàng trai dũng cảm, vì nó vừa tôn vinh anh ta, vừa bồi đắp sức mạnh cho anh ta.
 
-[43]: The third wave was proverbially the greatest.
+GLAUCON: Hoàn toàn đúng.
 
-GLAUCON: True. But what of it?
+SOCRATES: Vậy ít ra trong việc này ta sẽ theo Homer. Tôi muốn nói rằng trong các lễ tế và mọi dịp tương tự, ta cũng sẽ tôn vinh những người tốt—chừng nào họ đã bộc lộ sự tốt của mình—không chỉ bằng thánh ca và những thứ khác ta đã nói, mà còn bằng “những chỗ ngồi danh dự, những miếng thịt ngon và những chén rượu đầy,”[37] để trong khi tôn vinh những người đàn ông và phụ nữ tốt của mình, ta cũng rèn luyện họ cùng lúc. (e)
 
-SOCRATES: Oh, nothing. However, if we discover the nature of justice,
-should we also expect the just man not to differ from justice itself in any
-way, but, on the contrary, to have entirely the same nature it does? Or will
-(c) we be satisﬁed if he approximates as closely as possible to it and partakes in
-it far more than anyone else?
+GLAUCON: Đó là một ý kiến tuyệt vời.
 
-GLAUCON: Yes, we will be satisﬁed with that.
+SOCRATES: Được. Và nếu ai trong số những người chết trong chiến dịch có một cái chết đặc biệt vẻ vang, trước hết chẳng phải ta sẽ tuyên bố rằng anh ta thuộc giống vàng sao?[38]
 
-SOCRATES: So, it was in order to have a model that we were inquiring into
-the nature of justice itself and of the completely just man, supposing he
-could exist, and what he would be like if he did; and similarly with injus-
-tice and the most unjust man.We thought that by seeing how they seemed
-to us to stand with regard to happiness and its opposite, we would also be
-compelled to agree about ourselves as well: that the one who was most like
-(d) them would have a fate most like theirs. But we were not doing this in
-order to demonstrate that it is possible for these men to exist.
+GLAUCON: Hoàn toàn đúng.
 
-GLAUCON: That’s true.
-(a) SOCRATES: Do you think, then, that someone would be any less good
-painter if he painted a model of what the most beautiful human being
-would be like, and rendered everything in the picture perfectly well, but
-could not demonstrate that such a man could actually exist?
+SOCRATES: Và chẳng phải ta sẽ tin cùng Hesiod rằng, mỗi khi ai đó thuộc giống ấy chết đi, họ trở thành (469a) “những daimon thanh khiết sống trên mặt đất, những bậc cao quý, những người bảo vệ chống lại điều ác, những vệ binh cho người phàm có lời nói”?[39]
 
-GLAUCON: No, by Zeus, I do not.
+GLAUCON: Chúng tôi sẽ tin điều ấy.
 
-SOCRATES: What about our own case, then? Weren’t we trying, as we put
-it, to produce a model in our discussion of a good city?44
-(e)
-GLAUCON: Certainly.
+SOCRATES: Vậy chẳng phải ta sẽ cầu xin thần linh[40] cho biết những daimon ấy, những con người giống thần ấy, nên được an táng thế nào và với vinh dự nào, rồi cử hành việc an táng theo cách thần chỉ định sao?
 
-SOCRATES: So, do you think that our discussion will be any less satisfac-
-tory if we cannot demonstrate that it is possible to found a city that is the
-same as the one we described in speech?
+GLAUCON: Dĩ nhiên.
 
-GLAUCON: Not at all.
+(b) SOCRATES: Và suốt thời gian còn lại, chẳng phải ta sẽ xem mộ của họ là mộ của những daimon, chăm sóc và thờ kính nơi ấy? Và chẳng phải ta sẽ cử hành cùng những nghi lễ ấy mỗi khi có người được đánh giá là cực kỳ tốt suốt cả đời, rồi chết vì tuổi già hay bằng cách nào khác?
 
-SOCRATES: Then that is the truth of the matter. But if, in order to please
-you, we must do our best to demonstrate how, and under what condition,
-this would be most possible, you must again grant me the same points for
-the purposes of that demonstration.
+GLAUCON: Làm như vậy là đúng.
 
-GLAUCON: Which ones?
+SOCRATES: Còn kẻ thù? Quân lính của ta sẽ cư xử với họ thế nào?
 
-SOCRATES: Is it possible for anything to be carried out exactly as described
-(473a) in speech, or is it natural for practice to have less of a grasp of truth than
-speech does, even if some people do not think so? Do you agree with this
-or not?
+GLAUCON: Về phương diện nào?
 
-[44]: See 369a5–c10.
+SOCRATES: Trước hết, về việc bắt làm nô lệ: anh có nghĩ các thành bang Hy Lạp bắt người Hy Lạp khác làm nô lệ là đúng, hay họ nên cố hết sức để không một thành bang nào khác được làm vậy, và tập thói tha dân Hy Lạp, để phòng khi chính mình bị dân man di bắt làm nô lệ? (c)
 
-GLAUCON: I do.
+GLAUCON: Tha họ là cách tốt hơn nhiều.
 
-SOCRATES: Then do not compel me to demonstrate it as coming about in
-practice exactly as we have described it in speech. Rather, if we are able to
-discover how a city that most closely approximates to what we have
-described could be founded, you must admit that we have discovered how
-all you have prescribed could come about.45 Or wouldn’t you be satisﬁed
-(b)
-with that? I certainly would.
+SOCRATES: Vậy họ không được sở hữu bất kỳ nô lệ Hy Lạp nào, và nên khuyên những người Hy Lạp khác làm như vậy?
 
-GLAUCON: Me, too.
+GLAUCON: Nhất định. Như vậy, ít ra họ sẽ có nhiều khả năng quay sang chống dân man di hơn, và không đụng tới nhau.
 
-SOCRATES: Then next, it seems, we should try to discover and show what
-is badly done in cities nowadays that prevents them from being managed
-our way, and what the smallest change would be that would enable a city to
-arrive at our sort of constitution—preferably one change; otherwise, two;
-otherwise, the fewest in number and the least extensive in effect.
-(c) GLAUCON: Absolutely.
+(d) SOCRATES: Còn việc cướp bóc người chết? Sau một chiến thắng, ngoài khí giới, lột xác người chết có phải là việc tốt không? Chẳng phải nó cho những kẻ hèn nhát một cái cớ để không đối mặt với kẻ thù, vì khi tham lam cúi xuống bên các xác chết, chúng đang làm một “bổn phận quan trọng” sao? Và chẳng phải nhiều đạo quân đã bị mất vì kiểu cướp bóc như vậy sao?
 
-SOCRATES: Well, there is one change we could point to that I think would
-accomplish this. It certainly is not small or easy, but it is possible.
+GLAUCON: Đúng, rất nhiều.
 
-GLAUCON: What is it?
+SOCRATES: Anh không nghĩ rằng lột xác một người chết là hèn hạ và tham tiền sao? Và chẳng phải là nhỏ nhen, kiểu nữ nhi, khi coi một cái xác là kẻ thù, trong khi kẻ thù thật đã bay đi, chỉ để lại công cụ mà hắn dùng để chiến đấu? Anh có nghĩ những người làm vậy khác gì những con chó nổi giận với những hòn đá bị ném vào mình, nhưng lại để yên người ném đá? (e)
 
-SOCRATES: I am now about to confront what we likened to the greatest
-wave.Yet, it must be stated, even if it is going to drown me in a wave of out-
-right ridicule and contempt, as it were. So listen to what I am about to say.
+GLAUCON: Không khác gì cả.
 
-GLAUCON: Say it.
+SOCRATES: Vậy họ không nên lột xác người chết, và cũng không nên từ chối cho kẻ thù thu hồi xác của mình?
 
-SOCRATES: Until philosophers rule as kings in their cities, or those who
-are nowadays called kings and leading men become genuine and adequate
-(d) philosophers so that political power and philosophy become thoroughly
-blended together, while the numerous natures that now pursue either one
-exclusively are forcibly prevented from doing so, cities will have no rest
-from evils, my dear Glaucon, nor, I think, will the human race. And until
-that happens, the same constitution we have now described in our discus-
-(e) sion will never be born to the extent that it can, or see the light of the sun.
+GLAUCON: Không, thề có Zeus, nhất định không.
 
-It is this claim that has made me hesitate to speak for so long. I saw how
-very unbelievable it would sound, since it is difﬁcult to accept that there
-can be no happiness, either public or private, in any other city.
+SOCRATES: Hơn nữa, chắc chắn ta sẽ không đem vũ khí vào đền làm lễ vật, và nếu ta quan tâm chút nào tới thiện chí của những người Hy Lạp khác, (470a) thì nhất là không làm điều ấy với vũ khí Hy Lạp. Trái lại, ta thậm chí sẽ sợ làm ô uế[41] các đền thờ nếu đem những thứ ấy từ đồng tộc mình tới, trừ khi thần linh có lệnh khác.
 
-GLAUCON: Socrates, what a speech, what an argument you have let burst
-with! But now that you have uttered it, you must expect that a great many
-people—and not undistinguished ones either—will immediately throw off
-(474a) their cloaks and, stripped for action, snatch any available weapon and make
-(a) headlong rush at you, determined to do terrible things to you. So, if you
+GLAUCON: Hoàn toàn đúng.
 
-[45]: As at 458c6 and 473e4–5, Socrates is supposing that Glaucon is designing the ideal
-city.
+SOCRATES: Còn việc tàn phá đất Hy Lạp và đốt nhà Hy Lạp? Quân lính của anh sẽ cư xử với kẻ thù như thế nào?
 
-do not defend yourself by argument and escape, you really will pay the pen-
-alty of general derision.
+GLAUCON: Tôi muốn nghe anh nghĩ thế nào.
 
-SOCRATES: But aren’t you the one who is responsible for this happening to
-me?
+(b) SOCRATES: Tôi tin họ không nên làm cả hai việc ấy, mà chỉ phá mùa màng trong năm. Anh có muốn tôi nói vì sao không?
 
-GLAUCON: And I was right to do it. Still, I won’t desert you. On the con-
-trary, I will defend you in any way I can.And what I can do is provide good
-will and encouragement, and maybe give you more careful answers to your
-questions than someone else. So, with the promise of this sort of assistance,
-(b) try to demonstrate to the unbelievers that things are as you claim.
+GLAUCON: Dĩ nhiên.
 
-SOCRATES: I will have to, especially when you agree to be so great an ally!
+SOCRATES: Tôi thấy rằng cũng như ta có hai tên “chiến tranh” và “nội chiến” hay “phe phái,” thì cũng có hai thứ, và những tên gọi ấy ứng với sự khác biệt giữa hai thứ. Hai thứ tôi muốn nói là: một bên là cái thuộc về mình và họ hàng, bên kia là cái lạ và xa lạ. “Nội chiến” là thù địch với người mình; “chiến tranh” là thù địch với người ngoài.
 
-If we are going to escape from the people you mention, I think we need to
-deﬁne for them who the philosophers are that we dare to say should rule;
-so that once that is clear, one can defend oneself by showing that some
-(c) people are ﬁtted by nature to engage in philosophy and to take the lead in a
-city, while there are others who should not engage in it, but should follow
-(a) leader.
+GLAUCON: Đúng, không có gì sai trong lập luận ấy.
 
-GLAUCON: This would be a good time to deﬁne them.
+(c) SOCRATES: Vậy xét xem điều này có đúng không. Tôi nói rằng giống Hy Lạp, khi đối với chính nó, là người mình và họ hàng; còn khi đối với dân man di, là lạ và ngoại.
 
-SOCRATES: Come on, then, follow me on the path I am about to take, to
-see if it somehow leads to an adequate explanation.
+GLAUCON: Đúng.
 
-GLAUCON: Lead on.
+SOCRATES: Khi người Hy Lạp đánh dân man di, hay dân man di đánh người Hy Lạp, ta sẽ nói đó là chiến tranh, rằng chúng là kẻ thù tự nhiên, và những thù địch như thế nên gọi là chiến tranh. Nhưng khi người Hy Lạp làm những việc ấy với người Hy Lạp, ta sẽ nói rằng họ vốn là bạn tự nhiên, rằng Hy Lạp trong tình cảnh ấy đang bệnh và bị chia cắt thành phe phái, và những thù địch như thế nên gọi là nội chiến. (d)
 
-SOCRATES: Do I have to remind you, or do you recall, that when we say
-someone loves something, if the description is correct, it must be clear not
-just that he loves some part of it but not another; but, on the contrary, that
-he cherishes the whole of it?46
+GLAUCON: Tôi, ít nhất, đồng ý nghĩ như vậy.
 
-GLAUCON: You will have to remind me, it seems. I do not recall the point
-(d) at all.
+SOCRATES: Giờ hãy để ý: mỗi khi điều hiện nay được gọi là nội chiến xảy ra và một thành bang bị chia đôi, nếu mỗi bên tàn phá đất đai và đốt nhà của bên kia, thì nội chiến bị coi là ghê tởm, và cả hai bên đều không được coi là yêu thành bang—nếu không, họ đã không dám tàn phá người mẹ và người nuôi dưỡng của chính mình.[42] Nhưng người ta cho rằng người mạnh hơn có quyền lấy mùa màng của kẻ yếu hơn (e), và có thái độ của những người rồi sẽ hòa giải, chứ không mãi gây chiến, là điều hợp lý.
 
-SOCRATES: I did not expect you to give that response, Glaucon. A pas-
-sionate man should not forget that all boys in the bloom of youth somehow
-manage to sting and arouse a passionate lover of boys, and seem to merit his
-attention and passionate devotion. Isn’t that the way you people behave to
-beautiful boys? One, because he is snub-nosed, you will praise as “cute;”
-another who is hook-nosed you will say is “regal;” while the one in the
-(e) middle you say is “well proportioned.” Dark ones look “manly,” and pale
-ones are “children of the gods.” As for the “honey-colored,” do you think
-that this very term is anything but the euphemistic coinage of a lover who
-found it easy to tolerate a sallow complexion, provided it was accompanied
-by the bloom of youth? In a word, you people ﬁnd any excuse, and use any
-(475a) expression, to avoid rejecting anyone whose ﬂower is in full bloom.
+GLAUCON: Thái độ ấy văn minh hơn nhiều so với thái độ kia.
 
-[46]: See 437d8–e8, 475b11–c4.
+SOCRATES: Còn thành bang mà anh đang lập? Nó sẽ là Hy Lạp chứ?
 
-GLAUCON: If you insist on taking me as your example of what passionate
-men do, I will go along with you . . . for the sake of argument!
+GLAUCON: Nó buộc phải là vậy.
 
-SOCRATES: What about lovers of wine? Don’t you observe them behaving
-in just the same way? Don’t they ﬁnd any excuse to indulge their passionate
-devotion to wine of any sort?
+SOCRATES: Vậy công dân của nó sẽ là những người tốt và văn minh chứ?
 
-GLAUCON: They do, indeed.
+GLAUCON: Đúng thế.
 
-SOCRATES: And you also observe, I imagine, that if honor-lovers cannot
-become generals, they serve as lieutenants,47 and if they cannot be honored
-by important people and dignitaries, they are satisﬁed with being honored
-(b) by insigniﬁcant and inferior ones, since it is honor as a whole of which they
-are desirers.
+SOCRATES: Vậy chẳng phải họ sẽ yêu người Hy Lạp sao? Họ sẽ coi Hy Lạp là của mình và cùng chia sẻ các lễ hội tôn giáo với những người Hy Lạp khác?
 
-GLAUCON: Exactly.
+GLAUCON: Đúng.
 
-SOCRATES: Then do you afﬁrm this or not? When we say that someone
-has an appetite for something, are we to say that he has an appetite for
-everything of that kind, or for one part of it but not another?
+SOCRATES: Vậy chẳng phải họ sẽ coi những xung đột với người Hy Lạp—(471a) tức đồng tộc của mình—là nội chiến, và thậm chí không dùng tên “chiến tranh” sao?
 
-GLAUCON: Everything.
+GLAUCON: Không, họ sẽ không dùng.
 
-SOCRATES: Then in the case of the philosopher, too, won’t we say that he
-has an appetite for wisdom—not for one part and not another, but for all of it?
+SOCRATES: Và vì thế, họ sẽ tranh chấp với mục đích hòa giải, chứ không phải để hủy diệt, phải không?
 
-GLAUCON: True.
+GLAUCON: Dĩ nhiên.
 
-SOCRATES: So, if someone is choosy about what he learns, especially if he
-(c) is young and does not have a rational grasp of what is useful and what is
-not, we won’t say that he is a lover of learning or a philosopher—any more
-than we would say that someone who is choosy about his food is famished,
-or has an appetite for food, or is a lover of food rather than a picky eater.
+SOCRATES: Họ sẽ sửa dạy kẻ thù trong tinh thần bạn hữu, chứ không trừng phạt họ bằng nô lệ hóa và hủy diệt, vì họ là những người sửa dạy, chứ không phải kẻ thù.
 
-GLAUCON: And we would be right not to say it.
+GLAUCON: Đúng.
 
-SOCRATES: But someone who is ready and willing to taste every kind of
-learning, who turns gladly to learning and is insatiable for it, he is the one
-we would be justiﬁed in calling a philosopher. Isn’t that so?
-(d) GLAUCON: In that case, many strange people will be philosophers! I mean,
-all the lovers of seeing are what they are, I imagine, because they take plea-
-sure in learning things. And the lovers of listening are very strange people
-to include as philosophers: they would never willingly attend a serious dis-
-cussion or spend their time that way; yet, just as if their ears were under
-contract to listen to every chorus, they run around to all the Dionysiac fes-
-tivals, whether in cities or villages, and never miss one. Are we to say that
-these people—and others who are students of similar things or of petty
-(e) crafts—are philosophers?
+SOCRATES: Vậy với tư cách là người Hy Lạp, họ sẽ không tàn phá Hy Lạp hay đốt nhà của nó, và họ cũng sẽ không đồng ý rằng toàn bộ cư dân trong một thành—đàn ông, phụ nữ và trẻ em—là kẻ thù của mình, mà chỉ có số ít người chịu trách nhiệm về xung đột. Vì mọi lý do ấy, họ sẽ không sẵn lòng tàn phá đất nước mình (b), vì phần lớn cư dân là bạn, cũng không phá hủy nhà cửa; và họ sẽ theo đuổi xung đột chỉ tới mức những người có trách nhiệm bị buộc phải chịu trừng phạt bởi những người vô tội, những người đang đau khổ vì việc ấy.
 
-[47]: Trittarchousi:“command the soldiers in a trittys.” A trittys was one third of one of
-the ten tribes of which Athens consisted.
+GLAUCON: Tôi đồng ý rằng công dân của ta nên đối xử với kẻ thù như vậy, còn với dân man di thì như người Hy Lạp hiện nay đang đối xử với nhau.
 
-SOCRATES: Not at all, but they are like philosophers.
+(c) SOCRATES: Vậy ta cũng nên lập luật này cho các vệ binh: họ không được tàn phá đất Hy Lạp, cũng không được đốt nhà Hy Lạp?
 
-GLAUCON: Who do you think, then, are the true ones?
+GLAUCON: Đúng, hãy lập luật. Và hãy giả định rằng luật này cùng những luật trước là đúng. Nhưng, Socrates, tôi nghĩ nếu anh được phép nói mãi về những chuyện như thế này, anh sẽ quên mất chủ đề mà anh đã tạm gác lại để nói tới—tức là liệu hiến chế này có thể ra đời được không, và nếu có thì bằng cách nào. Tôi đồng ý rằng nếu nó thành hiện thực, mọi thứ sẽ tốt đẹp cho thành bang có nó. Tôi thậm chí sẽ thêm vài lợi thế mà anh bỏ sót: họ sẽ chiến đấu xuất sắc chống kẻ thù vì họ ít có khả năng bỏ rơi nhau nhất (d). Rốt cuộc, họ nhận ra nhau là anh em, cha, con trai, và gọi nhau bằng những tên ấy. Và nếu phụ nữ cũng tham gia các chiến dịch, hoặc đứng cùng hàng, hoặc ở phía sau, để gây khiếp sợ cho kẻ thù hay hỗ trợ khi cần, thì tôi biết điều đó sẽ khiến họ gần như bất khả chiến bại. Và tôi cũng thấy tất cả những điều tốt ở nhà mà họ sẽ có, những điều anh đã bỏ sót. (e) Hãy coi như tôi đồng ý rằng tất cả những lợi ích ấy, cùng vô số lợi ích khác, sẽ xuất hiện nếu hiến chế này ra đời, và đừng nói thêm về chúng nữa. Thay vào đó, bây giờ hãy cố thuyết phục chính chúng ta về đúng một điều: nó khả thi, và khả thi bằng cách nào; còn phần còn lại hãy gác lại.
 
-SOCRATES: The lovers of seeing the truth.
+(472a) SOCRATES: Đột nhiên anh gần như tấn công lập luận của tôi và không còn chút thông cảm nào cho việc tôi chần chừ. Có lẽ anh không nhận ra rằng tôi vừa mới thoát khỏi hai cơn sóng phản đối đầu tiên, thì giờ anh lại mang cơn sóng thứ ba, lớn nhất và khó nhất, ập xuống tôi.[43] Khi anh thấy và nghe nó, anh sẽ hoàn toàn thông cảm và nhận ra rằng tôi đã có lý do chính đáng để chần chừ, sợ phải nói ra và thử xem xét một lập luận nghịch thường đến vậy.
 
-GLAUCON: That, too, is no doubt correct,48 but what exactly do you
-mean by it?
+(b) GLAUCON: Anh càng nói như thế, chúng tôi càng không để anh thoát mà không giải thích làm sao hiến chế này có thể ra đời. Vậy giải thích đi, và đừng trì hoãn thêm nữa.
 
-SOCRATES: It would not be easy to explain to someone else. But you, I
-imagine, will agree to the following.
+SOCRATES: Vậy điều đầu tiên cần nhớ là: chính cuộc điều tra của chúng ta về bản chất của *điều đúng* (justice) và *điều sai* (injustice) đã đưa chúng ta đến điểm này.
 
-GLAUCON: What?
+GLAUCON: Đúng. Nhưng điều đó liên quan gì?
 
-SOCRATES: That since beautiful is the opposite of ugly, they are two things.
-(476a) GLAUCON: Of course.
+SOCRATES: Ồ, không có gì. Nhưng nếu chúng ta tìm ra bản chất của *điều đúng*, chúng ta có nên mong rằng *người sống đúng* (just man) không khác gì *điều đúng* tự thân, mà trái lại, có hoàn toàn cùng bản tính với nó? Hay chúng ta sẽ hài lòng nếu người ấy xấp xỉ nó càng gần càng tốt và tham dự vào nó nhiều hơn bất kỳ ai? (c)
 
-SOCRATES: And since they are two things, each of them is also one?
+GLAUCON: Đúng, chúng ta sẽ hài lòng với điều đó.
 
-GLAUCON: That’s true too.
+SOCRATES: Vậy mục đích của chúng ta khi điều tra bản chất của *điều đúng* tự thân và con người hoàn toàn sống đúng—giả sử người ấy có thể tồn tại, và sẽ như thế nào nếu có—là để có một mẫu mực. Tương tự với *điều sai* và con người sai nhất. Chúng ta nghĩ rằng khi thấy họ đứng thế nào về hạnh phúc và điều ngược lại, chúng ta cũng sẽ buộc phải đồng ý về chính mình: ai giống họ nhất sẽ có số phận giống họ nhất. Nhưng chúng ta không làm việc này để chứng minh rằng những con người ấy có thể tồn tại. (d)
 
-SOCRATES: And the same argument applies, then, to just and unjust, good
-and bad, and all the forms: each of them is itself one thing, but because
-they appear all over the place in partnership with actions and bodies, and
-with one another, each of them appears to be many things.
+GLAUCON: Đúng.
 
-GLAUCON: That’s right.
+SOCRATES: Vậy anh có nghĩ một họa sĩ sẽ kém hơn nếu anh ta vẽ mẫu của một con người đẹp nhất có thể, và thể hiện mọi thứ trong bức tranh thật hoàn hảo, nhưng lại không chứng minh được rằng con người ấy có thể có thật không?
 
-SOCRATES: Well, then, that is the basis of the distinction I draw: on one
-side are the lovers of seeing, the lovers of crafts, and the practical people
-you mentioned a moment ago; on the other, those we are arguing about,
-(b) the only ones it is correct to call philosophers.
+GLAUCON: Không, thề có Zeus, tôi không nghĩ vậy.
 
-GLAUCON: How do you mean?
+SOCRATES: Còn trường hợp của chúng ta? Chẳng phải chúng ta đang cố tạo ra, như ta nói, một mẫu mực của một thành bang tốt trong cuộc bàn luận sao?[44] (e)
 
-SOCRATES: The lovers of listening and seeing are passionately devoted to
-beautiful sounds, colors, shapes, and everything fashioned out of such
-things.49 But their thought is unable to see the nature of the beautiful itself
-or to be passionately devoted to it.
+GLAUCON: Đúng.
 
-GLAUCON: That’s certainly true.
+SOCRATES: Vậy anh có nghĩ cuộc bàn luận của chúng ta sẽ kém thỏa đáng hơn nếu chúng ta không thể chứng minh rằng có thể lập được một thành bang y hệt như điều ta mô tả bằng lời không?
 
-SOCRATES: On the other hand, won’t those who are able to approach the
-beautiful itself, and see it by itself, be rare?
-(c) GLAUCON: Very.
+GLAUCON: Không hề.
 
-SOCRATES: What about someone who believes in beautiful things but
-does not believe in the beautiful itself, and would not be able to follow any-
-one who tried to lead him to the knowledge of it? Do you think he is liv-
-ing in a dream, or is he awake? Just consider. Isn’t it dreaming to think—
-[48]: See 449c6–8.
+SOCRATES: Vậy đó là sự thật của vấn đề. Nhưng nếu để làm hài lòng anh, chúng ta phải cố hết sức chứng minh rằng nó có thể xảy ra như thế nào và trong điều kiện nào—thì anh phải một lần nữa nhượng cho tôi những điểm giống như trước để dùng cho việc chứng minh ấy.
 
-[49]: A poem or play is fashioned out of sounds, a painting out of colors and shapes. See
-600e4–601b4.
+GLAUCON: Những điểm nào?
 
-whether asleep or awake—that a likeness is not a likeness, but rather the
-thing itself that it is like?
+(473a) SOCRATES: Liệu mọi thứ có thể được thực hiện đúng y như mô tả trong lời nói không? Hay tự nhiên của thực hành nắm được sự thật ít hơn lời nói, ngay cả khi vài người không nghĩ vậy? Anh có đồng ý điều này không?
 
-GLAUCON: I certainly think that someone who does that is dreaming.
+GLAUCON: Có.
 
-SOCRATES: But what about someone who, to take the opposite case, does
-believe in the beautiful itself, is able to observe both it and the things that
-(d) participate in it, and does not think that the participants are it, or that it is
-the participants—do you think he is living in a dream or is awake?
+SOCRATES: Vậy đừng buộc tôi phải chứng minh rằng nó sẽ xảy ra trong thực tế đúng hệt như chúng ta đã mô tả bằng lời. Chỉ cần chúng ta có thể tìm ra cách lập một thành bang xấp xỉ gần nhất với điều đã mô tả, anh phải thừa nhận rằng chúng ta đã tìm ra cách mọi điều anh yêu cầu có thể xảy ra.[45] Anh không hài lòng với điều đó sao? Tôi thì chắc chắn hài lòng. (b)
 
-GLAUCON: He is very much awake.
+GLAUCON: Tôi cũng vậy.
 
-SOCRATES: So, because this person knows these things, we would be right
-to describe his thought as knowledge; but the other’s we would be right to
-describe as belief, because he believes what he does?
+SOCRATES: Vậy tiếp theo, có vẻ chúng ta nên cố tìm ra và chỉ ra điều gì đang được làm sai trong các thành bang ngày nay, khiến chúng không thể được quản lý theo cách của chúng ta; và thay đổi nhỏ nhất nào có thể khiến một thành bang đạt tới kiểu hiến chế của chúng ta—tốt nhất là một thay đổi; nếu không, hai; nếu không nữa, thì số ít nhất và ít sâu rộng nhất.
 
-GLAUCON: Certainly.
+(c) GLAUCON: Hoàn toàn đúng.
 
-SOCRATES: What if the person we describe as believing but not knowing
-is angry with us and disputes the truth of what we say? Will we have any
-(e) way of soothing and gently persuading him, while disguising the fact that
-he is not in a healthy state of mind?
+SOCRATES: Vậy có một thay đổi chúng ta có thể chỉ ra mà tôi nghĩ sẽ làm được. Nó chắc chắn không nhỏ và không dễ, nhưng nó khả thi.
 
-GLAUCON: We certainly need one, at any rate.
+GLAUCON: Đó là gì?
 
-SOCRATES: Come on, then, consider what we will say to him. Or—once
-we have told him that nobody envies him any knowledge he may have—
-that, on the contrary, we would be delighted to discover that he knows
-something—do you want us to question him as follows? “Tell us this: does
-someone who knows know something or nothing?” You answer for him.
+SOCRATES: Giờ tôi sắp đối diện với điều chúng ta đã ví như cơn sóng lớn nhất. Tuy vậy, nó phải được nói ra, dù nó sẽ nhấn chìm tôi, như người ta nói, trong một cơn sóng bị cười nhạo và khinh miệt hoàn toàn. Vậy hãy nghe điều tôi sắp nói.
 
-GLAUCON: I will answer that he knows something.
+GLAUCON: Hãy nói đi.
 
-SOCRATES: Something that is50 or something that is not?
+(d) SOCRATES: Cho tới khi các triết gia trở thành vua trong các thành bang của họ, hoặc những người hiện nay được gọi là vua và những người lãnh đạo trở thành những triết gia chân chính và đủ tầm, để quyền lực chính trị và triết học hòa vào nhau hoàn toàn, còn đám đông những bản tính hiện nay chỉ theo một trong hai con đường ấy bị buộc phải dừng lại—thì các thành bang sẽ không có nghỉ ngơi khỏi điều ác, Glaucon thân mến, và tôi nghĩ loài người cũng vậy. Và cho tới khi điều ấy xảy ra, hiến chế mà chúng ta vừa mô tả sẽ không bao giờ được sinh ra đến mức có thể, cũng không thấy được ánh mặt trời. (e) Chính tuyên bố này đã khiến tôi chần chừ nói ra bấy lâu. Tôi thấy nó khó tin biết bao, vì thật khó chấp nhận rằng không thể có hạnh phúc, dù công hay tư, trong bất kỳ thành bang nào khác.
 
-(477a) GLAUCON: That is. How could something that is not be known?
+GLAUCON: Socrates, anh vừa để bùng ra một lời nói và một lập luận thật lớn lao! Nhưng giờ anh đã nói ra rồi, anh phải chờ rằng rất nhiều người—và không phải những người tầm thường—sẽ ngay lập tức (474a) cởi áo choàng, khỏa thân sẵn sàng, giật lấy bất kỳ vũ khí nào có sẵn và lao vào anh, quyết làm những điều khủng khiếp với anh. Vậy nếu anh không tự vệ bằng lập luận mà thoát khỏi, anh thật sự sẽ phải chịu hình phạt là bị cười nhạo khắp nơi.
 
-SOCRATES: We are adequately assured of this, then, and would remain so,
-no matter how many ways we examined it: what completely is, is com-
-pletely an object of knowledge; and what in no way is, is not an object of
-knowledge at all?
+SOCRATES: Nhưng chẳng phải chính anh là người chịu trách nhiệm về việc này xảy đến với tôi sao?
 
-GLAUCON: Most adequately.
+GLAUCON: Và tôi đã đúng khi làm thế. Tuy vậy tôi sẽ không bỏ rơi anh. Trái lại, tôi sẽ bảo vệ anh bằng mọi cách có thể. Những gì tôi có thể làm là cho anh thiện chí và lời khuyến khích, và có lẽ trả lời các câu hỏi của anh cẩn thận hơn người khác. Với lời hứa về kiểu trợ giúp ấy, (b) hãy cố chứng minh cho những kẻ không tin rằng mọi việc đúng như anh nói.
 
-SOCRATES: Good. In that case, then, if anything is such as to be and also
-not to be, wouldn’t it lie in between what purely is and what in no way is?
+SOCRATES: Tôi sẽ phải làm vậy, nhất là khi anh đồng ý làm một đồng minh vĩ đại như thế! Nếu chúng ta muốn thoát khỏi những người anh nói tới, tôi nghĩ chúng ta cần định nghĩa cho họ biết những triết gia mà chúng ta dám nói rằng phải cai trị là ai. Khi điều ấy rõ ràng, người ta có thể tự vệ bằng cách chỉ ra rằng có những người được bản tính phù hợp để làm triết học và lãnh đạo thành bang, trong khi có những người khác không nên làm việc ấy mà nên theo một người lãnh đạo. (c)
 
-GLAUCON: Yes, in between them.
+GLAUCON: Đây sẽ là thời điểm tốt để định nghĩa họ.
 
-SOCRATES: Then, since knowledge deals with what is, ignorance must
-deal with what is not, while we must look in between knowledge and
-ignorance for what deals with what lies in between, if there is anything of
-(b) that sort.
+SOCRATES: Vậy theo tôi trên con đường sắp tới, để xem nó có dẫn tới một lời giải thích thỏa đáng nào không.
 
-[50]: See Glossary of Terms s.v. thing that is.
+GLAUCON: Dẫn đi.
 
-GLAUCON: Yes.
+SOCRATES: Tôi có phải nhắc anh, hay anh đã nhớ, rằng khi chúng ta nói một người yêu thích điều gì đó, nếu mô tả ấy đúng, thì phải rõ rằng người ấy yêu không chỉ một phần của nó mà không yêu phần khác; trái lại, người ấy quý toàn bộ nó?[46]
 
-SOCRATES: So, then, do we think there is such a thing as belief?
+GLAUCON: Có lẽ anh sẽ phải nhắc tôi, tôi không nhớ chút nào. (d)
 
-GLAUCON: Of course.
+SOCRATES: Tôi không ngờ anh lại trả lời như vậy, Glaucon. Một người đa tình không nên quên rằng tất cả các chàng trai đang độ nở rộ bằng cách nào đó đều làm người yêu con trai say đắm và khơi dậy đam mê, và đều có vẻ xứng đáng được anh để ý và yêu thương. Đó chẳng phải là cách các anh xử sự với những chàng trai đẹp đó sao? Một người, vì mũi tẹt, anh khen là “dễ thương”; một người khác mũi khoằm, anh nói là “oai vệ như vua”; còn người mũi trung bình, anh nói là “cân đối.” Da ngăm thì trông “nam tính”, da nhợt thì là “những đứa con của thần linh.” Còn “màu mật ong”, anh có nghĩ chính từ ấy không gì khác hơn là cách nói giảm của kẻ đang yêu, kẻ thấy dễ chịu với nước da vàng vọt miễn nó đi kèm với nét xuân sắc? Tóm lại, các anh tìm ra mọi cớ và dùng mọi cách nói để không loại bỏ bất kỳ ai đang nở hoa. (e)
 
-SOCRATES: Is it a different power from knowledge, or the same?
+(475a) GLAUCON: Nếu anh cứ khăng khăng lấy tôi làm ví dụ về điều những người đa tình làm, tôi sẽ theo anh... vì lợi ích của lập luận!
 
-GLAUCON: A different one.
+SOCRATES: Còn những người yêu rượu? Anh không quan sát họ hành xử y hệt như vậy sao? Chẳng phải họ tìm ra bất kỳ cớ nào để thỏa mãn đam mê của mình với bất kỳ loại rượu nào sao?
 
-SOCRATES: So, belief has been assigned to deal with one thing, then, and
-knowledge with another, depending on what power each has.
+GLAUCON: Đúng thế.
 
-GLAUCON: Right.
+SOCRATES: Và anh cũng quan sát thấy, tôi tưởng, rằng nếu những người ham danh dự không thể trở thành tướng, họ sẽ làm phó tướng;[47] và nếu họ không thể được những người quan trọng và quyền quý tôn vinh, họ sẽ hài lòng với việc được những người nhỏ bé và thấp kém tôn vinh (b), vì họ là những kẻ ham muốn toàn bộ danh dự.
 
-SOCRATES: Now, doesn’t knowledge naturally deal with what is, to know
-how what is is? But ﬁrst I think we had better go through the following.
+GLAUCON: Chính xác.
 
-GLAUCON: What?
-(c) SOCRATES: We think powers are a type of thing that enables us—or any-
-thing else that has an ability—to do whatever we are able to do. Sight and
-hearing are examples of what I mean by powers, if you understand the kind
-of thing I am trying to describe.
+SOCRATES: Vậy anh có khẳng định điều này hay không? Khi chúng ta nói ai đó có bản năng ham muốn một thứ, ta nói rằng người ấy ham muốn toàn bộ loại thứ ấy, hay chỉ một phần mà không ham phần khác?
 
-GLAUCON: Yes, I do.
+GLAUCON: Toàn bộ.
 
-SOCRATES: Listen, then, to what I think about them. A power has no
-color for me to see, nor a shape, nor any feature of the sort that many other
-things have, and that I can consider in order to distinguish them for myself
-as different from one another. In the case of a power, I can consider only
-(d) what it deals with and what it does, and it is on that basis that I come to call
-each the power it is: those assigned to deal with the same things and do the
-same, I call the same; those that deal with different things and do different
-things, I call different.What about you? What do you do?
+SOCRATES: Vậy với triết gia cũng thế, chẳng phải ta sẽ nói người ấy có bản năng ham muốn sự khôn ngoan—không phải phần này mà không phần khác, mà toàn bộ sự khôn ngoan?
 
-GLAUCON: The same.
+GLAUCON: Đúng.
 
-SOCRATES: Going back, then, to where we left off, my very good fellow: do
-you think knowledge is itself a power? Or to what type would you assign it?
+(c) SOCRATES: Vậy nếu ai đó kén chọn những gì mình học, nhất là khi còn trẻ và chưa có nắm bắt lý tính về điều gì hữu ích và điều gì không, chúng ta sẽ không nói rằng người ấy là người yêu học hay triết gia—cũng như chúng ta không nói một người kén ăn là kẻ đang đói, hay có bản năng ăn, hay là người yêu đồ ăn, mà là người khó tính trong ăn uống.
 
-GLAUCON: To that one. It is the most effective power of all.
+GLAUCON: Và chúng ta sẽ đúng khi không nói vậy.
 
-SOCRATES: What about belief? Shall we include it as a power or assign it
-(e) to a different kind?
+SOCRATES: Nhưng ai sẵn sàng và vui lòng nếm mọi loại học vấn, ai vui vẻ quay sang việc học và không bao giờ thấy đủ—người ấy là người chúng ta có lý do chính đáng để gọi là triết gia. Phải không?
 
-GLAUCON: Not at all. Belief is nothing other than the power that enables
-us to believe.
+(d) GLAUCON: Vậy thì rất nhiều người kỳ quặc sẽ là triết gia! Tôi muốn nói, tất cả những người yêu xem đều là như vậy, tôi tưởng, vì họ thích tìm hiểu mọi thứ. Và những người yêu nghe mà đưa vào triết gia thì thật kỳ quặc: họ sẽ không bao giờ sẵn lòng dự một cuộc bàn luận nghiêm túc hay dành thời gian theo cách ấy; nhưng như thể tai họ đã ký hợp đồng nghe mọi dàn đồng ca, họ chạy khắp các lễ hội Dionysus, dù ở thành phố hay làng mạc, và không bỏ lỡ lễ nào. Chúng ta sẽ nói rằng những người này—và những người nghiên cứu những thứ tương tự hay những nghề vụn vặt—là triết gia sao? (e)
 
-SOCRATES: But a moment ago you agreed that knowledge and belief are
-not the same.
+SOCRATES: Không hề, nhưng họ giống triết gia.
 
-GLAUCON: How could anyone with any sense think a fallible thing is the
-same as an infallible one?
+GLAUCON: Vậy ai là những người thật sự?
 
-SOCRATES: Fine. Then clearly we agree that belief is different from
-(478a) knowledge.
+SOCRATES: Những người yêu xem sự thật.
 
-GLAUCON: Yes, it is different.
+GLAUCON: Điều đó chắc chắn cũng đúng,[48] nhưng chính xác anh muốn nói gì?
 
-SOCRATES: Each of them, then, since it has a different power, deals by
-nature with something different?
+SOCRATES: Sẽ không dễ giải thích cho một người khác. Nhưng tôi tưởng anh sẽ đồng ý với điều sau.
 
-GLAUCON: Necessarily.
+GLAUCON: Điều gì?
 
-SOCRATES: Surely knowledge deals with what is, to know what is as it is?
+SOCRATES: Vì cái đẹp đối lập với cái xấu, nên chúng là hai thứ. (476a)
 
-GLAUCON: Yes.
+GLAUCON: Dĩ nhiên.
 
-SOCRATES: Whereas belief, we say, believes?
+SOCRATES: Và vì chúng là hai thứ, mỗi thứ cũng là một?
 
-GLAUCON: Yes.
+GLAUCON: Đúng nữa.
 
-SOCRATES: The very same thing that knowledge knows? Can the object
-of knowledge and the object of belief be the same? Or is that impossible?
+SOCRATES: Và lập luận tương tự cũng áp dụng cho đúng và sai, tốt và xấu, và tất cả các *Chuẩn mực* (Forms/eidē): mỗi cái tự nó là một, nhưng vì chúng xuất hiện khắp nơi, cùng với hành động, thân thể, và cùng với nhau, mỗi cái lại xuất hiện như nhiều thứ.
 
-GLAUCON: It is impossible, given what we have agreed. If different powers
-by nature deal with different things, and both opinion and knowledge are
-(b) powers but, as we claim, different ones, it follows from these that the object
-of knowledge and the object of belief cannot be the same.
+GLAUCON: Đúng.
 
-SOCRATES: Then if what is is the object of knowledge, mustn’t the object
-of belief be something other than what is?
+SOCRATES: Đó là cơ sở cho sự phân biệt của tôi: một bên là những người yêu xem, những người yêu kỹ thuật, và những người thực hành mà anh vừa nói tới; bên kia là những người chúng ta đang bàn tới, (b) những người duy nhất đúng khi được gọi là triết gia.
 
-GLAUCON: Yes, it must be something different.
+GLAUCON: Anh muốn nói thế nào?
 
-SOCRATES: Does belief, then, believe what is not? Or is it impossible even
-to believe what is not? Consider this: doesn’t a believer take his belief to
-deal with something? Or is it possible to believe, yet to believe nothing?
+SOCRATES: Những người yêu nghe và yêu xem say mê những âm thanh đẹp, màu sắc đẹp, hình dạng đẹp, và mọi thứ được tạo thành từ những thứ ấy.[49] Nhưng tư tưởng của họ không thể thấy bản tính của *bản thân cái đẹp* (the beautiful itself), cũng không thể say mê chính nó.
 
-GLAUCON: No, it is impossible.
+GLAUCON: Đúng là vậy.
 
-SOCRATES: In fact, there is some single thing that a believer believes?
+SOCRATES: Ngược lại, những người có thể đến gần *bản thân cái đẹp* và thấy nó riêng nó, sẽ là hiếm?
 
-GLAUCON: Yes.
-(a) SOCRATES: But surely what is not is most correctly characterized not as
-(c) single thing, but as nothing?
+(c) GLAUCON: Rất hiếm.
 
-GLAUCON: Of course.
+SOCRATES: Còn ai tin vào những cái đẹp nhưng không tin vào *bản thân cái đẹp*, và không thể theo bất kỳ ai dẫn mình tới tri thức về nó? Anh có nghĩ người ấy đang mơ hay đang thức? Hãy xét điều này: chẳng phải mơ là—dù đang ngủ hay đang thức—tưởng rằng một hình ảnh giống không phải là hình ảnh, mà chính là vật mà nó giống sao?
 
-SOCRATES: But we had to assign ignorance to what is not and knowledge
-to what is?
+GLAUCON: Tôi chắc chắn nghĩ người làm điều ấy đang mơ.
 
-GLAUCON: Correct.
+SOCRATES: Còn ngược lại, người tin vào *bản thân cái đẹp*, có thể quan sát cả nó lẫn những thứ tham dự vào nó (d), và không nghĩ rằng những thứ tham dự là nó, hay nó là những thứ tham dự—anh có nghĩ người ấy đang mơ hay đang thức?
 
-SOCRATES: So belief neither believes what is nor what is not?
+GLAUCON: Anh ta đang rất tỉnh.
 
-GLAUCON: No, it does not.
+SOCRATES: Vậy vì người này biết những điều ấy, chúng ta sẽ đúng khi mô tả tư tưởng của người ấy là *tri thức* (knowledge); còn tư tưởng của người kia là *ý kiến* (belief/opinion, doxa), vì anh ta tin những gì mình tin?
 
-SOCRATES: Then belief cannot be either ignorance or knowledge?
+GLAUCON: Chắc chắn.
 
-GLAUCON: Apparently not.
+SOCRATES: Nếu người mà chúng ta gọi là có ý kiến nhưng không có tri thức nổi giận với chúng ta và tranh cãi lời chúng ta, liệu chúng ta có cách nào xoa dịu và nhẹ nhàng thuyết phục anh ta, trong khi vẫn che giấu việc anh ta không có trạng thái tinh thần khỏe mạnh? (e)
 
-SOCRATES: Well, then, does it lie beyond these two, surpassing knowledge
-in clarity or ignorance in opacity?
+GLAUCON: Ít ra chúng ta cần một cách.
 
-GLAUCON: No, it does neither.
+SOCRATES: Nào, xét điều chúng ta sẽ nói với anh ta. Hoặc—sau khi nói rằng không ai ganh tị với tri thức anh ta có; trái lại, chúng ta sẽ vui mừng nếu khám phá ra anh ta biết điều gì—chúng ta có muốn hỏi anh ta như sau không? “Nói cho chúng tôi: người biết thì biết một cái gì, hay không biết gì?” Anh trả lời thay anh ta.
 
-SOCRATES: Then does belief seem to you to be more opaque than knowl-
-edge but clearer than ignorance?
+GLAUCON: Tôi sẽ trả lời rằng người ấy biết một cái gì.
 
-GLAUCON: Very much so. 15
-(d) SOCRATES: It lies within the boundaries determined by them?
+SOCRATES: Một cái đang hiện hữu (what is)[50] hay một cái không hiện hữu?
 
-GLAUCON: Yes.
+(477a) GLAUCON: Một cái đang hiện hữu. Làm sao có thể biết cái không hiện hữu?
 
-SOCRATES: So belief will lie in between the two?
+SOCRATES: Vậy chúng ta đã đủ vững về điểm này, và sẽ tiếp tục vững dù xét nó theo bao nhiêu cách: cái hoàn toàn hiện hữu là hoàn toàn đối tượng của tri thức; còn cái hoàn toàn không hiện hữu thì hoàn toàn không phải đối tượng của tri thức?
 
-GLAUCON: Absolutely.
+GLAUCON: Rất vững.
 
-SOCRATES: Now, didn’t we say earlier that if something turned out both
-to be and not to be at the same time, it would lie in between what purely is
-and what in every way is not, and that neither knowledge nor ignorance
-would deal with it; but whatever it was again that turned out to lie in
-between ignorance and knowledge would?
+SOCRATES: Tốt. Vậy nếu có gì vừa hiện hữu vừa không hiện hữu, nó sẽ nằm giữa cái thuần hiện hữu và cái hoàn toàn không hiện hữu?
 
-GLAUCON: Correct.
+GLAUCON: Đúng, ở giữa hai cái ấy.
 
-SOCRATES: And now, what we are calling belief has turned out to lie in
-between them?
+(b) SOCRATES: Vậy vì tri thức xử lý cái hiện hữu, còn vô tri xử lý cái không hiện hữu, chúng ta phải tìm giữa tri thức và vô tri cái gì xử lý cái nằm ở giữa, nếu có một cái như vậy.
 
-GLAUCON: It has.
-(e) SOCRATES: Apparently, then, it remains for us to ﬁnd what partakes in
-both being and not being, and cannot correctly be called purely one or the
-other, so that if we ﬁnd it, we can justiﬁably call it the object of belief,
-thereby assigning extremes to extremes and in-betweens to in-betweens.
+GLAUCON: Đúng.
 
-Isn’t that so?
+SOCRATES: Vậy chúng ta có cho rằng có *ý kiến* không?
 
-GLAUCON: It is.
+GLAUCON: Dĩ nhiên.
 
-SOCRATES: Now that all that has been established, I want him to tell me
-this—the excellent fellow who believes that there is no beautiful itself, no
-(479a) form of beauty itself that remains always the same in all respects, but who
-does believe that there are many beautiful things—I mean, that lover of see-
-ing who cannot bear to hear anyone say that the beautiful is one thing, or
-the just, or any of the rest—I want him to answer this question: “My very
-good fellow,” we will say,“of all the many beautiful things, is there one that
-won’t also seem ugly? Or any just one that won’t seem unjust? Or any pious
-one that won’t seem impious?”
-GLAUCON: There is not. On the contrary, it is inevitable that they would
-(b) somehow seem both beautiful and ugly; and the same with the other things
-you asked about.
+SOCRATES: Nó là một năng lực khác với tri thức hay là cùng một?
 
-SOCRATES: What about the many things that are doubles? Do they seem
-to be any the less halves than doubles?
+GLAUCON: Khác.
 
-GLAUCON: No.
+SOCRATES: Vậy ý kiến được giao cho một đối tượng, tri thức cho một đối tượng khác, tùy năng lực mỗi bên.
 
-SOCRATES: And again, will things that we say are big, small, light, or
-heavy be any more what we say they are than they will be the opposite?
+GLAUCON: Đúng.
 
-GLAUCON: No, each of them is always both.
+SOCRATES: Và chẳng phải tri thức tự nhiên xử lý cái hiện hữu, để biết cái hiện hữu như nó là? Nhưng trước hết tôi nghĩ chúng ta nên đi qua điểm sau.
 
-SOCRATES: Then is each of the many things any more what one says it is
-than it is not what one says it is?
+GLAUCON: Điểm gì?
 
-GLAUCON: No, they are like those puzzles one hears at parties, or the chil-
-(c) dren’s riddle about the eunuch who threw something at a bat—the one
-about what he threw at it and what it was in.51 For these things, too, are
-ambiguous, and one cannot understand them as ﬁxedly being or ﬁxedly not
-being, or as both, or as neither.
+(c) SOCRATES: Chúng ta cho rằng các năng lực là một loại thứ cho phép chúng ta—hay bất cứ thứ gì có khả năng—làm điều mình có thể làm. Thị giác và thính giác là ví dụ về điều tôi muốn nói bằng “năng lực,” nếu anh hiểu loại thứ tôi đang cố mô tả.
 
-SOCRATES: Do you know what to do with them, then, or anywhere bet-
-ter to put them than in between being and not being? Surely they cannot
-be more opaque than what is not, by not-being more than it; nor clearer
-(d) than what is, by being more than it.
+GLAUCON: Có, tôi hiểu.
 
-GLAUCON: That’s absolutely true.
+SOCRATES: Vậy hãy nghe điều tôi nghĩ về chúng. Một năng lực không có màu để tôi thấy, cũng không có hình dạng, cũng không có đặc điểm nào thuộc loại mà nhiều thứ khác có, và tôi có thể xem xét để phân biệt chúng với nhau. Với một năng lực, tôi chỉ có thể xem xét nó xử lý cái gì và làm cái gì (d); và trên cơ sở đó tôi gọi mỗi năng lực là năng lực mà nó là: những cái được giao xử lý cùng những thứ và làm cùng những việc, tôi gọi là cùng; những cái xử lý những thứ khác và làm những việc khác, tôi gọi là khác. Còn anh? Anh làm gì?
 
-SOCRATES: So, we have now discovered, it seems, that the majority of
-people’s many conventional views about beauty and the rest are somehow
-rolling around between what is not and what purely is.52
+GLAUCON: Như vậy.
 
-GLAUCON: We have.
+SOCRATES: Vậy quay lại chỗ chúng ta đã dừng, anh bạn rất tốt: anh có nghĩ tri thức tự nó là một năng lực không? Hay anh xếp nó vào loại nào khác?
 
-SOCRATES: And we agreed earlier that if anything turned out to be of that
-sort, it would have to be called an object of belief, not an object of knowl-
-edge—a wandering, in-between object grasped by the in-between power.
+GLAUCON: Vào loại ấy. Nó là năng lực mạnh nhất.
 
-GLAUCON: We did.
+SOCRATES: Còn ý kiến? Chúng ta sẽ xếp nó là một năng lực hay một loại khác? (e)
 
-SOCRATES: As for those, then, who look at many beautiful things but do
-(e) not see the beautiful itself, and are incapable of following another who
-would lead them to it; or many just things but not the just itself, and simi-
-larly with all the rest—these people, we will say, have beliefs about all these
-things, but have no knowledge of what their beliefs are about.
+GLAUCON: Không khác. Ý kiến không là gì khác hơn năng lực khiến chúng ta tin.
 
-GLAUCON: That is what we would have to say.
+SOCRATES: Nhưng ban nãy anh đã đồng ý rằng tri thức và ý kiến không giống nhau.
 
-SOCRATES: On the other hand, what about those who in each case look at
-the things themselves that are always the same in every respect? Won’t we
-say that they have knowledge, not mere belief?
+GLAUCON: Làm sao người có lý trí lại cho rằng cái có thể sai lầm và cái không thể sai lầm là một?
 
-GLAUCON: Once again, we would have to.
-(a) [51]: The riddle seems to have been this: a man who is not a man saw and did not see
-bird that was not a bird in a tree (xulon) that was not a tree; he hit (ballein) and did
-not hit it with a stone that was not a stone.The answer is that a eunuch with bad
-(a) eyesight saw a bat on a rafter, threw a pumice stone at it, and missed. For “he saw
-bird” is ambiguous between “he saw what was actually a bird” and “he saw what he
-took to be a bird,” xulon means both “tree” and “rafter” or “roof tree,” and ballein
-means both “to throw” and “to hit.”The rest is obvious.
+SOCRATES: Tốt. Vậy rõ ràng chúng ta đồng ý rằng ý kiến khác tri thức. (478a)
 
-[52]: See 484c6–d3, 493a6–494a4.
+GLAUCON: Đúng, nó khác.
 
-SOCRATES: Shall we say, then, that these people are passionately devoted
-to and love the things with which knowledge deals, as the others are
-(480a) devoted to and love the things with which belief deals? We have not forgot-
-ten, have we, that the latter love and look at beautiful sounds, colors, and
-(a) things of that sort, but cannot even bear the idea that the beautiful itself is
-thing that is?
+SOCRATES: Vậy mỗi cái, vì có năng lực khác nhau, tự nhiên xử lý một cái gì khác?
 
-GLAUCON: No, we have not.
+GLAUCON: Tất yếu.
 
-SOCRATES: Will we be striking a false note,53 then, if we call such people
-“philodoxers” (lovers of belief) rather than “philosophers” (lovers of wis-
-dom or knowledge)? Will they be very angry with us if we call them that?
+SOCRATES: Chắc chắn tri thức xử lý cái hiện hữu, để biết cái hiện hữu như nó là?
 
-GLAUCON: Not if they take my advice. It is not in accord with divine law
-to be angry with the truth.
+GLAUCON: Đúng.
 
-SOCRATES: So, those who in each case are passionately devoted to the
-thing itself are the ones we must call, not “philodoxers,” but “philosophers”?
+SOCRATES: Còn ý kiến, chúng ta nói, thì ý kiến?
 
-GLAUCON: Absolutely.
+GLAUCON: Đúng.
 
-[53]: See 451b3.
+SOCRATES: Cùng một thứ mà tri thức biết? Đối tượng của tri thức và đối tượng của ý kiến có thể là cùng một cái? Hay điều ấy bất khả?
 
+(b) GLAUCON: Bất khả, theo những gì đã đồng ý. Nếu những năng lực khác nhau tự nhiên xử lý những thứ khác nhau, và cả ý kiến lẫn tri thức đều là năng lực nhưng, như ta nói, là những năng lực khác nhau, thì đối tượng của tri thức và đối tượng của ý kiến không thể là cùng một cái.
+
+SOCRATES: Vậy nếu cái hiện hữu là đối tượng của tri thức, thì đối tượng của ý kiến phải là cái gì khác chứ không phải cái hiện hữu?
+
+GLAUCON: Đúng, nó phải là cái gì khác.
+
+SOCRATES: Vậy ý kiến tin cái không hiện hữu? Hay tin cái không hiện hữu là bất khả? Hãy xét điều này: người tin có coi ý kiến của mình xử lý một cái gì đó không? Hay có thể tin mà lại không tin gì?
+
+GLAUCON: Không, bất khả.
+
+SOCRATES: Thực ra, có một cái duy nhất nào đó mà người tin thì tin?
+
+GLAUCON: Có.
+
+(c) SOCRATES: Nhưng chắc chắn cái không hiện hữu được mô tả đúng nhất không phải như một cái gì, mà như không gì cả?
+
+GLAUCON: Dĩ nhiên.
+
+SOCRATES: Và chúng ta đã phải gán vô tri cho cái không hiện hữu, còn tri thức cho cái hiện hữu?
+
+GLAUCON: Đúng.
+
+SOCRATES: Vậy ý kiến không tin cái hiện hữu, cũng không tin cái không hiện hữu?
+
+GLAUCON: Không.
+
+SOCRATES: Vậy ý kiến không thể là vô tri, cũng không thể là tri thức?
+
+GLAUCON: Có vẻ không.
+
+SOCRATES: Vậy nó nằm ngoài hai cái ấy, vượt tri thức về độ rõ ràng hay vượt vô tri về độ mờ tối?
+
+GLAUCON: Không, nó không làm cả hai.
+
+SOCRATES: Vậy ý kiến có vẻ mờ hơn tri thức nhưng rõ hơn vô tri?
+
+GLAUCON: Rất đúng. [15]
+
+(d) SOCRATES: Nó nằm trong những ranh giới do chúng xác định?
+
+GLAUCON: Đúng.
+
+SOCRATES: Vậy ý kiến sẽ nằm ở giữa hai cái ấy?
+
+GLAUCON: Hoàn toàn đúng.
+
+SOCRATES: Bây giờ, chẳng phải trước đó chúng ta đã nói rằng nếu có gì vừa hiện hữu vừa không hiện hữu cùng lúc, nó sẽ nằm giữa cái thuần hiện hữu và cái hoàn toàn không hiện hữu; và cả tri thức lẫn vô tri đều không xử lý nó, mà cái gì nằm giữa vô tri và tri thức sẽ xử lý nó?
+
+GLAUCON: Đúng.
+
+SOCRATES: Và bây giờ cái chúng ta gọi là ý kiến đã hóa ra nằm giữa chúng?
+
+GLAUCON: Đúng.
+
+(e) SOCRATES: Vậy có vẻ còn lại là tìm ra cái gì tham dự vào cả hiện hữu lẫn không hiện hữu, và không thể đúng khi được gọi thuần là bên này hay bên kia; nếu tìm được, chúng ta có thể đúng khi gọi nó là đối tượng của ý kiến, và gán cực cho cực, cái ở giữa cho cái ở giữa. Phải không?
+
+GLAUCON: Đúng.
+
+SOCRATES: Bây giờ mọi điều ấy đã được xác lập, tôi muốn anh kia trả lời tôi điều này—người bạn tốt tin rằng không có *bản thân cái đẹp*, không có (479a) *Chuẩn mực* của cái đẹp tự thân luôn giữ nguyên mọi phương diện, mà chỉ tin rằng có nhiều cái đẹp—tức người yêu xem, kẻ không chịu nổi khi nghe ai nói rằng cái đẹp là một, hay cái đúng là một, hay bất kỳ cái nào trong các thứ còn lại là một—tôi muốn anh ta trả lời: “Này bạn tốt, trong tất cả nhiều cái đẹp, có cái nào không có lúc trông xấu? Hoặc trong những cái đúng, có cái nào không có lúc trông sai? Hoặc trong những cái thiêng liêng, có cái nào không có lúc trông bất kính?”
+
+(b) GLAUCON: Không có. Trái lại, tất yếu là chúng bằng cách nào đó sẽ trông vừa đẹp vừa xấu; và cũng vậy với những thứ anh vừa hỏi.
+
+SOCRATES: Còn nhiều thứ là gấp đôi? Chúng có trông ít là một nửa hơn là gấp đôi không?
+
+GLAUCON: Không.
+
+SOCRATES: Và những thứ chúng ta gọi là lớn, nhỏ, nhẹ hay nặng, chúng có hơn gì điều ta nói về chúng hơn là điều ngược lại?
+
+GLAUCON: Không, mỗi thứ trong chúng luôn vừa là thế này vừa là thế kia.
+
+SOCRATES: Vậy mỗi thứ trong nhiều thứ có hơn gì điều người ta nói về nó hơn là không phải điều ấy? (c)
+
+GLAUCON: Không, chúng giống như những câu đố người ta nghe trong các bữa tiệc, hay câu đố trẻ con về tên hoạn quan ném một vật gì đó vào con dơi—về vật anh ta ném và nơi nó ở.[51] Những thứ này cũng mơ hồ như vậy, và người ta không thể hiểu chúng như những cái hiện hữu cố định hay không hiện hữu cố định, cũng không thể hiểu là cả hai, hay không bên nào.
+
+SOCRATES: Vậy anh biết phải làm gì với chúng, hay đặt chúng ở đâu tốt hơn là ở giữa hiện hữu và không hiện hữu? Chắc chắn chúng không thể mờ hơn cái không hiện hữu bằng cách không hiện hữu nhiều hơn nó; cũng không thể rõ hơn cái hiện hữu bằng cách hiện hữu nhiều hơn nó. (d)
+
+GLAUCON: Hoàn toàn đúng.
+
+SOCRATES: Vậy bây giờ, có vẻ chúng ta đã khám phá ra rằng phần lớn những ý kiến quy ước của người đời về cái đẹp và các thứ khác đều lăn lộn giữa cái không hiện hữu và cái thuần hiện hữu.[52]
+
+GLAUCON: Đúng.
+
+SOCRATES: Và trước đó chúng ta đã đồng ý rằng nếu có gì hóa ra thuộc loại ấy, nó phải được gọi là đối tượng của ý kiến, không phải tri thức—một đối tượng lang thang, ở giữa, được nắm bắt bởi năng lực ở giữa.
+
+GLAUCON: Đúng.
+
+(e) SOCRATES: Vậy những ai nhìn nhiều cái đẹp nhưng không thấy *bản thân cái đẹp*, và không có khả năng theo ai dẫn mình tới nó; hay nhìn nhiều cái đúng nhưng không thấy *bản thân cái đúng*, và tương tự với mọi thứ còn lại—những người ấy, chúng ta sẽ nói, có *ý kiến* về tất cả những thứ ấy, nhưng không có tri thức về điều mà ý kiến của họ nói tới.
+
+GLAUCON: Đó là điều chúng ta phải nói.
+
+SOCRATES: Ngược lại, những người trong mỗi trường hợp nhìn chính những cái ấy, những cái luôn giữ nguyên mọi phương diện? Chẳng phải chúng ta sẽ nói rằng họ có *tri thức*, chứ không chỉ có *ý kiến*?
+
+GLAUCON: Một lần nữa, chúng ta buộc phải nói vậy.
+
+SOCRATES: Vậy chúng ta có nói rằng những người này say mê và yêu những thứ mà tri thức xử lý, còn những người kia (480a) say mê và yêu những thứ mà ý kiến xử lý? Chúng ta không quên rằng những người sau yêu và nhìn những âm thanh đẹp, màu sắc đẹp và những thứ cùng loại, nhưng thậm chí không chịu nổi ý niệm rằng *bản thân cái đẹp* là một cái đang hiện hữu?
+
+GLAUCON: Không, chúng ta không quên.
+
+SOCRATES: Vậy chúng ta có nói sai khi gọi những người ấy là “philodoxers” (những kẻ yêu ý kiến) thay vì “triết gia” (những người yêu sự khôn ngoan, yêu tri thức)? Họ sẽ rất giận nếu chúng ta gọi họ như vậy chứ?
+
+GLAUCON: Không, nếu họ nghe lời tôi. Giận sự thật là trái với luật thiêng.
+
+SOCRATES: Vậy những ai trong mỗi trường hợp say mê chính bản thân cái ấy, chúng ta phải gọi là “triết gia,” chứ không phải “kẻ yêu ý kiến”?
+
+GLAUCON: Hoàn toàn đúng.
+
+---
+
+## Hiểu Plato trong đoạn này
+
+Đoạn Quyển V này là một trong những đoạn “va đập” mạnh nhất của *Republic*, vì Plato không chỉ vẽ một thành bang lý tưởng, mà còn dùng chính sự kỳ lạ của nó như một phép thử _triệt để_ về công lý, bản tính, giáo dục và tri thức.
+
+1. **Ba “cơn sóng” như ba tầng phá vỡ phong tục**
+   - Cơn sóng thứ nhất: nữ giới có thể làm vệ binh, được giáo dục âm nhạc, thể chất và quân sự như nam giới.
+   - Cơn sóng thứ hai: xóa gia đình tư hữu và tài sản riêng, để vợ/con, nhà cửa, cảm xúc “của tôi” trở thành của chung.
+   - Cơn sóng thứ ba, lớn nhất: triết gia phải làm vua, hoặc vua phải trở thành triết gia.
+   Với Plato, ba điều này không phải ba “sáng kiến xã hội” rời rạc, mà là ba điều kiện để thành bang có thể trở thành _một_ thay vì bị xé thành nhiều mảnh bởi tư lợi, gia đình riêng và quyền lực mù quáng.
+
+2. **Tự nhiên và phong tục (physis – nomos)**
+   Khi Socrates nói phụ nữ có cùng bản tính với nam giới trong nhiều nghề, Plato không bảo hai giới hoàn toàn giống nhau về sinh học. Ông đòi ta phân biệt: khác biệt nào _có ý nghĩa_ đối với nghề/công việc, khác biệt nào không. Đây là một trong những lập luận tinh tế nhất về bình đẳng: không phải “ai cũng giống ai”, mà là “phân loại bản tính phải theo tiêu chí thích đáng của công việc, chứ không theo thành kiến phong tục.” Tuy vậy, Plato vẫn giữ khung tư tưởng của thời ông: phụ nữ “yếu hơn”, và việc chọn giống vẫn mang tính ưu sinh, quản lý bởi nhà nước.
+
+3. **Thành bang như một thân thể**
+   Một ý tưởng lớn của Quyển V: thành bang tốt nhất là thành bang càng giống một _cơ thể sống_ càng tốt. Khi một người đau ngón tay, cả thân thể cùng cảm; khi một công dân vui hay buồn, cả thành bang cùng vui hay buồn. Vì thế, “của tôi” phải được áp dụng đồng thanh cho cùng những thứ. Tư hữu, gia đình riêng, và cảm xúc riêng bị Plato coi là nguồn gốc của chia rẽ. Đây là hạt nhân của chính trị học Platon: công lý không phải chủ yếu là phân phối tài sản, mà là _hòa hợp_ và _thống nhất_ các phần trong một tổng thể.
+
+4. **Cái giá đạo đức của chính trị lý tưởng**
+   Đoạn văn không giấu những yếu tố đáng sợ: nhà cai trị dùng “thuốc” là những lời nói dối có lợi, rút thăm giả, quản lý sinh sản, che giấu nguồn gốc cha mẹ. Plato không ngây thơ về đạo đức chính trị; ông cho thấy chính trị cần đến mưu mẹo, kiểm soát và “thầy thuốc” lạnh lùng. Chính điều này khiến người đọc hiện đại khó chịu—và cũng chính điều này khiến đoạn văn còn đáng đọc: nó đặt vấn đề ai có quyền dùng “lời nói dối tốt”, cái gì bảo vệ công dân khỏi chính người bảo vệ họ. Plato có thể đang vừa đề xuất vừa cảnh báo: một thành bang muốn thống nhất đến mức xóa cá nhân có thể trở thành một cỗ máy quyền lực ghê sợ.
+
+5. **Từ mô hình lý thuyết đến khả năng thực thi**
+   Phần đối thoại chuyển rất hay từ “thành bang lý tưởng” sang “thành bang có thể có”. Plato ý thức rằng lời nói không bao giờ trùng khít thực tại; mô hình là để nhìn, không phải để sao chép y nguyên. Ông dùng hình ảnh họa sĩ vẽ mẫu người đẹp nhất: họa sĩ không cần chứng minh người ấy có thật mới được coi là vẽ đẹp. Thành bang mô tả bằng lời cũng vậy. Nhưng rồi ông vẫn đòi tìm “thay đổi nhỏ nhất” có thể đưa hiện thực tới gần mô hình. Đây là căng thẳng cốt lõi giữa triết học chính trị Platon và thực tiễn chính trị: mô hình chưa đủ, nhưng nếu không có mô hình, chính trị chỉ còn là kỹ thuật cai trị.
+
+6. **Triết gia không phải kẻ “biết nhiều”**
+   Phần cuối là nền tảng triết học của quyền lực: Plato phân biệt _tri thức_ với _ý kiến_. Người yêu xem, yêu nghe, yêu nhiều cái đẹp, nhiều lễ hội, nhiều sắc màu—đó là những “philodoxers”, yêu ý kiến, yêu cái biến đổi. Triết gia là người yêu _toàn bộ_ sự khôn ngoan và có thể tiếp cận _bản thân cái đẹp_, cái đúng, những Chuẩn mực luôn là một, dù trong đời sống chúng xuất hiện thành nhiều thứ mơ hồ. Vì tri thức xử lý cái ổn định, không biến đổi, đây là điều kiện để nhà cai trị không bị cuốn theo dư luận, lợi ích phe nhóm và ảo ảnh. Nhưng cũng từ đây xuất hiện câu hỏi lớn: nếu chỉ rất ít người thấy được Chuẩn mực, lấy gì bảo đảm họ không trở thành một tầng lớp độc quyền chân lý?
+
+7. **Tầng ẩn ý**
+   Plato không chỉ mô tả một thành bang “cộng sản” thời cổ. Ông đang trình diễn một cuộc đấu giữa:
+   - _Một và nhiều_: thành bang là một hay nhiều? Công dân là một hay những cá nhân rời rạc? Cái đẹp là một hay nhiều cái đẹp?
+   - _Tự nhiên và phong tục_: ta theo bản tính hay theo thói quen?
+   - _Tri thức và ý kiến_: ai có quyền nói cái gì là đúng?
+   - _Cá nhân và cộng đồng_: hạnh phúc của ai đáng kể?
+   Đoạn văn mời người đọc không chỉ chấp nhận hay bác bỏ mô hình Platon, mà nhận ra rằng công lý là một vấn đề _cấu trúc_: muốn thành bang công bằng, phải sửa cả linh hồn, giáo dục, quan hệ gia đình, phân phối lợi ích, và cách nhận thức về thực tại. Đó là lý do Quyển V vừa hấp dẫn vừa khó chịu: nó chỉ ra rằng một cộng đồng muốn “đúng” thì phải đụng tới những chỗ riêng tư nhất của con người—và chính nỗi sợ ấy làm nên chiều sâu của Plato.
+
+---
+
+## Từ khóa/thuật ngữ
+
+| English / Hy Lạp | Tiếng Việt chính | Các trục nghĩa, ghi chú dùng/không dùng |
+|---|---|---|
+| **Justice / Dikaiosynē (δικαιοσύνη)** | *điều đúng*, *tính đúng đắn*, *công lý* | Trục chính: (a) đạo đức cá nhân—trật tự đúng trong linh hồn; (b) chính trị—công bằng, luật pháp, trật tự thành bang; (c) pháp lý—cái hợp pháp. Trong đối lập “điều đúng/điều sai” nên dịch *điều đúng*. Khi bàn về thứ công bằng xã hội hoặc truyền thống “công lý”, có thể dùng *công lý*. Không nên luôn dịch “justice” là “công lý” nếu làm mất cấu trúc linh hồn. |
+| **Just man / Dikaios (δίκαιος)** | *người sống đúng*, *người đúng*, *chính trực* | Trục: người công bằng; người sống theo trật tự đúng; người thật lòng công chính. Khi đối lập với *người sống sai*, dùng *người sống đúng*. Trong ngữ cảnh pháp luật có thể là “người hợp pháp”, nhưng nghĩa Platon sâu hơn: đúng cả trong linh hồn. |
+| **Injustice / Adikia (ἀδικία)** | *điều sai*, *sự sai trái*, *bất công* | Trục: xâm phạm, tham lam, chiếm phần nhiều hơn, rối loạn trong linh hồn; tương phản với trật tự đúng. Dùng *điều sai* khi đối lập với *điều đúng*. “Bất công” thiên về quan hệ xã hội/pháp lý. |
+| **City / Polis (πόλις)** | *thành bang* | Trục: cộng đồng chính trị tự trị; cộng đồng đạo đức-giáo dục; không chỉ “thành phố” về không gian. Giữ *thành bang* để gợi bối cảnh Hy Lạp; khi bàn hiện đại có thể thay bằng “cộng đồng chính trị” hoặc “nhà nước”. |
+| **Constitution / Politeia (πολιτεία)** | *hiến chế* | Trục: thể chế chính trị; cách tổ chức quyền lực; đồng thời là _lối sống_ và _cấu trúc linh hồn_. Không chỉ là “bản hiến pháp” thành văn. Dùng *hiến chế* để giữ nghĩa rộng Platon. |
+| **Guardian / Phylax (φύλαξ)** | *vệ binh* | Trục: người canh giữ thành bang; tầng lớp bảo vệ; chỉ huy và thực thi. Trong một số chỗ, “guardian” bao gồm cả nhà cai trị lẫn trợ thủ; chỗ khác hẹp hơn. Nếu cần phân biệt, dùng *vệ binh* cho tầng lớp bảo vệ, *nhà cai trị* cho phần chỉ huy. |
+| **Auxiliary / Epikouros (ἐπίκουρος)** | *trợ thủ* | Trục: lực lượng hỗ trợ, hậu bị, thực thi; thường là tầng “vệ binh trẻ” dưới các nhà cai trị. Dịch *trợ thủ* để phân biệt với *vệ binh* nói chung. “Auxiliary” cũng có thể dịch “phụ tá”. |
+| **Ruler / Archōn (ἄρχων)** | *nhà cai trị* | Trục: người nắm quyền, người lãnh đạo; trong Platon phải là người có tri thức, không chỉ kẻ mạnh. Đối lập với “chủ nhân” hoặc “nô lệ”. |
+| **Philosopher / Philosophos (φιλόσοφος)** | *triết gia*, *người yêu mến sự khôn ngoan* | Trục: (a) người yêu toàn bộ sự khôn ngoan; (b) người tiếp cận Chuẩn mực; (c) người có phẩm chất lãnh đạo. Không nên hiểu là “người có nhiều ý kiến” hay “người biết nhiều sự kiện”. Khi cần phân biệt với *kẻ yêu ý kiến*, nên nhắc nguyên nghĩa “người yêu sự khôn ngoan”. |
+| **Lover of opinion / Philodoxos (φιλόδοξος)** | *kẻ yêu ý kiến* | Trục: yêu âm thanh, màu sắc, hình ảnh, nhiều cái đẹp; không thấy cái một phía sau nhiều hiện tượng. Tương phản với triết gia. Có thể dịch “kẻ mến cảm giác/cái bề ngoài” nếu cần rõ hơn. |
+| **Form / Eidos, Idea (εἶδος, ἰδέα)** | *Chuẩn mực* | Trục: (a) mẫu mực vĩnh cửu; (b) hình dạng, giống loài, cấu trúc nhận thức; (c) đối tượng của tri thức. “Form” không phải “hình thức trống rỗng”; “Idea” không phải “ý tưởng chủ quan”. *Chuẩn mực* nhấn vai trò mẫu; khi bàn hưởng thụ thẩm mỹ có thể dùng “mẫu hình”. |
+| **The beautiful itself / auto to kalon** | *bản thân cái đẹp* | Trục: cái đẹp tự thân, một, ổn định; đối lập với nhiều cái đẹp vật chất, thay đổi, lẫn lộn. Trong Platon học, đây là Form của cái đẹp; không nên dịch thành “cái đẹp lý tưởng” nếu làm mất tính “là một” bản thể học. |
+| **The Good / Agathon (ἀγαθόν)** | *cái tốt*, *cái Thiện* | Trục: tốt về đạo đức; hữu ích; trật tự đúng; mục đích tối hậu. Trong đoạn này chủ yếu là “tốt” đối lập “xấu”. Nếu là *the Good* như ý niệm tối cao của Platon, nhiều bản dịch dùng *cái Thiện*. Thuật ngữ “cái Khai sáng” không phải lựa chọn phổ quát; chỉ nên dùng nếu người dịch có hệ thống riêng và đã giải thích nhất quán. |
+| **Knowledge / Epistēmē (ἐπιστήμη)** | *tri thức* | Trục: hiểu biết chắc chắn, không sai lầm; hướng tới cái hiện hữu/Chuẩn mực; phân biệt với *ý kiến*. Có thể dịch “khoa học” trong ngữ cảnh hiện đại, nhưng trong Platon nên giữ *tri thức*. |
+| **Opinion, belief / Doxa (δόξα)** | *ý kiến* | Trục: (a) nhận thức mờ, trung gian giữa tri thức và vô tri; (b) đối tượng là cái biến đổi, “vừa là vừa không”; (c) trong chính trị: dư luận, quan niệm quy ước. Chọn *ý kiến* vì có đối lập rõ với *tri thức*. Nếu dịch “niềm tin” sẽ dễ lẫn với tôn giáo/đức tin hiện đại. |
+| **Ignorance / Agnoia (ἄγνοια)** | *vô tri* | Trục: không biết; đối tượng là cái không hiện hữu; tương phản với tri thức. Cũng có thể dịch “không hiểu biết”; *vô tri* giữ được sắc thái triết học. |
+| **Power / Dynamis (δύναμις)** | *năng lực* | Trục: khả năng tự nhiên; quyền năng; tiêu chí phân biệt là _đối tượng_ và _việc làm_. Trong chính trị có nghĩa “quyền lực”, nhưng ở đoạn nhận thức luận nên dịch *năng lực*. |
+| **Nature / Physis (φύσις)** | *bản tính*, *tự nhiên* | Trục: bẩm sinh; cấu trúc nội tại; tiêu chuẩn phân công. Cặp physis – nomos là căng thẳng then chốt: bản tính với phong tục. Khi nói “theo tự nhiên”, có thể dịch *theo bản tính/tự nhiên*. |
+| **Education / Paideia (παιδεία)** | *giáo dục* | Trục: nuôi dạy; định hình linh hồn; văn hóa chung; không chỉ dạy kỹ năng. Gồm giáo dục âm nhạc-thơ ca và thể chất-quân sự. |
+| **Musical and physical training / Mousikē kai gymnastikē** | *giáo dục âm nhạc và thể chất* | Trục: mousikē gồm thơ, nhạc, múa, chuyện kể; gymnastikē gồm thể dục, rèn luyện thân thể, quân sự. Không nên hiểu hẹp là “học nhạc” và “tập gym” hiện đại. |
+| **Craft / Technē (τέχνη)** | *kỹ thuật*, *nghề* | Trục: tri thức chuyên môn có quy tắc; nghề thủ công; mô hình mẫu cho chính trị. Chọn *kỹ thuật/nghề* tùy ngữ cảnh: “craft of disputation” = *kỹ thuật tranh luận*; “shoemaking” = *nghề đóng giày*. |
+| **Virtue / Aretē (ἀρετή)** | *sự hoàn thiện* | Trục: phẩm chất tốt; khả năng hoàn thành chức năng; đức hạnh. Dịch “đức hạnh” dễ đạo đức hóa; *sự hoàn thiện* giữ được ý “làm tốt chức năng của mình”. Trong “clothing themselves in virtue” có thể hiểu là “lấy sự hoàn thiện làm áo giáp”. |
+| **Spirit / Thymos (θυμός)** | *khí phách* | Trục: phần trung gian của linh hồn; can đảm, giận dữ, ý chí chiến đấu. “Spirited” = *có khí phách*; không nên dịch là “tâm linh”. |
+| **Appetite / Epithymia (ἐπιθυμία)** | *bản năng*, *ham muốn* | Trục: dục vọng thể xác; ham tiền, ăn uống, tình dục; phần thấp của linh hồn. Trong Platon, *epithymia* rộng hơn “bản năng sinh học”. Khi nói “appetite for learning”, có thể dịch *ham muốn* cho dễ đọc; khi nói cấu trúc linh hồn, dùng *bản năng*. |
+| **Temperance / Sōphrosynē (σωφροσύνη)** | *tiết chế* | Trục: tự chủ; sự đồng thuận của các phần linh hồn; khiêm tốn; làm chủ dục vọng. Có thể dịch “tiết độ”; chọn *tiết chế* để nhấn tính chế ngự, hài hòa. |
+| **Faction / Stasis (στάσις)** | *nội chiến*, *phe phái* | Trục: xung đột trong cùng cộng đồng; chia rẽ nội bộ; nguy hiểm chính trị lớn nhất. Khi đối lập với *polemos* (chiến tranh với người ngoài), nên dịch *nội chiến*; khi nói “factions among guardians”, có thể dùng *phe phái*. |
+| **War / Polemos (πόλεμος)** | *chiến tranh* | Trục: xung đột với người ngoài/dân man di; đối lập với *stasis*. Trong Quyển V có luật chiến tranh: không bắt người Hy Lạp làm nô lệ, không tàn phá đất Hy Lạp, không lột xác chết. |
+| **Sharing / Koinōnia (κοινωνία)** | *chia sẻ*, *cộng đồng*, *cái chung* | Trục: của chung; quan hệ cộng đồng; sự tham gia chung. “Sharing women and children” là *chia sẻ phụ nữ và con cái*, nhưng phải hiểu trong khung xóa gia đình tư hữu, không phải “giao vợ” đơn thuần. |
+| **Love / Erōs (ἔρως)** | *ái tình*, *đam mê* | Trục: tình yêu xác thịt; đam mê; lực hấp dẫn vũ trụ và triết học. Trong đoạn này: “erotic necessities” đối lập “geometric necessities”. |
+| **Necessity / Anankē (ἀνάγκη)** | *tất yếu*, *nhu cầu bắt buộc* | Trục: nhu cầu sinh học; tất yếu logic; ràng buộc. “Geometric necessity” = *tất yếu hình học*; “erotic necessity” = *tất yếu ái tình*. |
+| **Noble lie / pseudos** | *nói dối*, *lời nói dối cao quý* | Trục: nói dối ngôn từ; nói dối thực sự; lừa dối chính trị vì lợi ích. Trong đoạn này có “thuốc” là lời nói dối, rút thăm, che giấu nguồn gốc. Cần phân biệt *nói dối ngôn từ* với *nói dối thực sự* (theo thuật ngữ người dùng đã nêu). |
+| **Imitation / Mimēsis (μίμησις)** | *mô phỏng* | Trục: bắt chước; tái hiện; làm giống. Trong đoạn này có “bắt chước luật” ở chính trị; ở các quyển khác nói về nghệ thuật, mô phỏng là cái bóng của cái bóng. |
+| **Daimōn (δαίμων)** | *daimon* | Trục: thần linh/trung gian giữa người và thần; linh hồn người tốt sau khi chết; không đồng nhất với “ác quỷ” trong Kitô giáo. Giữ *daimon* để tránh hiểu sai. |
+| **Pythia (Πυθία)** | *Pythia*, *nữ tư tế Delphi* | Tên riêng nên giữ nguyên hoặc chú là nữ tư tế của thần Apollo ở Delphi. Trong đoạn, Pythia liên quan đến việc chuẩn y ngoại lệ hôn nhân. |
+
+*Ghi chú thêm về lựa chọn:* Các từ “belief/opinion” trong đoạn này được dịch thống nhất là *ý kiến* (doxa), vì đây là đối cực nhận thức luận với *tri thức*. “What is / being” được dịch là *cái đang hiện hữu / hiện hữu*, tránh dịch thành “cái đúng” để không lẫn với *đúng* (just). “Form” được dịch là *Chuẩn mực* theo bảng ưu tiên; khi cần nói sát hơn có thể ghi “mẫu mực/Form”.
