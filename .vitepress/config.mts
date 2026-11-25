@@ -4,6 +4,7 @@ import feymanNav from '../feyman/v1/nav.json'
 import feymanViNav from '../feyman-vi/v1-1/nav.json'
 import jillBrain from '../jill-brain/vi/meta/nav.json'
 import jillStroke from '../jill-stroke/vi/meta/nav.json'
+import attension from '../attention/meta/nav.json'
 import { katex } from '@mdit/plugin-katex'
 
 const mathMLElements = [
@@ -24,7 +25,7 @@ export default defineConfig({
   ],
   ignoreDeadLinks: true,
   plugins: [
-      FilelistNav(feymanNav, feymanViNav, jillBrain, jillStroke),
+      FilelistNav(feymanNav, feymanViNav, jillBrain, jillStroke, attension),
   ],
   head: [
     ['link', {

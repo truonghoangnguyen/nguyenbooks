@@ -573,8 +573,7 @@ sacred as possible.And sacred marriages will be those that are most beneﬁcial.
 GLAUCON: Absolutely.
 
 SOCRATES: How, then, will the most beneﬁcial ones come about? Tell me
-(459a) this, Glaucon. I see you have hunting dogs and quite a ﬂock of noble birds
-at home.[19] Have you, by Zeus, noticed anything in particular about their
+(459a) this, Glaucon. I see you have hunting dogs and quite a ﬂock of noble birds at home.[19] Have you, by Zeus, noticed anything in particular about their
 “marriages” and breeding?
 
 GLAUCON: Like what?
@@ -934,6 +933,7 @@ defend themselves against others of the same age is a ﬁne and just thing,
 since it will compel them to stay in good physical shape.
 
 GLAUCON: That’s right.
+
 (465a) SOCRATES: This law is also correct for another reason: if a spirited person
 vents his anger in this way, he will be less likely to move on to more serious
 sorts of faction.
