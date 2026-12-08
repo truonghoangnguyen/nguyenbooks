@@ -1,4 +1,4 @@
-# STAGE 4: CLOSE ATTENTION ● ● ●
+# STAGE 4: CLOSE ATTENTION
 
 By maintaining continuity of this training in a retreat setting, you will eventually achieve the fourth of the nine stages of attentional development, called *close attention*. At this point, due to the power of enhanced mindfulness, you no longer completely forget your chosen object, the tactile sensations of the breath at the nostrils. You may have experienced glimpses of this level of attentional stability intermittently before actually achieving this stage, but now it has become normal. Each of your sessions may now last an hour or longer, and throughout this time, your attention cannot be involuntarily drawn entirely away from the object. You are now free of coarse excitation. It's as if the attention has acquired a kind of gravity such that it can't be easily buffeted by gusts of involuntary thoughts and sensory distractions.
 

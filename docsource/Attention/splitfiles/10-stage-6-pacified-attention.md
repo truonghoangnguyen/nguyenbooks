@@ -1,4 +1,4 @@
-# STAGE 6: PACIFIED ATTENTION ● ● ●
+# STAGE 6: PACIFIED ATTENTION
 
 As you continue in the full-time practice of shamatha, after some thousands of hours of rigorous training, you will reach the sixth attentional stage, known as *pacified attention*. This is achieved by the power of introspection, and by now you no longer experience resistance to the training. You must still be on guard against the occurrence of medium laxity, in which you are aware of the object of mindfulness, but it is not very vivid. In addition, you are now prone to and need to be able to detect subtle excitation, in which the meditative object remains at the center of attention, but involuntary thoughts emerge at the periphery. Returning to our earlier metaphor of listening to the radio, this is like being tuned to the desired station but faintly hearing another station, or simply static, at the same time. The quality of attention you are seeking here is like a clear channel, unsullied with extraneous noise.
 

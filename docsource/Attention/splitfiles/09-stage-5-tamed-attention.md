@@ -1,4 +1,4 @@
-# STAGE 5: TAMED ATTENTION ● ● ●
+# STAGE 5: TAMED ATTENTION
 
 Through the skillful, sustained practice of settling the mind in its natural state, eventually you will achieve the fifth attentional stage, called *tamed attention*. At this point, you find that you can take satisfaction in your practice, even though there is still some resistance to it. You have progressed well on this path, and the results of your efforts are apparent to you. Involuntary thoughts continue to arise, but instead of their tumultuous outpouring like a cascading waterfall, they now flow like a river moving smoothly through a gorge.
 

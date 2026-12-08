@@ -1,4 +1,4 @@
-# STAGE 7: FULLY PACIFIED ATTENTION ● ● ●
+# STAGE 7: FULLY PACIFIED ATTENTION
 
 Once you have met the challenges of the first six stages of attentional development, you ascend to the seventh, which is called *fully pacified attention*. Asanga succinctly characterizes this stage of development with the statement, "Attachment, melancholy, and so on are pacified as they arise."[64] Such experiences may continue to occur from time to time, but they have lost their power to disturb the equilibrium of your mind. Involuntary thoughts continue to course through the mind like a river slowly flowing through a valley, but as your mind settles more and more deeply in its natural state, there is nothing for them to attach to. In the absence of grasping, you are not attached to them, and they have no power in themselves to afflict you.
 

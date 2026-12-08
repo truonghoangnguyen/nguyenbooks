@@ -1,42 +1,82 @@
-# **APPENDIX:** **SYNOPSIS OF THE NINE STAGES** ● ● ●
+# PHỤ LỤC: TÓM LƯỢC CHÍN GIAI ĐOẠN PHÁT TRIỂN SỰ CHÚ Ý
 
-|   | Step                     | What is achieved                                             | The power by which that is achieved | What problems persist                                    |
-|---|--------------------------|--------------------------------------------------------------|-------------------------------------|----------------------------------------------------------|
-| 1 | Directed Attention       | One is able to direct the attention to the chosen object     | Learning the instructions           | There is no attentional continuity on the object         |
-| 2 | Continuous Attention     | Attentional continuity on the chosen object up to a minute   | Thinking about the practice         | Most of the time the attention is not on the object      |
-| 3 | Resurgent Attention      | Swift recovery of distracted attention; mostly on the object | Mindfulness                         | One still forgets the object entirely for brief periods. |
-| 4 | Close Attention          | One no longer completely forgets the chosen object           | Mindfulness, which is now strong    | Some degree of complacency concerning samadhi            |
-| 5 | Tamed Attention          | One takes satisfaction in samadhi                            | Introspection                       | Some resistance to samadhi                               |
-| 6 | Pacified Attention       | No resistance to training the attention                      | Introspection                       | Desire, depression, lethargy, and drowsiness             |
-| 7 | Fully Pacified Attention | Pacification of attachment, melancholy, and lethargy         | Enthusiasm                          | Subtle imbalances of the attention, swiftly rectified    |
-| 8 | Single-pointed Attention | Samadhi is long, sustained without any excitation or laxity  | Enthusiasm                          | It still takes effort to ward off excitation and laxity  |
-| 9 | Attentional balance      | Flawless samadhi is long, sustained effortlessly             | Familiarity                         | Attentional Imbalances may recur in the future           |
+Để làm chủ thiền Shamatha (shamatha - phương pháp rèn luyện tâm nhằm đạt tới sự tĩnh lặng và thăng bằng chú ý hoàn hảo), người thực hành cần từng bước vượt qua hai chướng ngại căn bản: xao động (excitation - trạng thái tâm xao lãng, bị lôi kéo bởi suy nghĩ hay cảm giác bên ngoài) và chìm mờ (laxity - trạng thái tâm chùng xuống, đờ đẫn, thiếu độ sắc nét). 
 
-**Coarse excitation:** The attention completely disengages from the meditative object.
+Dưới đây là hai bảng tóm lược cốt lõi của tiến trình 9 giai đoạn cùng các định nghĩa chi tiết từ tác giả.
 
-**Medium excitation:** Involuntary thoughts occupy the center of attention, while the meditative object is displaced to the periphery.
+---
 
-**Subtle excitation:** The meditative object remains at the center of attention, but involuntary thoughts emerge at the periphery of attention.
+### BẢNG 1: TIẾN TRÌNH 9 GIAI ĐOẠN, NĂNG LỰC ĐẠT ĐƯỢC VÀ VẤN ĐỀ TỒN TẠI
 
-|  | Attentional imbalances                           | The type of mental engagement | The quality of the experience | Involuntary thoughts                                                          |
-|--|--------------------------------------------------|-------------------------------|-------------------------------|-------------------------------------------------------------------------------|
-|  | Coarse excitation                                | Focused                       | Movement                      | The flow of involuntary thought is like a cascading waterfall.                |
-|  | Coarse excitation                                | Focused                       | Movement                      | The flow of involuntary thought is like a cascading waterfall.                |
-|  | Coarse excitation                                | Interrupted                   | Movement                      | The flow of involuntary thought is like a cascading waterfall.                |
-|  | Coarse laxity and medium excitation              | Interrupted                   | Achievement                   | Involuntary thoughts are like a river quickly flowing through a gorge.        |
-|  | Medium laxity and medium excitation              | Interrupted                   | Achievement                   | Involuntary thoughts are like a river quickly flowing through a gorge.        |
-|  | Medium laxity and subtle excitation              | Interrupted                   | Achievement                   | Involuntary thoughts are like a river slowly flowing through a valley.        |
-|  | Subtle laxity and excitation                     | Interrupted                   | Familiarity                   | Involuntary thoughts are like a river slowly flowing through a valley.        |
-|  | Latent impulses for subtle excitation and laxity | Uninterrupted                 | Stillness                     | The conceptually discursive mind is calm like an ocean with no waves.         |
-|  | The causes of those imbalances are still latent  | Effortless                    | Perfection                    | The conceptually discursive mind is still like Mount Meru, king of mountains. |
+| Giai đoạn | Tên bước | Thành tựu đạt được | Năng lực giúp đạt được | Vấn đề còn tồn tại |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | *Chú ý có định hướng* (Directed attention - hướng sự chú ý vào đối tượng đã chọn) | Có khả năng hướng sự chú ý vào đối tượng thiền định đã chọn. | *Học hỏi chỉ dẫn* (Learning the instructions - lắng nghe, tiếp thu và nắm vững phương pháp). | Hoàn toàn chưa có sự liên tục của chú ý trên đối tượng. |
+| 2 | *Chú ý liên tục* (Continuous attention - duy trì sự chú ý liên tục trên đối tượng đã chọn lên đến một phút) | Duy trì sự chú ý liên tục trên đối tượng đã chọn lên đến một phút. | *Suy ngẫm về thực hành* (Thinking about the practice - tư duy và liên tục tự nhắc nhở bản thân về việc thực hành). | Phần lớn thời gian sự chú ý vẫn không nằm trên đối tượng. |
+| 3 | *Chú ý hồi phục nhanh* (Resurgent attention - nhanh chóng thu hồi sự chú ý bị phân tán; phần lớn thời gian đặt trên đối tượng) | Thu hồi nhanh chóng sự chú ý khi bị phân tâm; phần lớn thời gian đã ở trên đối tượng. | *Niệm* (Mindfulness - khả năng duy trì sự chú ý liên tục trên đối tượng quen thuộc mà không quên lãng hay xao lãng). | Vẫn còn những khoảng thời gian ngắn quên bẵng hoàn toàn đối tượng. |
+| 4 | *Chú ý sâu* (Close attention - không còn hoàn toàn quên mất đối tượng đã chọn) | Không còn hoàn toàn quên mất đối tượng thiền định đã chọn. | *Niệm*, lúc này đã trở nên mạnh mẽ và vững vàng. | Xuất hiện một mức độ tự mãn nhất định liên quan đến *định* (samadhi - trạng thái tâm an trụ vững chắc). |
+| 5 | *Chú ý được thuần hóa* (Tamed attention - cảm thấy hài lòng với định) | Người thực hành tìm thấy sự thỏa lạc, hài lòng sâu sắc trong *định*. | *Tự quan sát bên trong* (Introspection - năng lực siêu nhận thức giám sát chất lượng sự chú ý để phát hiện mất cân bằng). | Vẫn còn sự kháng cự vô thức nhất định đối với việc đi sâu vào *định*. |
+| 6 | *Chú ý được lắng dịu* (Pacified attention - không còn kháng cự đối với việc rèn luyện sự chú ý) | Hoàn toàn không còn sự kháng cự đối với việc rèn luyện sự chú ý. | *Tự quan sát bên trong* (Introspection). | Ham muốn, trầm uất, uể oải và buồn ngủ vẫn có thể khởi lên. |
+| 7 | *Chú ý lắng dịu hoàn toàn* (Fully pacified attention - làm lắng dịu sự bám chấp, u sầu và uể oải) | Làm lắng dịu hoàn toàn sự bám chấp, u sầu và uể oải. | *Nhiệt tâm* (Enthusiasm - nguồn năng lượng tích cực và niềm hỷ lạc tràn đầy với việc thực hành). | Những mất thăng bằng nhỏ của sự chú ý vẫn khởi sinh nhưng được điều chỉnh tức thì. |
+| 8 | *Chú ý nhất điểm* (Single-pointed attention - định kéo dài, duy trì mà không có bất kỳ sự xao động hay chùng xuống nào) | *Định* duy trì kéo dài, vững chắc mà không bị gián đoạn bởi bất kỳ sự xao động hay chìm mờ nào. | *Nhiệt tâm* (Enthusiasm). | Vẫn cần một chút nỗ lực ban đầu để ngăn chặn xao động và chìm mờ. |
+| 9 | *Cân bằng chú ý* (Attentional balance - định không tì vết kéo dài, được duy trì mà không cần gắng sức) | Đạt được *định* hoàn hảo, không tì vết, kéo dài liên tục mà không cần bất kỳ sự gắng sức nào. | *Sự thuần thục* (Familiarity - thói quen và sự quen thuộc sâu sắc được tích lũy qua thời gian dài). | Sự mất cân bằng chú ý vẫn có khả năng tái xuất hiện trong tương lai (nếu bỏ bê thực hành). |
 
-**Coarse laxity:** The attention mostly disengages from the object due to insufficient vividness.
+---
 
-**Medium laxity:** The object appears, but not with much vividness.
+### CÁC CẤP ĐỘ CỦA XAO ĐỘNG (EXCITATION)
 
-**Subtle laxity:** The object appears vividly, but the attention is slightly slack.
+Tác giả phân định rõ ba cấp độ xao động làm phân tán tâm trí:
+- *Xao động thô* (Coarse excitation): Sự chú ý hoàn toàn tách rời khỏi đối tượng thiền định.
+- *Xao động trung bình* (Medium excitation): Những suy nghĩ tự phát chiếm lĩnh trung tâm của sự chú ý, trong khi đối tượng thiền định bị đẩy dạt ra vùng ngoại vi.
+- *Xao động nhỏ* (Subtle excitation): Đối tượng thiền định vẫn giữ vị trí trung tâm của sự chú ý, nhưng những suy nghĩ tự phát bắt đầu lởn vởn xuất hiện ở vùng rìa.
 
-## NOTES ● ● ●
+---
+
+### BẢNG 2: ĐẶC TÍNH TÂM THỨC VÀ HÌNH ẢNH ẨN DỤ THEO 9 GIAI ĐOẠN
+
+Bảng đối chiếu thứ hai mô tả sự chuyển biến nội tâm, dạng thức vận hành của tâm và hình thái của dòng suy nghĩ qua từng giai đoạn:
+
+| Giai đoạn | Mất cân bằng chú ý | Dạng vận hành tâm thức | Chất lượng trải nghiệm | Hình thái của dòng suy nghĩ tự phát |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | *Xao động thô* | Nỗ lực tập trung (Focused) | Biến động / Chuyển động (Movement) | Dòng suy nghĩ tự phát cuồn cuộn như thác nước đổ. |
+| 2 | *Xao động thô* | Nỗ lực tập trung (Focused) | Biến động / Chuyển động (Movement) | Dòng suy nghĩ tự phát cuồn cuộn như thác nước đổ. |
+| 3 | *Xao động thô* | Bị gián đoạn (Interrupted) | Biến động / Chuyển động (Movement) | Dòng suy nghĩ tự phát cuồn cuộn như thác nước đổ. |
+| 4 | *Chìm mờ thô* và *xao động trung bình* | Bị gián đoạn (Interrupted) | Thành tựu (Achievement) | Dòng suy nghĩ tự phát như con sông chảy xiết qua khe núi hẻm. |
+| 5 | *Chìm mờ trung bình* và *xao động trung bình* | Bị gián đoạn (Interrupted) | Thành tựu (Achievement) | Dòng suy nghĩ tự phát như con sông chảy xiết qua khe núi hẻm. |
+| 6 | *Chìm mờ trung bình* và *xao động nhỏ* | Bị gián đoạn (Interrupted) | Thành tựu (Achievement) | Dòng suy nghĩ tự phát như dòng sông êm đềm lững lờ trôi qua thung lũng. |
+| 7 | *Chìm mờ nhỏ* và *xao động nhỏ* | Bị gián đoạn (Interrupted) | Thuần thục (Familiarity) | Dòng suy nghĩ tự phát như dòng sông êm đềm lững lờ trôi qua thung lũng. |
+| 8 | Còn xung lực tiềm ẩn của xao động và chìm mờ nhỏ | Không gián đoạn (Uninterrupted) | Tĩnh lặng (Stillness) | Tâm suy tưởng khái niệm phẳng lặng như đại dương không một gợn sóng. |
+| 9 | Nguyên nhân gốc rễ của những mất cân bằng vẫn còn ở dạng tiềm ẩn | Không cần gắng sức (Effortless) | Hoàn hảo (Perfection) | Tâm suy tưởng khái niệm bất động, vững chãi như núi Tu Di – chúa tể các ngọn núi. |
+
+Ghi chú:
+* Nỗ lực tập trung/ Gom tụ (Focused - Giai đoạn 1 & 2): Chưa hề có dòng chảy chú ý ổn định[2]. Người thiền phải liên tục dùng sức để "gom" tâm trí đang phân tán về lại đối tượng.
+* Bị gián đoạn (Interrupted - Giai đoạn 3 đến 7): Đã thiết lập được dòng chảy chú ý (phần lớn thời gian tâm trụ vững trên đối tượng), nhưng dòng chảy này vẫn thỉnh thoảng bị gián đoạn bởi các cấp độ xao động hay chìm mờ.
+* Không gián đoạn (Uninterrupted - Giai đoạn 8): Ở Giai đoạn 8 (*chú ý nhất điểm* \- single-pointed attention: định kéo dài, duy trì mà không có bất kỳ sự xao động hay chùng xuống nào), tác giả khẳng định: "Lần đầu tiên, dòng chảy chú ý diễn ra mà không có bất kỳ sự gián đoạn nào bởi chìm mờ hay xao động" (For the first time, the flow of attention proceeds without any interruptions by laxity or excitation). Trạng thái *định* (samadhi - trạng thái tâm an trụ vững chắc) duy trì liên tục kéo dài ít nhất 3 giờ.
+* Không cần gắng sức (Effortless - Giai đoạn 9): Ở Giai đoạn 9 (*cân bằng chú ý* \- attentional balance: định không tì vết kéo dài, được duy trì mà không cần gắng sức), dòng chảy không gián đoạn ấy diễn ra hoàn toàn tự nhiên suốt từ 4 giờ trở lên mà không cần bất kỳ sự nỗ lực nào[1].
+
+---
+
+### CÁC CẤP ĐỘ CỦA CHÌM MỜ (LAXITY)
+
+Trái ngược với xao động là sự chùng xuống, mờ tối của tâm thức:
+- *Chìm mờ thô* (Coarse laxity): Phần lớn sự chú ý tách rời khỏi đối tượng do không đủ độ rõ nét.
+- *Chìm mờ trung bình* (Medium laxity): Đối tượng vẫn hiện diện trong tâm, nhưng không còn nhiều độ rõ nét.
+- *Chìm mờ tinh tế* (Subtle laxity): Đối tượng hiện ra rõ nét, nhưng sự chú ý hơi bị lơi lỏng, thiếu sự tỉnh thức sắc bén.
+
+---
+
+## GIẢI THÍCH DỄ HIỂU TOÀN BỘ TIẾN TRÌNH
+
+Để hình dung dễ dàng toàn bộ tiến trình này, bạn có thể xem việc rèn luyện tâm như quá trình thuần phục một dòng nước chảy:
+
+1. Khởi đầu hỗn loạn (Giai đoạn 1 - 3): Ở ba bước đầu, tâm thức giống hệt một thác nước dữ dội đổ từ vách đá. Khi mới ngồi thiền, ta thường ngỡ ngàng nhận ra tâm mình chưa từng yên ổn một giây nào. Người mới tập sẽ liên tục bị cuốn phăng đi bởi *xao động thô*. Đến giai đoạn 3, nhờ rèn luyện sức mạnh của *niệm*, bạn đã bắt đầu kéo tâm về nhanh hơn và giữ tâm trên đối tượng phần lớn thời gian.
+2. Bắt đầu kiểm soát (Giai đoạn 4 - 5): Thác nước dữ dội nay đã gom lại thành dòng sông chảy xiết qua khe núi hẻm. Bạn không còn quên bẵng đối tượng nữa. Tuy nhiên, một hiểm họa mới xuất hiện: khi tâm bớt lăng xăng, nó rất dễ rơi vào *chìm mờ thô* hoặc *chìm mờ trung bình*—một trạng thái lơ mơ, mờ ảo, dễ bị nhầm là an tịnh. Lúc này, bạn cần đánh thức năng lực *tự quan sát bên trong* để vừa giữ tâm không trôi theo suy nghĩ, vừa giữ cho tâm không chìm vào giấc ngủ.
+3. Lắng dịu và thảnh thơi (Giai đoạn 6 - 7): Dòng sông chảy xiết nay mở rộng ra, trở thành dòng sông êm đềm lững lờ trôi qua thung lũng. Bạn không còn phải gồng mình vật lộn với tâm. Nhờ *nhiệt tâm* và niềm vui thực sự trong việc thiền định, các suy nghĩ tự phát lướt qua như những cánh bướm mà không đủ sức làm chao đảo tâm bạn.
+4. Đỉnh cao an định (Giai đoạn 8 - 9): 
+   - Ở giai đoạn 8, tâm giống như đại dương mênh mông phẳng lặng không một gợn sóng; dòng chú ý chảy liên tục suốt nhiều giờ chỉ cần một chút định hướng lúc đầu.
+   - Đến giai đoạn 9, tâm đạt tới sự vững chãi tuyệt đối như núi Tu Di. Bạn trượt vào trạng thái cân bằng định tĩnh hoàn toàn tự nhiên, không tốn chút sức lực nào. Đây chính là bước đệm trực tiếp để bừng nở trạng thái *thiền Shamatha* hoàn chỉnh.
+
+
+## NOTES
 
 - 1 William James, *The Principles of Psychology* (New York: Dover Publications, 1890/1958), II: 322.
 - 2 James, *Talks to Teachers: On Psychology, and to Students on Some of Life's Ideals*. (New York: W. W. Norton, 1899/1958), p. 84.
@@ -170,7 +210,7 @@
 - 121 William James, *The Principles of Psychology*, I: 185.
 - 122 Aristotle, *Nicomachean Ethics*, Terence Irwin, trans. (Indianapolis: Hackett, 1985), 1098a16.
 
-## BIBLIOGRAPHY ● ● ●
+## BIBLIOGRAPHY
 
 - Aristotle. *Nicomachean Ethics*. Translated by Terence Irwin. Indianapolis: Hackett Publication, 1985.
 - Augustine. *Letters 100–155 (Epistolae)*. Translated by Roland Teske. Hyde Park NY: New City Press, 2003.
@@ -1032,7 +1072,7 @@ worldview, European dualistic and non-dualistic, 103
 
 yogi, 70
 
-## **ABOUT WISDOM PUBLICATIONS ● ● ●**
+## ABOUT WISDOM PUBLICATIONS
 
 Wisdom Publications, a nonprofit publisher, is dedicated to making available authentic Buddhist works for the benefit of all. We publish translations of the sutras and tantras, commentaries and teachings of past and contemporary Buddhist masters, and original works by the world's leading Buddhist scholars. We publish our titles with the appreciation of Buddhism as a living philosophy and with the special commitment to preserve and transmit important works from all the major Buddhist traditions.
 
@@ -1110,7 +1150,7 @@ Illustration: Book cover of Tibetan Buddhism from the Ground Up by B. Alan Walla
 
 ### Tibetan Buddhism from the Ground Up
 
-**A Practical Approach for Modern Life**
+A Practical Approach for Modern Life
 
 B. Alan Wallace
 
@@ -1133,9 +1173,9 @@ Artwork: Commentary on Gyatnid Rinpoche on Padmasambhava's Teachings on the Six 
 
 ### Natural Liberation
 
-**Padmasambhava's Teachings**
+Padmasambhava's Teachings
 
-**on the Six Bardos**
+on the Six Bardos
 
 Padmasambhava
 

@@ -1,4 +1,4 @@
-# STAGE 2: CONTINUOUS ATTENTION ● ● ●
+# STAGE 2: CONTINUOUS ATTENTION
 
 For most people setting out on the path of attentional development, the problem that overwhelms them is *excitation*. There are many reasons the mind becomes agitated and distracted. Anger and fear certainly have this influence, and simply living in a noisy, hectic environment can easily destabilize the mind. But most commonly, the coherence and continuity of attention is undermined by craving, or misguided desires.
 

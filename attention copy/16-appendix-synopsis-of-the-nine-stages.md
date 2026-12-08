@@ -1,4 +1,4 @@
-# **APPENDIX:** **SYNOPSIS OF THE NINE STAGES** ● ● ●
+# **APPENDIX:** **SYNOPSIS OF THE NINE STAGES**
 
 |   | Step                     | What is achieved                                             | The power by which that is achieved | What problems persist                                    |
 |---|--------------------------|--------------------------------------------------------------|-------------------------------------|----------------------------------------------------------|
@@ -36,7 +36,7 @@
 
 **Subtle laxity:** The object appears vividly, but the attention is slightly slack.
 
-## NOTES ● ● ●
+## NOTES
 
 - 1 William James, *The Principles of Psychology* (New York: Dover Publications, 1890/1958), II: 322.
 - 2 James, *Talks to Teachers: On Psychology, and to Students on Some of Life's Ideals*. (New York: W. W. Norton, 1899/1958), p. 84.
@@ -170,7 +170,7 @@
 - 121 William James, *The Principles of Psychology*, I: 185.
 - 122 Aristotle, *Nicomachean Ethics*, Terence Irwin, trans. (Indianapolis: Hackett, 1985), 1098a16.
 
-## BIBLIOGRAPHY ● ● ●
+## BIBLIOGRAPHY
 
 - Aristotle. *Nicomachean Ethics*. Translated by Terence Irwin. Indianapolis: Hackett Publication, 1985.
 - Augustine. *Letters 100–155 (Epistolae)*. Translated by Roland Teske. Hyde Park NY: New City Press, 2003.
@@ -1032,7 +1032,7 @@ worldview, European dualistic and non-dualistic, 103
 
 yogi, 70
 
-## **ABOUT WISDOM PUBLICATIONS ● ● ●**
+## **ABOUT WISDOM PUBLICATIONS**
 
 Wisdom Publications, a nonprofit publisher, is dedicated to making available authentic Buddhist works for the benefit of all. We publish translations of the sutras and tantras, commentaries and teachings of past and contemporary Buddhist masters, and original works by the world's leading Buddhist scholars. We publish our titles with the appreciation of Buddhism as a living philosophy and with the special commitment to preserve and transmit important works from all the major Buddhist traditions.
 

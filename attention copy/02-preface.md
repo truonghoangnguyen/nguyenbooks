@@ -1,4 +1,4 @@
-# PREFACE ● ● ●
+# PREFACE
 
 Since the late nineteenth century psychologists and neuroscientists have studied attention, but virtually all their research has focused on people with normal or impaired attention. Many studies have been conducted, for instance, on the attention spans of people watching a radar screen, flying a jet, or playing a musical instrument. These efforts have provided little insight into whether attention can be trained. Neither do they indicate whether attention developed with regard to one activity can be applied to another.
 

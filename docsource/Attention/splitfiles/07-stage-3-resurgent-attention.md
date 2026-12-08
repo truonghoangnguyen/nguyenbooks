@@ -1,4 +1,4 @@
-# STAGE 3: RESURGENT ATTENTION ● ● ●
+# STAGE 3: RESURGENT ATTENTION
 
 When you reach the third stage, *resurgent attention*, during each practice session your attention is fixed most of the time upon your meditative object. By now, you will have increased the duration of each session beyond the initial twenty-four minutes to perhaps twice that. As your attention gradually stabilizes, you may increase the duration of each session by increments of three minutes. At all times, though, value the *quality* of your meditation over the *quantity* of time spent in each session. If you sit for long periods but let your mind rove around unnoticed among distractions or fall into dullness, not only are you wasting your time, but also you are developing bad habits that will only get harder and harder to break.
 

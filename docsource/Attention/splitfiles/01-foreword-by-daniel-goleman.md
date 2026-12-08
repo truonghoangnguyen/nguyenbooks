@@ -1,4 +1,4 @@
-# FOREWORD BY DANIEL GOLEMAN ● ● ●
+# FOREWORD BY DANIEL GOLEMAN
 
 Every contemplative tradition has had its guidance manuals, the precious directions that seasoned practitioners pass on to future generations. Alan Wallace has done us all a great service, distilling centuries of practical wisdom on the path of *shamatha* into an accessible, ready-to-use format, a handbook for a profound inner journey.
 

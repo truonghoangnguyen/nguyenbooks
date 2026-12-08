@@ -1,4 +1,4 @@
-# STAGE 1: DIRECTED ATTENTION ● ● ●
+# STAGE 1: DIRECTED ATTENTION
 
 The first of the nine stages leading to the achievement of shamatha is called *directed attention*. The sign of having reached this stage is simply being able to place your mind on your chosen object of meditation for even a second or two. If you are trying to direct your attention to a difficult object, such as a complex visualization, this may take days or weeks to accomplish. But if your chosen object is your breathing, you may achieve this stage on your first attempt.
 

@@ -1,4 +1,4 @@
-# STAGE 8: SINGLE-POINTED ATTENTION ● ● ●
+# STAGE 8: SINGLE-POINTED ATTENTION
 
 By continuing in the sustained cultivation of shamatha, eventually you will achieve the eighth stage, known as *single-pointed attention*. You have now realized a high degree of unification of attention: wherever you direct it, your awareness is coherent and highly focused. From this point onward, you can flow with the momentum of the practice with little or no effort. You can now sustain a high level of *samadhi*, or highly focused attention, free of the imbalances of even the subtlest laxity and excitation for at least three hours or so. Only the slightest degree of effort at the beginning of each session is need to ward off these obstacles, and you continue in your practice motivated by the power of enthusiasm. For the first time, the flow of attention proceeds without any interruptions by laxity or excitation, and the overall quality of this state of samadhi is one of stillness. Whereas in the preceding stages, involuntary thoughts arose like a river slowly flowing through a valley, now the mind feels calm, like an ocean unmoved by waves.
 

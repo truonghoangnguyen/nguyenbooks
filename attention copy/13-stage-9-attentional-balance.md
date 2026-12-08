@@ -1,4 +1,4 @@
-# STAGE 9: ATTENTIONAL BALANCE ● ● ●
+# STAGE 9: ATTENTIONAL BALANCE
 
 With only the slightest exertion of effort, you proceed from the eighth attentional stage to the ninth, known as *attentional balance*. You are now able to maintain flawless samadhi, effortlessly and continuously for at least four hours. Due to the power of deep familiarization with this training, you can slip into meditative equipoise, free of even the subtlest traces of laxity and excitation, with no effort at all. This is not to say that your attention is irreversibly balanced. If for some reason you discontinue the practice, you will find that laxity and excitation erode your attentional equipoise. They have not been irreversibly eliminated. But if you maintain a contemplative lifestyle and keep your attention honed through regular practice, this wonderful degree of sanity can be yours for life.
 

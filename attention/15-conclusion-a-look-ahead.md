@@ -1,78 +1,125 @@
-# CONCLUSION: A LOOK AHEAD ● ● ●
+# KẾT LUẬN: HƯỚNG VỀ PHÍA TRƯỚC
 
-## MODERN SCIENCE AND THE POTENTIAL OF SHAMATHA
+## KHOA HỌC HIỆN ĐẠI VÀ TIỀM NĂNG CỦA THIỀN SHAMATHA
 
-The Buddhist "tree of knowledge" is grounded in the fertile soil of ethics, its root system is the mental balance achieved through the cultivation of focused attention, and its trunk is the wisdom achieved through the cultivation of contemplative insight. This is a radically different approach from modern science, which is considered to be value-free and driven by empirical data gathered with technological instruments and analyzed by mathematical reasoning. Physical science (including physics, chemistry, and biology) has provided us with knowledge about the external world, benefiting humanity with increased physical health and pleasures, while technologically tapping into the enormous potentials of matter and energy. Buddhist contemplative science, on the other hand, yields deep insights into the nature of consciousness, benefiting those who practice it with enhanced mental health and genuine happiness, while opening up the creative potentials of consciousness.
+"Cây tri thức" của Phật giáo cắm rễ trên mảnh đất màu mỡ của *đạo đức* (ethics); bộ rễ của nó là *sự cân bằng tâm trí* (mental balance) có được nhờ rèn luyện sự tập trung; còn thân cây là *minh triết* (wisdom) nảy sinh từ việc trau dồi *hiểu thấu qua chiêm nghiệm* (contemplative insight ). Đây là một cách tiếp cận khác hẳn so với khoa học hiện đại—vốn lấy nền tảng là *trung lập về giá trị* (value-free - không gắn với các phán xét đạo đức hay đánh giá chủ quan về tốt-xấu), vận hành dựa trên *dữ liệu thực nghiệm* (empirical data) đo đạc bằng các thiết bị công nghệ và phân tích qua *suy luận toán học* (mathematical reasoning - cách dùng logic và công thức toán học để phân tích và rút ra kết luận). *Khoa học vật lý* (bao gồm vật lý, hóa học và sinh học) đã mang đến cho chúng ta kiến thức về thế giới bên ngoài, giúp nhân loại khỏe mạnh hơn về thể chất và tận hưởng nhiều thú vui hơn, đồng thời dùng công nghệ để khai thác những tiềm năng khổng lồ của vật chất và năng lượng. Ngược lại, *khoa học chiêm nghiệm* (contemplative science - ngành nghiên cứu tâm trí một cách có hệ thống thông qua việc rèn luyện và quan sát trực tiếp từ bên trong) của Phật giáo lại mang đến những *trí tuệ* (insight - cái thấy thấu suốt, trực tiếp vào bản chất thực sự của sự vật) sâu sắc về bản chất của *ý thức* (consciousness). Nó giúp người thực hành nâng cao sức khỏe tinh thần và đạt được *hạnh phúc đích thực* (genuine happiness), đồng thời mở ra những tiềm năng sáng tạo của *ý thức*.
 
-Each approach has its own strengths and weaknesses, and together they may be seen as complementary, rather than incompatible. In particular, while great advances have been made in the cognitive sciences in terms of the precise, third-person observation of the behavioral and neural correlates of mental states and activities, Buddhist contemplative science excels in the first-person, direct observation of mental phenomena. With its threefold method of ethics, shamatha, and vipashyana, the Buddhist approach provides
+Mỗi cách tiếp cận đều có điểm mạnh và điểm yếu riêng; nếu đặt cạnh nhau, chúng bổ sung cho nhau chứ không hề loại trừ nhau. Cụ thể, trong khi *khoa học nhận thức* (cognitive sciences - lĩnh vực liên ngành nghiên cứu cách bộ não và tâm trí xử lý thông tin, tư duy và nhận thức) đã đạt được những bước tiến lớn nhờ *quan sát ở ngôi thứ ba* (third-person observation - quan sát đối tượng từ bên ngoài một cách khách quan) cực kỳ chính xác các *tương quan hành vi và thần kinh* (behavioral and neural correlates) của các trạng thái và hoạt động tinh thần, thì *khoa học chiêm nghiệm* Phật giáo lại đặc biệt xuất sắc trong việc *quan sát ở ngôi thứ nhất* (tự quan sát / first-person observation - tự mình trực tiếp trải nghiệm và quan sát những gì đang diễn ra ngay bên trong tâm trí mình) đối với các hiện tượng tinh thần. Nhờ phương pháp ba phần gồm *đạo đức*,  *Shamatha* (chỉ) và *Vipashyana* (quán), cách tiếp cận Phật giáo cung cấp những công cụ chặt chẽ để khảo sát nguồn gốc, bản chất và tiềm năng của *ý thức*—những khía cạnh mà phần lớn các cuộc nghiên cứu khoa học hiện đại vẫn chưa thể chạm tới.
 
-rigorous means to investigate the origins, nature, and potentials of consciousness, which have for the most part eluded scientific inquiry.
+Với sự chú ý được tinh luyện qua *Shamatha*, một người có thể đạt được nhiều dạng *nhận thức ngoại cảm* (extrasensory perception) và các *năng lực siêu nhiên* (paranormal abilities). Dù các bậc thầy Phật giáo cảnh báo rằng việc chạy theo *năng lực siêu nhiên* rất dễ làm người ta đi chệch khỏi nỗ lực cốt lõi là thanh lọc *tâm trí*, những năng lực này vẫn có thể trở thành công cụ hữu ích để giúp đỡ người khác nếu được sử dụng bằng *trí tuệ* và *lòng vị tha* (altruism). Về điều này, ngài Atisha nhận xét:
 
-With the refined attention shamatha helps to cultivate, one may attain various kinds of extrasensory perception and other paranormal abilities. While Buddhist masters caution that seeking paranormal abilities can easily sidetrack one from the central endeavor of purifying the mind, these abilities also can be put to good service for the benefit of others if they are used with wisdom and altruism. Atisha comments in this regard:
+> Cũng như loài chim đôi cánh chưa thành  
+> Không thể tung bay giữa bầu trời rộng,  
+> Người thiếu năng lực *nhận thức ngoại cảm*  
+> Chẳng thể vẹn toàn làm lợi chúng sinh.
+>
+> Công đức tích lũy chỉ trong một ngày  
+> Của người thành tựu *nhận thức ngoại cảm*  
+> Dẫu cả trăm kiếp vẫn chẳng sánh bằng  
+> Với người không có *nhận thức ngoại cảm*....
+>
+> Nếu chưa thành tựu được *Shamatha*  
+> *Nhận thức ngoại cảm* sẽ không hiển lộ.  
+> Bởi vậy hãy cứ bền bỉ chuyên cần  
+> Mà rèn luyện đến viên mãn *Shamatha*.[114]
 
-Just as a bird with undeveloped wings  
-Cannot fly in the sky,  
-Those without the power of extrasensory perception,  
-Cannot work for the good of living beings.
+Đức Ban Thiền Lạt Ma đệ nhất đã mô tả tầm quan trọng của *thiền Shamatha* đối với việc đạt được những năng lực ấy như sau:
 
-The merit gained in a single day  
-By someone with extrasensory perception  
-Cannot be gained even in a hundred lifetimes  
-By one without extrasensory perception....
+> Nhờ sự thực hành như vậy, bản chất của sự định tâm trở nên trong vắt và rất rõ ràng, không bị che khuất bởi bất cứ điều gì. Vì nó không được xác lập như bất kỳ thực thể có hình tướng nào, nên nó trống rỗng như hư không vậy. Hơn nữa, bất kể đối tượng tốt hay xấu nào của năm giác quan khởi lên, nó đều tiếp nhận một cách rõ ràng, sáng tỏ mọi sắc tướng, giống như những hình ảnh phản chiếu trong một tấm gương trong suốt. Bạn có cảm giác rằng nó không thể được nhận diện là cái này mà không phải cái kia. Dù *samadhi* như vậy có ổn định đến đâu, nếu nó không thấm nhuần niềm vui của sự khinh an về thân và tâm, thì đó chỉ là sự chú tâm nhất điểm của dục giới; trong khi *samadhi* được thấm nhuần như vậy được gọi là *shamatha*; và đó là nguồn gốc của nhiều phẩm chất, chẳng hạn như tri giác ngoại cảm và các năng lực siêu nhiên.[115]
 
-Without the achievement of shamatha  
-Extrasensory perception will not arise.  
-Therefore make repeated effort  
-To accomplish shamatha.[114]
+Các tài liệu Phật giáo thường liệt kê năm loại *nhận thức ngoại cảm* thuộc phạm vi thế gian:
 
-The First Panchen Lama described the significance of shamatha for the achievement of such abilities:
+1. *Thấu thị* (remote viewing / clairvoyance - khả năng nhìn thấy các sự vật hay sự việc ở xa hoặc bị che khuất vượt ngoài tầm mắt thường)
+2. *Thiên nhĩ thông* (clairaudience - khả năng nghe thấy những âm thanh vượt xa giới hạn của thính giác thông thường)
+3. *Tha tâm thông* (knowledge of others' minds - khả năng đọc và biết được suy nghĩ cũng như trạng thái bên trong tâm trí người khác)
+4. Các *năng lực siêu nhiên*, chẳng hạn như khả năng dùng *tâm trí* điều khiển bốn nguyên tố đất, nước, lửa và gió. Ví dụ như đi xuyên qua vật rắn, bước đi trên mặt nước, điều khiển lửa bằng *tâm trí*, bay lơ lửng, hay tự ý nhân bản và biến hóa các vật thể vật lý bằng *tâm trí*.
+5. *Túc mạng thông* (recollection of past lives - khả năng nhớ lại những kiếp sống trong quá khứ)
 
-Due to such practice, the nature of meditative equipoise is limpid and very clear, unobscured by anything. Since it is not established as any entity having form, it is vacuous like space, as it were. Moreover, whatever good and bad objects of the five senses arise, it clearly, luminously takes on any appearance, like the reflections in a limpid mirror. You have the sense that it cannot be recognized as being this and not being that. However stable
+Những khẳng định của Phật giáo về khả năng đạt tới những cấp độ phi thường của *sự chú ý bền bỉ có chủ đích* (sustained voluntary attention - khả năng chủ động giữ sự tập trung liên tục trong thời gian dài theo ý muốn) đang trực tiếp thách thức giới hạn hiểu biết hiện tại của khoa học về *tâm trí*. Nếu những *năng lực siêu nhiên* kể trên nghe như trò ảo thuật thuần túy đối với chúng ta—những người đã quá quen với các *chỉ tin vào vật chất khách quan* (thiên kiến duy vật / materialistic biases - xu hướng mặc định tin rằng chỉ có vật chất mới là thật và hoài nghi mọi thứ không đo lường được bằng vật chất) của khoa học hiện đại—thì hãy nhớ rằng chính những sản phẩm công nghệ ngày nay cũng trông y hệt phép màu đối với người dân ở các xã hội truyền thống chưa từng được học về khoa học. Chẳng có người Phật tử tỉnh táo nào lại yêu cầu các nhà khoa học chấp nhận tuyên bố của mình chỉ dựa trên niềm tin mù quáng—chính Đức Phật cũng từng khuyên các đệ tử đừng tin lời ngài chỉ vì uy quyền của ngài—nhưng việc gạt phăng chúng đi chỉ vì chúng trái ngược với niềm tin vào *chủ nghĩa duy vật khoa học* (scientific materialism - quan điểm triết học cho rằng thế giới vật chất là thực tại duy nhất và mọi hiện tượng, kể cả ý thức, chỉ là sản phẩm của vật chất) cũng mang tính *giáo điều* (dogmatic - bám chấp cứng nhắc vào một niềm tin hay nguyên tắc mà không chịu kiểm chứng hay lắng nghe bằng chứng trái ngược) chẳng kém.
 
-such samadhi may be, if it is not imbued with the joy of physical and mental pliancy, it is single-pointed attention of the desire realm, whereas samadhi that is so imbued is said to be shamatha; and that is the source of many qualities, such as extrasensory perception and paranormal abilities.[115]
+Đức Đạt Lai Lạt Ma từng nhận định về điều này: "Lập trường cơ bản chung của Phật giáo là không đúng đắn khi giữ một điều không nhất quán về logic. Đó là điều tối kỵ. Thế nhưng, điều còn tối kỵ hơn cả là bám giữ một quan điểm đi ngược lại kinh nghiệm trực tiếp."[116]
 
-Buddhist sources commonly list five mundane kinds of extrasensory perception:
+Việc phủ nhận một điều gì đó chỉ vì chưa tìm thấy "bằng chứng thực nghiệm đủ sức thuyết phục" cũng phi lý không kém. Rất có thể những bằng chứng ấy chỉ tạm thời nằm ngoài tầm với vì ta chưa chế tạo ra công cụ đo đạc phù hợp để phát hiện ra chúng. Một *tâm trí* cởi mở là yếu tố sống còn cho cả cuộc khảo sát của Phật giáo lẫn khoa học; và hơn thế nữa, điều tối quan trọng là phải xem xét kỹ lưỡng những vấn đề thách thức sâu sắc nhất các giả định đã ăn sâu trong đầu chúng ta. Nhà vật lý Richard Feynman đã nói về điểm này như sau:
 
-1. Remote viewing, or clairvoyance
-2. Clairaudience
-3. Knowledge of others' minds
-4. Paranormal abilities, such as the ability to mentally control the four elements of earth, water, fire, and air. Examples include moving through solid objects, walking on water, mental control of fire, flying, and mentally multiplying and transforming physical objects at will.
-5. Recollection of past lives
+> Một trong những cách làm khoa học dừng lại là chỉ làm thí nghiệm ở đúng vùng mà bạn đã biết sẵn quy luật. Nhưng các nhà thực nghiệm lại tìm kiếm miệt mài nhất, và dồn nhiều công sức nhất, ở chính những nơi có vẻ như có khả năng cao nhất giúp ta chứng minh được lý thuyết của mình là sai. Nói cách khác, chúng tôi luôn cố gắng chứng minh mình sai càng nhanh càng tốt, bởi chỉ bằng cách đó ta mới có thể tìm thấy sự tiến bộ.[117]
 
-Buddhist assertions regarding the possibilities of achieving extraordinary levels of sustained voluntary attention challenge the limits of current scientific understanding of the mind. If the paranormal abilities listed above look like sheer magic to us, who have grown accustomed to the materialistic biases of modern science, it is good to remember that the products of modern technology look just as much like magic to people from traditional societies where science has not been taught. No reasonable Buddhist would ask scientists to accept any of their claims merely on faith—the Buddha himself discouraged his followers from accepting his words simply on the basis of his authority—but it is equally dogmatic to dismiss them simply because they violate one's faith in scientific materialism.
+*(Ghi chú: với chúng tôi, thái độ đúng đắn phải là, không từ chối cũng không công nhận khi ta chưa có bằng chứng, nó thuộc vùng xám (không phải trắng/đen). Với Richard Feynman cách tiếp cận của ông ấy là tìm bằng chứng để thấy mình sai, khác hẳn với tìm bằng chứng để thấy mình đúng)*
 
-The Dalai Lama comments in this regard, "A general basic stance of Buddhism is that it is inappropriate to hold a view that is logically inconsistent. This is taboo. But even more taboo than holding a view that is logically inconsistent is holding a view that goes against direct experience."[116]
+## MỘT CUỘC ĐỜI Ý NGHĨA
 
-It is equally illegitimate to reject out of hand something simply because one has not yet found compelling empirical evidence for it. Such evidence may be temporarily inaccessible only because the appropriate instrument for detecting it has not yet been developed. An open mind is crucial to both Buddhist and scientific inquiry, and more than that, it is vital to examine carefully issues that deeply challenge our most deep-rooted assumptions. Physicist Richard Feynman comments on this point:
+Việc phát triển một sức khỏe tinh thần và *sự cân bằng tâm trí* vượt trội, thoát khỏi mọi chướng ngại, chính là cốt lõi để sống một cuộc đời ý nghĩa—điều này quan trọng hơn nhiều so với việc đạt được các *năng lực siêu nhiên*. Có ba yếu tố dường như đóng vai trò then chốt để hiện thực hóa một cuộc đời ý nghĩa: hành trình theo đuổi *hạnh phúc đích thực*, chân lý và *đức hạnh* (virtue).
 
-One of the ways of stopping science would be only to do experiments in the region where you know the law. But experimenters search most diligently, and with the greatest effort, in exactly those places where it seems most likely that we can prove our theories wrong. In other words, we are trying to prove ourselves wrong as quickly as possible, because only in that way can we find progress.[117]
+### Theo đuổi *hạnh phúc đích thực*
 
-## A MEANINGFUL LIFE
+Khi những nhà tư tưởng như Thánh Augustine, William James hay Đức Đạt Lai Lạt Ma nói rằng theo đuổi *hạnh phúc đích thực* chính là ý nghĩa của cuộc sống, rõ ràng họ đang nói về điều gì đó lớn lao hơn việc chỉ chạy theo những thú vui thoáng qua. Điều họ hướng tới sâu sắc hơn nhiều: đó là một dạng *sự cân bằng tâm trí* và sự vững vàng nội tại giúp ta bước qua mọi thăng trầm của cuộc đời. *Hạnh phúc đích thực*—dấu hiệu đặc trưng của *sự thăng hoa của con người* (human flourishing)—chính là biểu hiện tự nhiên của một *tâm trí* cân bằng và khỏe mạnh, hệt như cảm giác dễ chịu, khỏe khoắn về thể chất là dấu hiệu của một cơ thể khỏe mạnh vậy. Chúng ta đã quá quen với suy nghĩ rằng khổ đau là chuyện đương nhiên gắn liền với cuộc sống, rằng bản chất con người sinh ra vốn phải nếm trải sự bực dọc, trầm cảm, lo âu và khốn khổ. Đôi khi nỗi buồn mang một ý nghĩa nhất định—chẳng hạn khi ta phản ứng trước sự ra đi của người thân yêu hay chứng kiến đồng loại chịu đau khổ vì một thảm họa thiên nhiên. Và tiến hóa cũng trang bị cho chúng ta nỗi sợ như một chức năng hữu ích giúp phản ứng kịp thời trước hiểm nguy. Thế nhưng, trong rất nhiều trường hợp, ta lại phải gánh chịu một lượng khổ đau tinh thần dư thừa chẳng phục vụ mục đích tốt đẹp nào cả. Đó đơn giản chỉ là triệu chứng của một *tâm trí* đang mất cân bằng.
 
-The development of exceptional mental health and balance, free of all hindrances, is central to leading a meaningful life, which is far more significant than achieving paranormal abilities. Three elements appear to be crucial for the realization of a meaningful life: the pursuit of genuine happiness, truth, and virtue.
+Ta có thể đau khổ vì chạy theo những ham muốn gây hại cho sự an ổn của chính mình và người khác, ví như trong trường hợp của *chứng nghiện* (addiction). Và thật kiệt quệ biết bao khi ta không thể tập trung sự chú ý theo ý muốn—khi *tâm trí* cứ cưỡng bức rơi hết từ sự xao nhãng này sang sự xao nhãng khác, hoặc đơn giản là lịm dần vào trạng thái *đờ đẫn*. Đủ mọi khó khăn chắc chắn sẽ nảy sinh khi ta nhận thức sai lệch về thực tại: hoặc ta không nhận ra những điều đang bày ra rõ mồn một ngay trước mắt, hoặc ta nhầm lẫn thực tại với những sự phóng đại, tưởng tượng và ảo tưởng do chính mình vẽ ra. Ta cũng có thể rơi vào những giông bão không đáng có khi bị nhấn chìm bởi sự mất cân bằng cảm xúc, quay cuồng từ hy vọng thái quá sang sợ hãi, từ hưng phấn tột độ sang suy sụp. Triệu chứng chung của mọi dạng mất cân bằng tinh thần ấy chính là khổ đau. Cũng giống như cơ thể phát ra cảm giác đau đớn khi bị thương hay đổ bệnh, ta cảm thấy thống khổ trong lòng mỗi khi *tâm trí* bị rối loạn hay mất cân bằng.
 
-### The Pursuit of Genuine Happiness
+Một cuộc đời ý nghĩa được định hướng xoay quanh việc theo đuổi hạnh phúc đích thực bắt nguồn từ việc cân bằng tâm trí. Tâm trí càng khỏe mạnh, cảm giác an lạc nội tâm càng lớn. Và chìa khóa để đạt được những trạng thái sức khỏe tinh thần vượt trội là phát triển sự chú tâm tập trung. Ngài Tịch Thiên (Shantideva) đã nhấn mạnh tầm quan trọng của việc phát triển *shamatha*, cảnh báo rằng "một người có tâm trí tán loạn giống như đang sống giữa những chiếc răng nanh của phiền não." [118] Khi tâm trí chịu sự mất cân bằng về chú tâm, điều đó giống như hệ miễn dịch tâm lý của một người bị suy yếu, và do đó nó có thể dễ dàng bị áp đảo bởi đủ loại phiền não.
 
-When thinkers like Saint Augustine, William James, or the Dalai Lama comment that the pursuit of genuine happiness is the meaning of life, they are obviously referring to something more than the pursuit of mere pleasure. They have in mind something deeper, a type of mental balance and equilibrium that carries us through the vicissitudes of life. Genuine happiness, which is a characteristic of human flourishing, is a symptom of a balanced, healthy mind, just as a sense of physical well-being is a sign of a healthy body. We have grown all too accustomed to the notion that suffering is inherent in life, that it is simply human nature for us to experience frustration, depression,
+### Theo đuổi chân lý
 
-anxiety, and misery. It is meaningful at times to experience sadness, for example, in response to the loss of a loved one or to human suffering as a result of a natural catastrophe. And we have evolved in such a way that fear can serve a useful function in helping us respond to danger. But on many occasions we experience a surplus of mental suffering that serves no good purpose at all. It is just a symptom of an unbalanced mind.
+Dù có vô vàn loại kiến thức, nhưng thứ trung tâm nhất đối với một cuộc đời ý nghĩa lại là tri thức và sự thấu hiểu mang đến *hạnh phúc đích thực*. Theo Thánh Augustine, điều duy nhất chúng ta cần biết là câu trả lời cho câu hỏi: "Làm sao con người có thể hạnh phúc?"[119] Ông gọi niềm hạnh phúc này là "niềm vui do chân lý ban tặng", và với ông, chân lý duy nhất có thể mang lại niềm hạnh phúc ấy mang tính thiêng liêng. Trong lời cầu nguyện của Augustine—"Nguyện cho con thấu hiểu chính mình để có thể thấu hiểu Ngài"—ta nghe thấy tiếng vọng từ lời than thở của Socrates: "Tôi vẫn chưa làm được điều mà dòng chữ khắc ở đền Delphi truyền dạy, đó là hiểu chính mình; và với tôi, thật nực cười nếu cứ đi tìm hiểu những chuyện khác trước khi hiểu nổi điều đó."[120]
 
-We may suffer due to following after desires that are detrimental to our own and others' well-being, as in the case of addiction. And it is debilitating to be unable to focus our attention at will, when the mind compulsively falls into one distraction after another, or simply fades into dullness. Difficulties of all kinds are bound to arise when we err in our perception of reality, either by failing to perceive things that clearly present themselves to us, or by confusing reality with our own projections and fantasies. And we may experience unnecessary turmoil by becoming overwhelmed with emotional imbalances, gyrating from excessive hope to fear, from elation to depression. The common symptom of all such mental imbalances is suffering. Just as we feel pain in the body when it is injured or ill, so do we experience mental distress when our minds are afflicted or unbalanced.
+Có rất nhiều chân lý đang chờ ta khám phá, rất nhiều tri thức đáng để tiếp thu, nhưng còn điều gì quan trọng và gắn bó trực tiếp với hành trình tìm kiếm *hạnh phúc đích thực* hơn là *trí tuệ* soi thấu bản chất của chính mình và mối liên hệ giữa ta với thế giới xung quanh? Trọng tâm của cuộc tìm kiếm này chính là hành trình khám phá *tâm trí* của chính mình. Dù các nghiên cứu về hành vi và *khoa học thần kinh* (neuroscience) có thể cho ta biết gián tiếp rất nhiều điều về những tiến trình tinh thần cụ thể, nhưng để nghiên cứu *tâm trí*, William James tuyên bố rằng *tự quan sát bên trong* (introspection) mới là thứ ta phải dựa vào đầu tiên, quan trọng nhất và luôn luôn là như vậy.[121] Quan điểm này cũng được các nhà chiêm nghiệm trên khắp thế giới đồng tình, và để tiến hành cuộc thám hiểm bằng *tự quan sát bên trong* vào những tầng sâu thẳm của *tâm trí* con người, sự chú ý tập trung là điều không thể thiếu.
 
-A meaningful life is oriented around the pursuit of genuine happiness that results from balancing the mind. The healthier the mind, the greater the sense of inner well-being. And a key to achieving exceptional states of mental health is the development of focused attention. Shantideva emphasized the importance of developing shamatha, cautioning that "a person whose mind is distracted lives between the fangs of mental afflictions."[118] When the mind is subject to attentional imbalances, it is as if one's psychological immune system is impaired, and so it can easily be overwhelmed by all kinds of mental afflictions.
+### Theo đuổi *đức hạnh*
 
-#### **The Pursuit of Truth**
+Aristotle đánh *hạnh phúc đích thực* sáng ngang với "điều thiện của con người", khẳng định rằng điều thiện ấy "được bộc lộ qua hoạt động của linh hồn phù hợp với đức hạnh; và nếu có nhiều hơn một đức hạnh, thì đó phải là hoạt động phù hợp với đức hạnh tốt nhất và hoàn thiện nhất."[122] Việc xác định đâu là những *đức hạnh* của con người, và đâu là những phẩm chất tốt đẹp, trọn vẹn nhất tùy thuộc vào mỗi chúng ta, dựa trên hệ thống niềm tin và giá trị của riêng mình. Một cuộc đời ý nghĩa là cuộc đời tập trung vun bồi những *đức hạnh* mà ta trân quý trong đời sống con người. Một cuộc đời như vậy tất yếu sẽ tận tụy với việc vượt qua những đặc tính tâm lý và khuynh hướng hành vi đối nghịch với *đức hạnh* ấy; và để nuôi dưỡng *đức hạnh* cũng như loại bỏ *thói xấu* (vices - những khuynh hướng tâm lý và hành vi tiêu cực, gây hại, trái ngược với đức hạnh), khả năng tập trung *tâm trí* đóng vai trò tối quan trọng.
 
-Though there are many kinds of knowledge, the most central to a meaningful life is knowledge and understanding that yield genuine happiness. According to Saint Augustine, the only thing we need to know is the answer to the question, "How can man be happy?"[119] This happiness he called "a truth-given joy," and for him, the only truth that can provide such happiness
+Cho cả ba yếu tố của một cuộc đời ý nghĩa này—hành trình theo đuổi *hạnh phúc đích thực*, chân lý và *đức hạnh*—đều cần đến *sự cân bằng tâm trí*. Khi bạn bước đi trên con đường *thiền Shamatha*, hướng sự chú ý tập trung cao độ vào chính bản chất của *ý thức*, bạn có thể khám phá ra từng hành trình theo đuổi này gắn bó sâu sắc với nhau đến nhường nào. Có những chiều sâu của *hạnh phúc đích thực* mà ta chỉ có thể thấu cảm thông qua hành trình tự khám phá bản thân; có những chân lý mà ta chỉ có thể biết bằng trải nghiệm thực tế trong khuôn khổ một đời sống có *đức hạnh*; và có những *đức hạnh* chỉ có thể nảy sinh như kết quả của việc đạt được *trí tuệ* trực tiếp nhìn thấu bản chất của thực tại. Trong một thế giới mà việc theo đuổi hạnh phúc, chân lý và *đức hạnh* thường có vẻ tách rời, thậm chí mâu thuẫn với nhau, con đường tích hợp này có thể giúp hợp nhất các di sản *minh triết* cổ xưa và hiện đại của cả phương Đông lẫn phương Tây.
 
-is divine. In Augustine's prayer, "May I know myself that I may know Thee," we hear an echo of Socrates' lament, "I am still unable, as the Delphic inscription orders, to know myself; and it really seems to me ridiculous to look into other things before I have understood that."[120]
+---
 
-There are many truths awaiting our discovery, much knowledge to be acquired, but what can be more important and more relevant to the pursuit of genuine happiness than insight into our own nature and our relation to the world around us? Central to this pursuit is the exploration of our own minds. While behavioral and neuroscientific research can indirectly tell us much about specific mental processes, for the study of the mind, William James declared that introspection is what we have to rely on first, foremost, and always.[121] This view has been expressed by contemplatives throughout the world, and for the introspective exploration of the depths of the human mind, focused attention is indispensable.
+### Bảng từ vựng sử dụng trong phiên dịch này
 
-#### **The Pursuit of Virtue**
-
-Aristotle equated genuine happiness with the "human good," declaring that it "comes to be disclosed as a being-at-work of the soul in accordance with virtue, and if the virtues are more than one, in accordance with the best and most complete virtue."[122] It is up to each of us, with our own belief systems and values, to identify what we regard as human virtues, and which ones are the best and most complete. A meaningful life is one that is focused on the cultivation of those virtues that we value in human life. Such a life will naturally be dedicated to overcoming mental traits and behavioral tendencies that are antithetical to such virtue, and for cultivation of virtue and the elimination of vices, the ability to focus the mind is crucial.
-
-For all three of these elements of a meaningful life—the pursuit of genuine happiness, truth, and virtue—mental balance is needed. As you proceed on the path of shamatha, applying highly focused attention to the nature of consciousness itself, you may discover how deeply interrelated each of these pursuits are. There are dimensions of genuine happiness that can be fathomed only by means of self-discovery, there are truths that can be known experientially only within the context of a virtuous life, and there
-
-are virtues that may arise only as a result of gaining direct insight into the nature of reality. In a world in which the pursuits of happiness, truth, and virtue often appear unrelated or even at odds with each other, this integrated path may help unite the ancient and modern wisdom heritages of the East and the West.
+- đạo đức (ethics)
+- sự cân bằng tâm trí (mental balance)
+- minh triết (wisdom)
+- hiểu thấu qua chiêm nghiệm (contemplative insight)
+- trung lập về giá trị (value-free)
+- dữ liệu thực nghiệm (empirical data)
+- suy luận toán học (mathematical reasoning)
+- khoa học vật lý (physical science)
+- khoa học chiêm nghiệm (contemplative science)
+- trí tuệ (insight)
+- ý thức (consciousness)
+- hạnh phúc đích thực (genuine happiness)
+- khoa học nhận thức (cognitive sciences)
+- quan sát ở ngôi thứ ba (third-person observation)
+- tương quan hành vi và thần kinh (behavioral and neural correlates)
+- quan sát ở ngôi thứ nhất (first-person observation)
+- thiền Shamatha (shamatha)
+- thiền Vipashyana (vipashyana)
+- nhận thức ngoại cảm (extrasensory perception)
+- năng lực siêu nhiên (paranormal abilities)
+- tâm trí (mind)
+- lòng vị tha (altruism)
+- trạng thái quân bình thiền định (meditative equipoise)
+- tính rực sáng (luminosity)
+- định (samadhi)
+- sự mềm dẻo của thân và tâm (physical and mental pliancy)
+- chú ý nhất điểm (single-pointed attention)
+- dục giới (desire realm)
+- thấu thị (remote viewing / clairvoyance)
+- thiên nhĩ thông (clairaudience)
+- tha tâm thông (knowledge of others' minds)
+- túc mạng thông (recollection of past lives)
+- sự chú ý bền bỉ có chủ đích (sustained voluntary attention)
+- chỉ tin vào vật chất khách quan (materialistic biases)
+- chủ nghĩa duy vật khoa học (scientific materialism)
+- giáo điều (dogmatic)
+- kinh nghiệm trực tiếp (direct experience)
+- bằng chứng thực nghiệm (empirical evidence)
+- đức hạnh (virtue)
+- sự thăng hoa của con người (human flourishing)
+- chứng nghiện (addiction)
+- đờ đẫn (dullness)
+- sự phóng chiếu (projections)
+- sự mất cân bằng cảm xúc (emotional imbalances)
+- bất an (mental afflictions)
+- mất cân bằng chú ý (attentional imbalances)
+- hệ miễn dịch tâm lý (psychological immune system)
+- khoa học thần kinh (neuroscience)
+- tự quan sát bên trong (introspection)
+- thói xấu (vices)

@@ -130,7 +130,7 @@ Printed in the United States of America.
 
 This book was produced with environmental mindfulness. We have elected to print this title on 30% PCW recycled paper. As a result, we have saved the following resources: 12 trees, 8 million BTUs of energy, 1,072 lbs. of greenhouse gases, 4,448 gallons of water, and 571 lbs. of solid waste. For more information, please visit our website, [www.wisdompubs.org](http://www.wisdompubs.org). This paper is also FSC certified. For more information, please visit [www.fscus.org](http://www.fscus.org).
 
-# CONTENTS ● ● ●
+# CONTENTS
 
 |                            |    |
 |----------------------------|----|
@@ -178,7 +178,7 @@ This book was produced with environmental mindfulness. We have elected to print 
 | Bibliography                                    | 185 |
 | Index                                           | 191 |
 
-# FOREWORD BY DANIEL GOLEMAN ● ● ●
+# FOREWORD BY DANIEL GOLEMAN
 
 Every contemplative tradition has had its guidance manuals, the precious directions that seasoned practitioners pass on to future generations. Alan Wallace has done us all a great service, distilling centuries of practical wisdom on the path of *shamatha* into an accessible, ready-to-use format, a handbook for a profound inner journey.
 
@@ -200,7 +200,7 @@ As with any contemplative tradition, there is a hidden, but essential, element f
 
 Yet any of us, as Alan points out, can benefit from improving our powers of concentration. There is a spectrum here, from those with outright attention deficits, to those blessed by a naturally keen focus, to advanced meditation practitioners. No matter where we find ourselves on this spectrum, *The Attention Revolution* offers practical steps for taking us to the next level, and reaping its rewards.
 
-# PREFACE ● ● ●
+# PREFACE
 
 Since the late nineteenth century psychologists and neuroscientists have studied attention, but virtually all their research has focused on people with normal or impaired attention. Many studies have been conducted, for instance, on the attention spans of people watching a radar screen, flying a jet, or playing a musical instrument. These efforts have provided little insight into whether attention can be trained. Neither do they indicate whether attention developed with regard to one activity can be applied to another.
 
@@ -248,7 +248,7 @@ B. Alan Wallace
 
 The Publisher gratefully acknowledges the generous help of the Hershey Family Foundation in sponsoring the publication of this book.
 
-# INTRODUCTION ● ● ●
+# INTRODUCTION
 
 Few things affect our lives more than our faculty of attention. If we can't focus our attention—due to either agitation or dullness—we can't do anything well. We can't study, listen, converse with others, work, play, or even sleep well when our attention is impaired. And for many of us, our attention is impaired much of the time.
 
@@ -355,7 +355,7 @@ Let's now begin working on the first stage, using the technique of mindfulness o
 
 
 
-# STAGE 1: DIRECTED ATTENTION ● ● ●
+# STAGE 1: DIRECTED ATTENTION
 
 The first of the nine stages leading to the achievement of shamatha is called *directed attention*. The sign of having reached this stage is simply being able to place your mind on your chosen object of meditation for even a second or two. If you are trying to direct your attention to a difficult object, such as a complex visualization, this may take days or weeks to accomplish. But if your chosen object is your breathing, you may achieve this stage on your first attempt.
 
@@ -512,7 +512,7 @@ Just as you seek happiness for yourself, so do all the people in your neighborho
 
 
 
-# STAGE 2: CONTINUOUS ATTENTION ● ● ●
+# STAGE 2: CONTINUOUS ATTENTION
 
 For most people setting out on the path of attentional development, the problem that overwhelms them is *excitation*. There are many reasons the mind becomes agitated and distracted. Anger and fear certainly have this influence, and simply living in a noisy, hectic environment can easily destabilize the mind. But most commonly, the coherence and continuity of attention is undermined by craving, or misguided desires.
 
@@ -632,7 +632,7 @@ clear vision of the path to freedom from suffering," and imagine this person fre
 
 Now let the scope of your awareness rove through the world, attending to those who suffer, whether from hunger and thirst, from poverty or the miseries of war, from social injustice or the imbalances and afflictions of their own minds. We are all deserving of compassion, especially when we act out of delusion, harming ourselves and others. Let your heart embrace the world with the aspiration, "May we all be free of suffering and its true causes. May we all help ease each others' pain."[18]
 
-# STAGE 3: RESURGENT ATTENTION ● ● ●
+# STAGE 3: RESURGENT ATTENTION
 
 When you reach the third stage, *resurgent attention*, during each practice session your attention is fixed most of the time upon your meditative object. By now, you will have increased the duration of each session beyond the initial twenty-four minutes to perhaps twice that. As your attention gradually stabilizes, you may increase the duration of each session by increments of three minutes. At all times, though, value the *quality* of your meditation over the *quantity* of time spent in each session. If you sit for long periods but let your mind rove around unnoticed among distractions or fall into dullness, not only are you wasting your time, but also you are developing bad habits that will only get harder and harder to break.
 
@@ -781,7 +781,7 @@ Now direct awareness to your own life. Empathetic joy in our own virtues is impo
 
 Some practices are difficult, but the practice of empathetic joy is easy. Throughout the course of the day, when you see or hear about someone's virtue or good fortune, empathetically take joy in it. This will raise your own spirits and help you climb out of emotional sinkholes of depression and low self-esteem.
 
-# STAGE 4: CLOSE ATTENTION ● ● ●
+# STAGE 4: CLOSE ATTENTION
 
 By maintaining continuity of this training in a retreat setting, you will eventually achieve the fourth of the nine stages of attentional development, called *close attention*. At this point, due to the power of enhanced mindfulness, you no longer completely forget your chosen object, the tactile sensations of the breath at the nostrils. You may have experienced glimpses of this level of attentional stability intermittently before actually achieving this stage, but now it has become normal. Each of your sessions may now last an hour or longer, and throughout this time, your attention cannot be involuntarily drawn entirely away from the object. You are now free of coarse excitation. It's as if the attention has acquired a kind of gravity such that it can't be easily buffeted by gusts of involuntary thoughts and sensory distractions.
 
@@ -917,7 +917,7 @@ Before you bring this session to a close, rest for a moment without bringing any
 
 
 
-# STAGE 5: TAMED ATTENTION ● ● ●
+# STAGE 5: TAMED ATTENTION
 
 Through the skillful, sustained practice of settling the mind in its natural state, eventually you will achieve the fifth attentional stage, called *tamed attention*. At this point, you find that you can take satisfaction in your practice, even though there is still some resistance to it. You have progressed well on this path, and the results of your efforts are apparent to you. Involuntary thoughts continue to arise, but instead of their tumultuous outpouring like a cascading waterfall, they now flow like a river moving smoothly through a gorge.
 
@@ -1097,7 +1097,7 @@ Before you bring this meditation to a close, you may open your awareness in all 
 
 
 
-# STAGE 6: PACIFIED ATTENTION ● ● ●
+# STAGE 6: PACIFIED ATTENTION
 
 As you continue in the full-time practice of shamatha, after some thousands of hours of rigorous training, you will reach the sixth attentional stage, known as *pacified attention*. This is achieved by the power of introspection, and by now you no longer experience resistance to the training. You must still be on guard against the occurrence of medium laxity, in which you are aware of the object of mindfulness, but it is not very vivid. In addition, you are now prone to and need to be able to detect subtle excitation, in which the meditative object remains at the center of attention, but involuntary thoughts emerge at the periphery. Returning to our earlier metaphor of listening to the radio, this is like being tuned to the desired station but faintly hearing another station, or simply static, at the same time. The quality of attention you are seeking here is like a clear channel, unsullied with extraneous noise.
 
@@ -1275,7 +1275,7 @@ that we are dreaming. Adopt such a critical stance at all times, questioning the
 
 Throughout the course of the day, recall that tonight you will sleep and dream, and repeatedly arouse the strong resolution, “Tonight when I’m dreaming, I will recognize the dream state for what it is.” The stability and vividness of attention that you have cultivated in your shamatha practice, together with the exercise of prospective memory, should serve you well now and bring clarity to all your experiences, both waking and dreaming.
 
-# STAGE 7: FULLY PACIFIED ATTENTION ● ● ●
+# STAGE 7: FULLY PACIFIED ATTENTION
 
 Once you have met the challenges of the first six stages of attentional development, you ascend to the seventh, which is called *fully pacified attention*. Asanga succinctly characterizes this stage of development with the statement, "Attachment, melancholy, and so on are pacified as they arise."[64] Such experiences may continue to occur from time to time, but they have lost their power to disturb the equilibrium of your mind. Involuntary thoughts continue to course through the mind like a river slowly flowing through a valley, but as your mind settles more and more deeply in its natural state, there is nothing for them to attach to. In the absence of grasping, you are not attached to them, and they have no power in themselves to afflict you.
 
@@ -1369,7 +1369,7 @@ Another very effective way to become proficient in lucid dreaming is to wake up 
 
 
 
-# STAGE 8: SINGLE-POINTED ATTENTION ● ● ●
+# STAGE 8: SINGLE-POINTED ATTENTION
 
 By continuing in the sustained cultivation of shamatha, eventually you will achieve the eighth stage, known as *single-pointed attention*. You have now realized a high degree of unification of attention: wherever you direct it, your awareness is coherent and highly focused. From this point onward, you can flow with the momentum of the practice with little or no effort. You can now sustain a high level of *samadhi*, or highly focused attention, free of the imbalances of even the subtlest laxity and excitation for at least three hours or so. Only the slightest degree of effort at the beginning of each session is need to ward off these obstacles, and you continue in your practice motivated by the power of enthusiasm. For the first time, the flow of attention proceeds without any interruptions by laxity or excitation, and the overall quality of this state of samadhi is one of stillness. Whereas in the preceding stages, involuntary thoughts arose like a river slowly flowing through a valley, now the mind feels calm, like an ocean unmoved by waves.
 
@@ -1459,7 +1459,7 @@ It is like this: all phenomena do not [inherently] existent, but they appear to 
 
 Whenever you experience anything as existing independently of your conceptual framework, recognize its dreamlike nature, and in this way you can begin to become lucid during the waking state.
 
-# STAGE 9: ATTENTIONAL BALANCE ● ● ●
+# STAGE 9: ATTENTIONAL BALANCE
 
 With only the slightest exertion of effort, you proceed from the eighth attentional stage to the ninth, known as *attentional balance*. You are now able to maintain flawless samadhi, effortlessly and continuously for at least four hours. Due to the power of deep familiarization with this training, you can slip into meditative equipoise, free of even the subtlest traces of laxity and excitation, with no effort at all. This is not to say that your attention is irreversibly balanced. If for some reason you discontinue the practice, you will find that laxity and excitation erode your attentional equipoise. They have not been irreversibly eliminated. But if you maintain a contemplative lifestyle and keep your attention honed through regular practice, this wonderful degree of sanity can be yours for life.
 
@@ -1553,7 +1553,7 @@ lucid—clearly aware of the nature of our existence—while in the waking state
 
 
 
-# STAGE 10: SHAMATHA ● ● ●
+# STAGE 10: SHAMATHA
 
 Following the realization of the ninth stage of attentional balance, after months or years of continuous, full-time practice, you are primed to achieve shamatha. The nine preceding stages entail many incremental changes, but the actual accomplishment of shamatha involves a radical transition in your body and mind. You will be like a butterfly emerging from its cocoon. This shift is characterized by specific experiences that take place within a discrete, relatively brief period of time.
 
@@ -1655,7 +1655,7 @@ The question of what degree of concentration is needed to liberate the mind irre
 
 
 
-# CONCLUSION: A LOOK AHEAD ● ● ●
+# CONCLUSION: A LOOK AHEAD
 
 ## MODERN SCIENCE AND THE POTENTIAL OF SHAMATHA
 
@@ -1734,7 +1734,7 @@ For all three of these elements of a meaningful life—the pursuit of genuine ha
 
 are virtues that may arise only as a result of gaining direct insight into the nature of reality. In a world in which the pursuits of happiness, truth, and virtue often appear unrelated or even at odds with each other, this integrated path may help unite the ancient and modern wisdom heritages of the East and the West.
 
-# **APPENDIX:** **SYNOPSIS OF THE NINE STAGES** ● ● ●
+# **APPENDIX:** **SYNOPSIS OF THE NINE STAGES**
 
 |   | Step                     | What is achieved                                             | The power by which that is achieved | What problems persist                                    |
 |---|--------------------------|--------------------------------------------------------------|-------------------------------------|----------------------------------------------------------|
@@ -1774,7 +1774,7 @@ are virtues that may arise only as a result of gaining direct insight into the n
 
 
 
-## NOTES ● ● ●
+## NOTES
 
 - 1 William James, *The Principles of Psychology* (New York: Dover Publications, 1890/1958), II: 322.
 - 2 James, *Talks to Teachers: On Psychology, and to Students on Some of Life's Ideals*. (New York: W. W. Norton, 1899/1958), p. 84.
@@ -1910,7 +1910,7 @@ are virtues that may arise only as a result of gaining direct insight into the n
 
 
 
-## BIBLIOGRAPHY ● ● ●
+## BIBLIOGRAPHY
 
 - Aristotle. *Nicomachean Ethics*. Translated by Terence Irwin. Indianapolis: Hackett Publication, 1985.
 - Augustine. *Letters 100–155 (Epistolae)*. Translated by Roland Teske. Hyde Park NY: New City Press, 2003.
@@ -2774,7 +2774,7 @@ worldview, European dualistic and non-dualistic, 103
 
 yogi, 70
 
-## **ABOUT WISDOM PUBLICATIONS ● ● ●**
+## **ABOUT WISDOM PUBLICATIONS**
 
 Wisdom Publications, a nonprofit publisher, is dedicated to making available authentic Buddhist works for the benefit of all. We publish translations of the sutras and tantras, commentaries and teachings of past and contemporary Buddhist masters, and original works by the world's leading Buddhist scholars. We publish our titles with the appreciation of Buddhism as a living philosophy and with the special commitment to preserve and transmit important works from all the major Buddhist traditions.
 

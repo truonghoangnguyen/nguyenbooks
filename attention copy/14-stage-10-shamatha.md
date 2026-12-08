@@ -1,4 +1,4 @@
-# STAGE 10: SHAMATHA ● ● ●
+# STAGE 10: SHAMATHA
 
 Following the realization of the ninth stage of attentional balance, after months or years of continuous, full-time practice, you are primed to achieve shamatha. The nine preceding stages entail many incremental changes, but the actual accomplishment of shamatha involves a radical transition in your body and mind. You will be like a butterfly emerging from its cocoon. This shift is characterized by specific experiences that take place within a discrete, relatively brief period of time.
 
